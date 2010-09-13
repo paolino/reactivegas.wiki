@@ -1,12 +1,12 @@
-h2. Introduzione
+h2. Prepagato e responsabili
 
-p. Il primo obiettivo  di questo progetto è di supporto alla gestione decentralizzata delle attività economiche di un gruppo di acquisto, per gli acquisti in regime di prepagato. Nel modello *prepagato*, il denaro necessario al pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della chiusura della raccolta ordini.
+p. Il primo obiettivo  di questo progetto è di supporto alla gestione  delle attività economiche di un gruppo di acquisto, per  i gruppi in regime di *prepagato*. Nel modello prepagato, il denaro necessario al pagamento dei beni da acquistare è già stato versato  nelle _casse_  del gruppo al momento della realizzazione dell'acquisto.
 
-p. Il modello perseguito prevede l'affiancamento del ruolo di cassiere al ruolo di referente, inteso qui solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato, che rimangono il grosso del lavoro di referenza. I due ruoli sono quindi impersonati da ogni  *responsabile*.
+p. Il sistema *reactivegas* prevede l'affiancamento del ruolo di _cassiere_ al ruolo di _referente_. Qui il referente è  inteso solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato, che rimangono il grosso del lavoro di referenza. Un *responsabile* è un membro del gruppo che impersona i due ruoli.
 
-p. I responsabili sono un sottogruppo dei partecipanti al gruppo di acquisto che ha la responsabilità della gestione economica del prepagato. Se i _referenti_ sono impegnati ad eseguire gli acquisti relativi alla loro funzione di referenza allora essi sono parte del gruppo di responsabili in quanto attori economici.
+p. I responsabili sono il sottogruppo dei partecipanti al gruppo di acquisto che hanno la responsabilità della gestione del prepagato. Se i _referenti_ sono impegnati ad eseguire gli acquisti dei prodotti dei quali sono i referenti allora essi sono parte del gruppo di responsabili in quanto attori economici.
 
-p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento economico del gruppo d'acquisto è quindi scandito dalla emissione di dichiarazioni da parte dei responsabili.
+p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
 h2. Obiettivi
 
