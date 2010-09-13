@@ -1,0 +1,23 @@
+h1. Decentralizzazione
+
+Obbiettivo primario é permettere la decentralizzazione completa delle attivitá amministrative del gruppo di acquisto.
+Decentralizzazione significa :
+# permettere ai membri del gruppo di accedere alle attivitá economiche tramite uno qualsiasi dei responsabili
+# sollevare completamente il cassiere dal suo ruolo, realizzando un sistema di cassa distribuita tra i responsabili
+# parificare la dignitá di chi impegna il suo tempo per tenere in correttamente in funzione le attivitá
+# praticare la democrazia , quando é necessario
+# permettere un ricambio fluido dell'apparato amministrativo 
+
+h1. Trasparenza
+
+Il gruppo di responsabili condivide tutta, ed esattamente la stessa conoscenza.
+
+h1. Correttezza
+
+Gli eventi emessi da ogni responsabile sono firmati digitalmente e contestualizzati allo stato attuale della conoscenza
+
+h1. Soliditá
+
+Ogni responsabile possiede una copia completa dello stato del gruppo.
+
+
