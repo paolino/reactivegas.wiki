@@ -1,22 +1,22 @@
 h2. Introduzione
 
-p. Il primo obiettivo  di questo progetto è permettere la gestione decentralizzata delle attività economiche di un gruppo di acquisto, per gli acquisti in regime di prepagato. Nel modello d'acquisto prepagato il denaro necessario al pagamento del bene è già stato versato nelle _casse_ del gruppo al momento della chiusura di raccolta ordini per l'acquisto del  bene.
+p. Il primo obiettivo  di questo progetto è di supporto alla gestione decentralizzata delle attività economiche di un gruppo di acquisto, per gli acquisti in regime di prepagato. Nel modello *prepagato*, il denaro necessario al pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della chiusura della raccolta ordini.
 
-p. Il modello perseguito prevede l'affiancamento del ruolo di cassiere al ruolo di referente, inteso qui solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato. I due ruoli sono quindi impersonati entrambi da ogni  *responsabile*.
+p. Il modello perseguito prevede l'affiancamento del ruolo di cassiere al ruolo di referente, inteso qui solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato, che rimangono il grosso del lavoro di referenza. I due ruoli sono quindi impersonati da ogni  *responsabile*.
 
-p. I responsabili sono il sottogruppo del gruppo di acquisto che ha la responsabilità della gestione economica del prepagato.
+p. I responsabili sono un sottogruppo dei partecipanti al gruppo di acquisto che ha la responsabilità della gestione economica del prepagato. Se i _referenti_ sono impegnati ad eseguire gli acquisti relativi alla loro funzione di referenza allora essi sono parte del gruppo di responsabili in quanto attori economici.
 
-p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento temporale economico  del gruppo d'acquisto è scandito dalla emissione di dichiarazioni da parte dei responsabili.
+p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento economico del gruppo d'acquisto è quindi scandito dalla emissione di dichiarazioni da parte dei responsabili.
 
 h2. Obiettivi
 
 h3. Sportello distribuito
 
-p. Lo sportello distribuito permette ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come membri del gruppo. Lo sportello generalizza una funzione del responsabile d'acquisto.
+p. Lo sportello distribuito permette ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come membri del gruppo. La funzione di sportello generalizza una parte della funzione del responsabile d'acquisto.
 
-p. Nel modello accentrato, ad ogni acquisto , il responsabile che lo esegue si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo il denaro per l'acquisto del quale egli è responsabile.
+p. Nel modello non distribuito , il responsabile che esegue un acquisto si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo il denaro per l'acquisto del quale egli è responsabile.
 
-p. Nel modello distribuito , ad ogni acquisto, tutti i responsabili possono svolgere il lato economico dell'acquisto, incasso e impegno, lasciando al responsabile dell'acquisto solo la gestione dell'ordine, ovvero le modalità di spesa degli impegni.
+p. Nel modello distribuito , tutti i responsabili possono svolgere una parte del lato economico di ogni acquisto, la parte di incasso e impegno. Rimane al responsabile dell'acquisto solo la gestione dell'ordine, ovvero le modalità di spesa degli impegni.
 
 h3. Cassa distribuita
 
@@ -32,9 +32,9 @@ p. I movimenti di cassa per ogni responsabile sono di tre tipi.
 
 h3. Autogoverno dei responsabili
 
-p. L'amministrazione dei responsabili, ovvero l'ingresso e l'uscita dal loro sottogruppo dei membri è gestita da loro stessi attraverso una raccolta di assensi.
+p. L'amministrazione dei responsabili, ovvero l'ingresso e l'uscita dei membri dal loro sottogruppo è gestita da loro stessi attraverso una raccolta di assensi.
 
 p. Similmente essi possono impedire ad un responsabile di eseguire un acquisto, non concedendo l'assenso per la chiusura della fase di raccolta ordini.
 
-p. Queste due forme di autogoverno permettono ai responsabili di svolgere le loro funzioni amministrative senza la presenza di un amministratore, che risulterebbe un ruolo superiore, anch'esso da gestire.
+p. Queste due forme di autogoverno permettono ai responsabili di svolgere le funzioni amministrative del gruppo senza la presenza di un amministratore, che risulterebbe un ruolo superiore, anch'esso da gestire.
 
