@@ -1,4 +1,5 @@
 h1. Operazioni di partenza
+
 Questo manuale percorre i passi necessari a far partire il sistema per un gruppo di acquisto. 
 I responsabili del gruppo devono possedere un elaboratore e avere un accesso alla rete. Non é necessaria la banda larga.
 Il manuale entra anche nelle operazioni per lanciare il servizio in rete, che pochi gruppi possono permettersi.
@@ -39,18 +40,23 @@ bq. Alla fine dell'operazione ogni responsabile ha 3 files nella cartella di lav
 h2. Boot del servizio in rete.
 
 h3. Nel caso si possieda una macchina in rete
+
 La cartella del servente deve essere copiata su una macchina sempre presente in rete, che d'ora in poi identifichiamo come *host* intendendo in suo nome internet con eventuale suffisso di porta. Il servizio sale sulla 9090 con il programma Server, altrimenti specificare una porta diversa come argomento.
 
 h3. Nel caso ci si appoggi ad un servizio giá aperto
+
 È necessario spedire all'amministratore del servizio la cartella  del servente. 
 
 h2. Come i responsabili aggiungono gli eventi
+
 Il programma PatchResponsabile , lanciato nella cartella di lavoro , vi offre un percorso per la costruzione di nuovi [[eventi|Eventi]] relativi allo stato attuale del gruppo. Il programma prende come argomento l'host del servizio e attraverso domande conduce alla produzione di una patch, un insieme di eventi da aggiungere alla conoscenza del gruppo. 
 
 h3. Cosa fa PatchResponsabile in rete
+
 Il programma contatta il servente e si fa mandare tutti gli aggiornamenti necessari a portare il file di stato nella situazione che é attuale per tutti i responsabili, tipicamente quella determinata fino all'arrivo degli eventi del giorno prima, poi forma la patch con le domande al responsabile e la consegna al servente affinché venga inserita nel prossimo aggiornamento.
 
 h2. Intervento di sincronizzazione
+
 La cartella del sincronizzatore rimane in mano ad una persona (_sempre quella che sta leggendo :) _), egli ha la responsabilitá supplementare di lanciare PatchSincronizzatore ogni sera per formare l'aggiornamento quotidiano condiviso da tutti i responsabili.
 Il programma prende come argomento l'host del servizio.
 
