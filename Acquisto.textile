@@ -1,6 +1,7 @@
 h2. Modello di riferimento
 
-p. La logica più complessa del sistema è la tracciatura di un acquisto. Il modello eseguito dal sistema permette ai responsabili  di gestire in maniera semplice un acquisto. I responsabili hanno anche il diritto di prelievo sui conti degli utenti, introdotto per gestire situazioni di eccezionalità, ma il sistema fornisce una procedura corretta e generale per l'esecuzione degli acquisti. I vantaggi di seguire uno schema dichiarativo specifico rispetto all'accesso diretto ai conti utenti sono:
+p. La logica più complessa del sistema è la tracciatura di un acquisto. Il modello eseguito dal sistema permette ai responsabili  di gestire in maniera semplice un acquisto. I responsabili hanno anche il diritto di prelievo sui conti degli utenti, introdotto per gestire situazioni di eccezionalità, ma il sistema fornisce una procedura corretta e generale per l'esecuzione degli acquisti. I vantaggi ottenuti nel seguire uno schema dichiarativo specifico rispetto all'accesso diretto ai conti utenti sono:
+
 * Gestione della chiusura positiva e negativa della raccolta ordini per l'acquisto
 * Gestione della fase di accettazione ordini da parte del responsabile dell'acquisto
 * Gestione del permesso a procedere da parte degli altri responsabili
