@@ -1,17 +1,44 @@
 h3. La conoscenza o stato economico.
 
-p. I responsabili sono la parte del gruppo che può modificare lo stato economico del gruppo, detta conoscenza. Le loro modifiche avvengono attraverso delle dichiarazioni. Quindi la conoscenza si può sempre ricostruire completamente _sommando_ tutte le dichiarazioni dei responsabili dall'apertura del gruppo al sistema.
+p. Lo stato economico del gruppo, che è il prodotto principale del sistema _reactivegas_, è detta conoscenza. La conoscenza è accessibile a tutti, quindi è pubblica. La sua modifica è affidata alle dichiarazioni dei responsabili . La conoscenza si può sempre ricostruire completamente _sommando_ tutte le dichiarazioni dei responsabili dal momento in cui il gruppo ha incominciato a redarla. 
 
-p. Chiunque sia in possesso di tutte le dichiarazioni dei responsabili dall'inizio dei tempi, assieme allo stato iniziale del gruppo può ricostruire la conoscenza attuale.
+p. Chiunque quindi ,in possesso di tutte le dichiarazioni dei responsabili dall'inizio dei tempi, assieme allo stato iniziale del gruppo può ricostruire la conoscenza attuale.
 
-h3. Le dichiarazioni non sono forgiabili, ovvero esse sono autentiche.
+h3. Stato iniziale
 
-Senza entrare nei meandri del concetto di non forgiabilità , questa caratteristica ci permette di essere sicuri che tutte le dichiarazioni che abbiamo in mano sono o corrotte ,e quindi non accettabili, oppure:
-# associabili ad uno ed un solo responsabile, detto *autore* della dichiarazione
-# riferibili ad uno stato economico preciso nel tempo, detto *contesto* della dichiarazione
+p. Lo stato iniziale del gruppo è una conoscenza valida che contiene soltanto le chiavi dei responsabili che partecipano al gruppo iniziale. Lo stato iniziale può essere modificato dalle dichiarazioni dei responsabili che hanno inserito le loro chiavi nello stesso.
 
-p. Il metodo col quale possiamo osservare la correttezza di queste caratteristiche è chiamato _firma digitale_ . Semplificando leggermente lo schema reale (vedi [[Aggiornamenti]]) , possiamo dire che ogni dichiarazione è accompagnata da una firma, che ci assicura che l'autore è il tal responsabile e non un altro e che quella dichiarazione è valida solamente se il contesto è tale e non un altro. In parole povere possiamo sempre affermare +questa dichiarazione è stata fatta dal responsabile *tizio* nel momento in cui lo stato economico del gruppo era *questo*+.
+p. La creazione dello stato iniziale quindi è una fase preistorica della conoscenza e infatti viene gestita dal sistema in maniera diversa (vedi [[Boot]]). 
 
-p. La non forgiabilità delle dichiarazioni ci permette di mantenerle dove ci pare, non abbiamo bisogno di una cassaforte per essere sicuri che non vengano manomesse. Esse non possono essere manomesse, qualsiasi tipo di manomissione richiederebbe una nuova firma, per renderle autentiche.
+h3. Aggiornamento di gruppo
 
-p. Rimane il problema di non perdere le dichiarazioni, che è facilmente risolubile, basta mantenere sincronizzate molte copie. Per esempio ogni responsabile può mantenerne una copia, e quindi ricostruire  lo stato economico del gruppo a suo piacimento.
+p. Qualsiasi stato, compreso l'iniziale, può evolvere al successivo con l'applicazione di un aggiornamento, meglio specificato come *aggiornamento di gruppo*. Un aggiornamento di gruppo è un semplice contenitore di *aggiornamenti individuali*. Oltre al suo carico di aggiornamenti individuali esso apporta una firma, la firma del responsabile che lo ha prodotto. 
+
+p. Tutti i responsabili possono produrre e firmare un aggiornamento di gruppo, ma è buona prassi relegare il compito ad uno solo che lo esegue quotidianamente ad un'ora stabilita.
+
+p. Anche la firma dell'aggiornamento di gruppo è _contestualizzata_ allo stato al quale l'aggiornamento si riferisce. Ogni tentativo di applicare un aggiornamento di gruppo ad uno stato diverso da quello del _contesto_ della firma è scorretto.
+
+p. L'applicazione di un aggiornamento di gruppo ad uno stato lo porta nel successivo. Da qualsiasi stato valido del passato si può raggiungere lo stato attuale attraverso l'applicazione della giusta serie di aggiornamenti di gruppo.
+
+h3. Aggiornamento individuale
+
+p. Gli aggiornamenti individuali che costituiscono l'informazione firmata nell'aggiornamento di gruppo sono prodotti dai responsabili. 
+
+p. Ogni aggiornamento individuale contiene un insieme di dichiarazioni e una firma contestualizzata allo stato osservato dal responsabile al momento della redazione. 
+
+p. Le dichiarazioni contenute in un aggiornamento individuale sono considerate prodotte dal responsabile che le ha firmate. Quindi ogni responsabile può firmare solo le sue dichiarazioni.
+
+p. La firma delle dichiarazioni è detta impropriamente *pubblicazione* in riferimento al fatto che essendo firmate, e quindi autentiche,   possono essere rese pubbliche.
+
+h3. Inforgiabilità delle dichiarazioni, ovvero autenticità.
+
+Senza entrare nei meandri del concetto di non forgiabilità , questa caratteristica ci assicura che tutte le dichiarazioni che abbiamo in mano sono o corrotte ,e quindi non accettabili, oppure autentiche in quanto:
+
+# associabili ad uno ed un solo responsabile , detto *autore* della dichiarazione
+# riferibili ad uno ed uno solo stato economico , detto *contesto* della dichiarazione
+
+p. Il metodo col quale possiamo dare alle dichiarazioni questa caratteristica è chiamato _firma digitale_ . 
+
+p. La non forgiabilità delle dichiarazioni ci permette, inoltre, di non preoccuparci della loro custodia: non abbiamo bisogno di una cassaforte per essere sicuri che non vengano manomesse. Esse non possono essere manomesse, qualsiasi tipo di manomissione richiederebbe una nuova firma, per renderle autentiche.
+
+p. Rimane il problema di non perdere le dichiarazioni, che si risolve facilmente mantenendo delle copie , per esempio,  presso ogni responsabile.
