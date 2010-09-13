@@ -3,7 +3,7 @@ h1. Operazioni di partenza
 Questo manuale percorre i passi necessari a far partire il sistema per un gruppo di acquisto. 
 I responsabili del gruppo devono possedere un elaboratore e avere un accesso alla rete. Non é necessaria la banda larga.
 Il manuale entra anche nelle operazioni per lanciare il servizio in rete, che pochi gruppi possono permettersi.
-Per ovviare al costo dell'affitto di una macchina dedicata (gli hosting a buon mercato  non prevedono l'utilizzo di software del cliente come servente) , ci si puó consorziare o utilizzare il [[servizio|Supporto ]] da noi offerto pagando 10 euro l'anno, come contributo anche per lo sviluppo del sistema.
+Per ovviare al costo dell'affitto di una macchina dedicata (gli hosting a buon mercato  non prevedono l'utilizzo di software del cliente come servente) , ci si puó consorziare o utilizzare il [[servizio|Supporto ]] da noi offerto pagando un contributo annuo per l'affitto del servente e  anche per lo sviluppo del sistema.
 
 h2. Preliminari
 
