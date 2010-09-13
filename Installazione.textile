@@ -1,1 +1,74 @@
-... progress
+h2. Ambiente HTTP
+
+p. L'installazione del sistema prevede la preparazione dell'ambiente SCGI sul servente. Fate affidamento alla documentazione relativa al vostro servente http (apache, lighttpd, etc ..) per modificare la configurazione affinché serva le pagine relative al servizio attraverso il server SCGI che il sistema offre.
+
+p. Di seguito la configurazione *lighttpd* per il nostro gruppo di acquisto _tarogas_
+
+bc. 
+server.modules = ( "mod_access",
+                   "mod_redirect",
+                   "mod_scgi",
+                   "mod_accesslog",
+                   "mod_rewrite",
+                   "mod_staticfile" )
+server.max-request-size = 1000
+server.document-root = "/var/www"
+server.errorlog      = "/tmp/lighttpd.error.log"
+accesslog.filename   = "/tmp/lighttpd.access.log"
+$SERVER["socket"] == ":443" {
+	ssl.engine = "enable"
+	ssl.pemfile = "/etc/lighttpd/ssl/paolino/server.pem"
+	ssl.ca-file = "/etc/lighttpd/ssl/paolino/server.crt"
+	$HTTP["host"] == "tarogas.reactivegas.org" {
+       	 	scgi.server = (
+                        "/" =>
+                          ( "127.0.0.1" =>
+                                (
+                                "host" => "127.0.0.1",
+                                "port" => 5000,
+                                "check-local" => "disable"
+                                )
+                          )
+        	)
+	}	
+	}
+
+p. Da notare la presenza di _mod_scgi_  nei moduli , l'utilizzo di https per il servizio di tutto il dominio tarogas.reactivegas.org e la specifica del server in ascolto sulla porta 5000. L'utilizzo di https è altamente consigliato visto il possibile passaggio di password nelle operazioni di firma.
+
+p. In caso vogliate fare una prova senza le complicazioni https potete usare la seguente  configurazione alternativa
+
+bc. 
+server.modules = ( "mod_access",
+                   "mod_redirect",
+                   "mod_scgi",
+                   "mod_accesslog",
+                   "mod_rewrite",
+                   "mod_staticfile" )
+server.max-request-size = 1000
+server.document-root = "/var/www"
+server.errorlog      = "/tmp/lighttpd.error.log"
+accesslog.filename   = "/tmp/lighttpd.access.log"
+$SERVER["socket"] == ":80" {	
+     $HTTP["host"] == "tarogas.reactivegas.org" {
+       	 	scgi.server = (
+                        "/" =>
+                          ( "127.0.0.1" =>
+                                (
+                                "host" => "127.0.0.1",
+                                "port" => 5000,
+                                "check-local" => "disable"
+                                )
+                          )
+        	)
+  }
+}
+
+h2. Boot del servizio
+
+p. Avendo scaricato il programma per l'architettura del vostro servente (o compilato dai sorgenti), lo potete lanciare con
+
+bc.
+
+server -p 5000 -n 5 -t segreto /home/paolino/tarogas
+
+p. Il comando lancia il servizio sulla porta 5000 , che rispecchia le configurazioni sopra , richiede che vengano inseriti 5 responsabili nel gruppo iniziale impone che la password di gestione dei tokens sia "segreto" e che la cartella di lavoro sia la "/home/paolino/tarogas"
