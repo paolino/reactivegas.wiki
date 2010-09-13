@@ -26,7 +26,7 @@ Il file suffissato gruppo deve essere mandato all'amministratore del servizio.
 
 h2. Operativitá
 
-Il gruppo é operativo, ogni responsabile puó eseguire il suo Cliente e cominciare a produrre eventi. Il sincronizzatore esegue con frequenza stabilita nel gruppo l'operazione si sincronizzione, oltre a produrre le i suoi eventi come responsabile.
+Il gruppo é operativo, ogni responsabile puó eseguire il suo Cliente e cominciare a produrre eventi. Il sincronizzatore esegue con frequenza stabilita nel gruppo l'operazione di sincronizzazione, oltre a produrre  i suoi eventi come responsabile.
 
 h2. Aggiornamento dello stato locale.
 
