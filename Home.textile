@@ -6,7 +6,7 @@ p. Il sistema *reactivegas* prevede l'affiancamento del ruolo di _cassiere_ al r
 
 p. I responsabili sono il sottogruppo dei partecipanti al gruppo di acquisto che hanno la responsabilità della gestione del prepagato. I _referenti_  impegnati ad eseguire gli acquisti dei prodotti per i quali ricercano il mercato, devono partecipare al gruppo come responsabili in quanto attori economici. I referenti possono delegare la gestione economica di un acquisto ad un responsabile se non possono accedere al sistema telematico.
 
-p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
+p. La modalità di espressione del responsabile è dichiarativa. Egli si assume l'onere di dichiarare i fatti economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
 h2. Obiettivi
 
