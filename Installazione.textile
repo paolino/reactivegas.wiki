@@ -1,9 +1,1 @@
-h2. Introduzione
-
-Il software coincide con un solo programma. L'utente dedica al programma una cartella, dove il programma deve risiedere. 
-Sono disponibili le versioni per linux, windows e osx. Per altre piattaforme è necessario possedere una installazione recente del compilatore haskell ghc, e un compilatore C .
-
-h3. Preliminari.
-
-I responsabili iniziali del gruppo vanno scelti in base alla loro disponibilità presso il resto del gruppo.  E' corretto, in generale introdurre i referenti se sono gli esecutori materiali degli acquisti , ma  la caratteristica più importante per un responsabile è la reperibilità.
-I responsabili quindi si riuniscono per comunicarsi vicendevolmente i nomi con i quali saranno riconosciuti dal gruppo. L'incontro è necessario per risolvere eventuali casi di omonimia, ma anche per sapere chi è chi.
+... progress
