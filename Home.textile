@@ -2,7 +2,7 @@ h2. Prepagato e responsabili
 
 p. L'obiettivo  di questo progetto fornire un supporto informatico alla gestione  delle attività economiche di un gruppo di acquisto, per  i gruppi che utilizzano il *prepagato* come metodo di raccolta denaro. Nel prepagato, il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della realizzazione dell'acquisto.
 
-p. Il sistema *reactivegas* prevede l'affiancamento del ruolo di _cassiere_ al ruolo di _referente_. Qui il referente è  inteso solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato, che rimangono il grosso del lavoro di referenza. 
+p. Il sistema *reactivegas* prevede l'affiancamento del ruolo di _cassiere_ al ruolo di _referente di bene_. I referenti di bene , detti referenti hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per il prodotto da loro referenziato. Solitamente essi si trovano a gestire anche l'acquisto. Il sistema separa quest'ultima funzione dalla figura del referente. 
 
 p. I responsabili sono il sottogruppo dei partecipanti al gruppo di acquisto che tracciano i movimenti di denaro del prepagato. I _referenti_  impegnati ad eseguire gli acquisti dei prodotti per i quali ricercano il mercato, devono partecipare al gruppo come responsabili in quanto attori economici. I referenti devono delegare la gestione economica di un acquisto ad un responsabile se non possono accedere al sistema telematico.
 
