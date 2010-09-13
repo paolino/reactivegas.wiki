@@ -4,17 +4,17 @@ p. L'obiettivo  di questo progetto è fornire un supporto informatico alla gesti
 
 h3. Responsabili
 
-p. Il sistema *reactivegas* prevede il tracciamento delle operazioni economiche attraverso le dichiarazioni di un sottogruppo del gruppo di acquisto. I membri del sottogruppo sono chiamati *responsabili*. Con le loro dichiarazioni essi mantengono aggiornato il sistema informatico. Le loro dichiarazioni rispecchiano gli avvenimenti economici del gruppo di acquisto.
+p. Il sistema *reactivegas* prevede il tracciamento delle operazioni economiche attraverso le dichiarazioni di un sottogruppo del gruppo di acquisto. I membri del sottogruppo sono chiamati *responsabili*. Con le loro dichiarazioni essi mantengono aggiornato il sistema informatico. Le loro dichiarazioni riflettono semplicemente gli eventi economici del gruppo di acquisto.
 
-p. I referenti di bene , detti semplicemente referenti, hanno in tutti i gruppi di acquisto la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. Il sistema informatico separa la funzione di responsabile d'acquisto da quella di referente di bene e affida al responsabile d'acquisto il compito supplementare di *cassiere*.
+p. In tutti i gruppi di acquisto i referenti di prodotto, detti semplicemente referenti, hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. Il sistema informatico separa la funzione di responsabile d'acquisto da quella di referente di prodotto e affida al responsabile d'acquisto il compito supplementare di *cassiere*. La funzione primaria di referente di prodotto rimane completamente esterna al sistema.
 
-p. Contrariamente alla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili, che sono quindi equivalenti rispetto al resto del gruppo. 
+p. Contrariamente alla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili. I responsabili sono quindi equivalenti come cassieri rispetto al resto del gruppo. 
 
-bq. I referenti che normalmente eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile se non possono accedere al sistema telematico.
+bq. I referenti che non possono accedere al sistema telematico e che eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile. 
 
 h3 . Dichiarazioni
 
-p. La modalità di espressione del responsabile è dichiarativa. Egli si assume l'onere di dichiarare i fatti economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
+p. La modalità di espressione per i responsabili è dichiarativa. Essi si assumono l'onere di dichiarare gli eventi economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
 h2. Obiettivi del sistema reactivegas
 
