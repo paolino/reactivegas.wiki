@@ -1,37 +1,15 @@
-
 h2. Il potere dei responsabili.
 
-p . La scelta di decentrare porta con sé un problema di fiducia, senza il decentramento ci si deve fidare di una persona, con il decentramento di molte. D'altra parte la scelta di protocollare e condividere i comportamenti facilita il controllo inter-responsabile. 
+p. I responsabili possono essere visti con accezione negativa come un gruppo di potere all'interno del gruppo di acquisto. In realtà essi sono , presi singolarmente meno potenti dei vecchi referenti. Infatti nel vecchio schema , ai referenti si consegna il denaro per l'acquisto che essi gestiscono in maniera opaca. Nel sistema distribuito, i responsabili hanno l'obbligo di dichiarare tutti i fatti economici che li hanno riguardati, e gestiscono in maniera collettiva una parte del compito che prima era completamente nelle mani del referente. Comunque sia il taglio che viene dato alla figura del responsabile è quella di un servizio e i suoi poteri sono principalmente dei doveri.
+Seguono alcune considerazioni sull'ambiente di lavoro dei responsabili. 
 
-h3. La conoscenza è la stessa per tutti i responsabili.
+h3. La conoscenza o stato economico.
 
-p. E tutti ne posseggono una copia. 
+p. I responsabili sono tecnicamente la parte del gruppo che può modificare lo stato economico del gruppo, detta conoscenza. Le loro modifiche avvengono attraverso delle dichiarazioni. Quindi la conoscenza si può sempre ricostruire completamente _sommando_ tutte le dichiarazioni dei responsabili dall'apertura del gruppo al sistema.
 
-p. Quindi nessun responsabile può alterarla senza che gli altri sappiano, o meglio protestino. Inoltre le dichiarazioni sono contestualizzate e firmate digitalmente da chi le emette e quindi nessuno può _far dire_  qualcosa a qualcun altro , ma nemmeno prendere una dichiarazione emessa in altro contesto e ripeterla.
-
-h3. Rimane il potere nelle dichiarazioni.
-
-p. Il potere delle dichiarazioni può essere molto piccola , anzi, spesso nullo. Esaminando le dichiarazioni patrimoniali, un responsabile dichiara sempre che *ha* ricevuto del denaro da un utente, quindi si indebita davanti al gruppo nel farlo, il che è un potere , forse diverso da quello che si intende normalmente. 
-
-h3. E quello censorio.
-
-p. Certo un responsabile si può _dimenticare_ di fare una dichiarazione. Per ovviare a questa situazione è auspicabile l'emissione di ricevute. 
-
-h2. L'amministrazione distribuita e protocollata è un bene nel tempo.
-
-p. Una amministrazione centralizzata soffre del problema del ricambio. Un buon amministratore può reggere il carico di lavoro a lungo , ma non in eterno e, più a lungo dura più egli inventa o scopre strumenti che gli facilitino il compito, naturalmente senza condividerli. Quando dovesse o _volesse_  lasciare il ruolo, gli toccherebbe allevare un delfino, il che è antidemocratico , oltre che antipatico. Anche abdicare senza pensarci potrebbe arrecare danni al gruppo, quindi oltre ad avere un potere indefinito durante la reggenza, ne avrebbe uno difficile da gestire alla fine della stessa. 
-
-p. Insomma cosa si fa se il cassiere deve andare in Argentina oggi e rimanerci per un anno?
-
-p. Al contrario se l'amministrazione è definita distribuita , i responsabili vanno e vengono senza alcun problema per il gruppo, tanto il loro ruolo è esattamente lo stesso di ogni loro pari, il loro comportamento protocollato.
-
-h2. L'esercizio democratico.
-
-p. Per permettere al sistema di rimanere aggiornato su chi è attualmente un responsabile e chi no, è stato necessario introdurre un meccanismo decisionale all'interno del mondo delle dichiarazioni. 
-
-p. La promozione o l'eliminazione di un responsabile è un evento che non può essere emesso da un singolo responsabile, o almeno è auspicabile un consenso. Dal punto di vista informatico sono due eventi collettivi. 
-
-p. Per ammettere un nuovo responsabile o eliminarlo si devono raccogliere la metà più uno degli assensi. Senza entrare nel merito della democrazia (si spera che i responsabili vengono acclamati) è interessante che si possa formalizzare un sistema decisionale all'interno del gruppo , anche se nel nostro caso risulta utile solo per gli eventi suddetti.
+p. Chiunque sia in possesso di tutte le dichiarazioni dei responsabili dall'inizio dei tempi, assieme allo stato iniziale del gruppo può ricostruire la conoscenza e le dichiarazioni sono tecnicamente non forgiabili. Senza entrare nel come, questa caratteristica ci permette di essere sicuri che tutte le dichiarazioni che abbiamo in mano sono 
+# associabili ad uno ed un solo responsabile
+# riferibili ad uno stato economico preciso nel tempo
 
 
 
