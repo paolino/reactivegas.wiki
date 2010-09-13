@@ -4,21 +4,21 @@ h2. Decentralizzazione
 
 p. L'obiettivo primario di questo software è favorire la gestione decentralizzata delle attività economiche del gruppo di acquisto in regime di prepagato.
 
-p. L'obiettivo primario ha le seguenti implicazioni:
-* *sportello distribuito* : permette ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come detentori di un conto.
-* *cassa distribuita* : elimina la figura del cassiere unico, necessario per i pagamenti anticipati, realizzando un sistema di cassa distribuita tra i responsabili 
-* *equipollenza dei responsabili* :parifica l'importanza di chi impegna il suo tempo per tenere correttamente in funzione le attività
-* *autogoverno dei responsabili* :impone la democrazia nelle scelte , quando è necessario, evitando così la necessità di un amministratore
-* *conoscenza condivisa* : rende trasparente al gruppo intero il lavoro dei singoli responsabili e permette un ricambio fluido dell'apparato amministrativo 
+p. Per realizzare tale obiettivo primario vengono realizzati  i seguenti obiettivi secondari:
+* *sportello distribuito* : per permettere ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come membri del gruppo.
+* *cassa distribuita* : per eliminare la figura del cassiere unico e per sostenere i responsabili d'acquisto  nella raccolta anticipata del denaro
+* *equipollenza dei responsabili* :per parificare l'importanza di chi impegna il suo tempo per il gruppo
+* *autogoverno dei responsabili* :per eliminare il ruolo di ammnistratore 
+* *conoscenza condivisa* : per rendere trasparente al gruppo intero il lavoro dei singoli responsabili e facilitare quindi un ricambio fluido dell'apparato amministrativo 
 
 h2. Coerenza
 
-p. Un gruppo di acquisto gestisce il denaro dei suoi partecipanti, senza scopo di lucro. La delicatezza del compito richiede un fondamento ineccepibile dei meccanismi gestionali. 
+p. Un gruppo di acquisto gestisce il denaro dei suoi partecipanti. La delicatezza del compito richiede un fondamento ineccepibile dei meccanismi gestionali. 
 
-p. I vantaggi provvisti dall'utilizzo dal software:
+p. Al riguardo ecco i vantaggi provvisti dall'utilizzo dal software:
 * *trasparenza* :ogni responsabile condivide con gli altri responsabili tutta, ed esattamente la stessa conoscenza.
-* *correttezza* :le operazioni effettuate da ogni responsabile sono firmate digitalmente e contestualizzate allo stato attuale della conoscenza.
-* *solidità* :ogni responsabile possiede una copia completa della conoscenza del gruppo.
+* *correttezza* :le operazioni effettuate da ogni responsabile sono firmate digitalmente e contestualizzate allo stato osservato della conoscenza.
+* *solidità* :ogni responsabile può mantenere  aggiornata ed operare su una copia completa della conoscenza del gruppo.
 
 h1. Dichiarazioni
 
@@ -30,7 +30,7 @@ p. Concettualmente le dichiarazioni permettono al responsabile di eseguire le fu
 
 h2. Sportello
 
-p. Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni membro del gruppo (responsabili inclusi), che è in grado di riconoscere , ovvero associare al membro richiedente  la dichiarazione il suo nomignolo all'interno del sistema. 
+p. Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni membro del gruppo (responsabili inclusi), che è in grado di riconoscere , ovvero associare al membro richiedente  la dichiarazione, il suo nomignolo all'interno del sistema. 
 
 p. Le dichiarazioni di sportello hanno quindi come soggetto logico i membri che le richiedono. 
 
