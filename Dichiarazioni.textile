@@ -98,6 +98,14 @@ h4. Parere su una questione
 
 p. Abbiamo deciso di dare un assenso o un dissenso su una questione aperta
 
-p. .....
+p. Questa dichiarazione merita un piccolo appunto sulle motivazioni che ci inducono a darla. Infatti mentre tutte le altre dichiarazioni vengono indotte dal contesto operativo del responsabile ,i pareri sono richiesti direttamente dai responsabili. Il responsabile non sa che è stato richiesto un suo parere se non interroga il sistema. Quindi la dichiarazione di parere *obbliga* il responsabile a partecipare al sistema anche quando il suo contesto operativo non richiede redazione di dichiarazioni.
+
+p. Gli effetti di un parere dipendono dall'obbiettivo della raccolta assensi e dallo stato della raccolta precedente al nostro assenso.
+
+p. La dichiarazione viene rifiutata se il responsabile si è già espresso sulla questione
 
 h4. Chiusura prematura di una questione
+
+p. Abbiamo deciso di rinunciare ad raccolta di assensi da noi aperta.
+
+p. La raccolta di assensi viene cancellata dal sistema.
