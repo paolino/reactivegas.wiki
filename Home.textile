@@ -6,7 +6,7 @@ Obiettivo primario é permettere la decentralizzazione delle attivitá amministr
 Un elenco informale delle implicazioni :
 * permettere ai membri del gruppo di accedere alle attivitá economiche tramite uno qualsiasi dei responsabili
 * sollevare completamente il cassiere dal suo ruolo, realizzando un sistema di cassa distribuita tra i responsabili
-* parificare la dignitá di chi impegna il suo tempo per tenere in correttamente in funzione le attivitá
+* parificare la dignitá di chi impegna il suo tempo per tenere  correttamente in funzione le attivitá
 * praticare la democrazia , quando é necessario
 * permettere un ricambio fluido dell'apparato amministrativo 
 
