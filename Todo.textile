@@ -1,2 +1,2 @@
-* *Ampliamento del report. * L'ampliamento prevede la tracciatura degli ultimi N movimenti per utente e per responsabile. Il framework è già a posto. Manca da decidere se usare sql o un file, propendo per la seconda.
+* *Ampliamento del report.* L'ampliamento prevede la tracciatura degli ultimi N movimenti per utente e per responsabile. Il framework è già a posto. Manca da decidere se usare sql o un file, propendo per la seconda.
 * *Eliminazione storico acquisti nello stato.* Che ha come conseguenza liberare il vincolo dell'irripetibilità del nome. Si passerebbe a mostrare gli ultimi N chiusi nel report. Lo stato in memoria perderebbe quindi la crescita lineare negli  acquisti chiusi. Ottimo.
