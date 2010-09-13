@@ -1,3 +1,27 @@
-h3. Modello di riferimento
+h2. Modello di riferimento
 
-p. .....
+p. Segue una spiegazione dettagliata sul modello eseguito dal sistema nella gestione delle dichiarazioni che descrivono un acquisto collettivo.
+
+h3. Apertura di un acquisto collettivo
+
+p. ...
+
+h3. Descrizione d'acquisto
+
+p. ...
+
+h3. Raccolte di impegni e assensi
+
+p. ...
+
+h3. Impegno e accettazione
+
+p. ...
+
+h3. Chiusura o fallimento dell'acquisto
+
+p. ...
+
+h3. Cortocircuiti innocui
+
+p. ...
