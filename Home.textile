@@ -1,10 +1,10 @@
 h2. Prepagato e responsabili
 
-p. Il primo obiettivo  di questo progetto è di supporto alla gestione  delle attività economiche di un gruppo di acquisto, per  i gruppi in regime di *prepagato*. Nel modello prepagato, il denaro necessario al pagamento dei beni da acquistare è già stato versato  nelle _casse_  del gruppo al momento della realizzazione dell'acquisto.
+p. Il primo obiettivo  di questo progetto è di supporto alla gestione  delle attività economiche di un gruppo di acquisto, per  i gruppi che utilizzano il *prepagato* come metodo di raccolta denaro. Nel prepagato, il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della realizzazione dell'acquisto.
 
 p. Il sistema *reactivegas* prevede l'affiancamento del ruolo di _cassiere_ al ruolo di _referente_. Qui il referente è  inteso solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato, che rimangono il grosso del lavoro di referenza. Un *responsabile* è un membro del gruppo che impersona i due ruoli.
 
-p. I responsabili sono il sottogruppo dei partecipanti al gruppo di acquisto che hanno la responsabilità della gestione del prepagato. Se i _referenti_ sono impegnati ad eseguire gli acquisti dei prodotti dei quali sono i referenti allora essi sono parte del gruppo di responsabili in quanto attori economici.
+p. I responsabili sono il sottogruppo dei partecipanti al gruppo di acquisto che hanno la responsabilità della gestione del prepagato. I _referenti_  impegnati ad eseguire gli acquisti dei prodotti per i quali ricercano il mercato, devono partecipare al gruppo come responsabili in quanto attori economici. I referenti possono delegare la gestione economica di un acquisto ad un responsabile se non possono accedere al sistema telematico.
 
 p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
@@ -12,23 +12,23 @@ h2. Obiettivi
 
 h3. Sportello distribuito
 
-p. Lo sportello distribuito permette ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come membri del gruppo. La funzione di sportello generalizza una parte della funzione del responsabile d'acquisto.
+p. Lo sportello distribuito è la funzione del responsabile che permette ai membri del gruppo di accedere alle attività economiche del gruppo. Ogni responsabile che li riconosca un membro del gruppo, può effettuare questa funzione. 
 
-p. Nel modello non distribuito , il responsabile che esegue un acquisto si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo il denaro per l'acquisto del quale egli è responsabile.
+p. Nel modello non distribuito, il responsabile di un acquisto si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo il denaro per l'acquisto del quale egli è responsabile.
 
-p. Nel modello distribuito , tutti i responsabili possono svolgere una parte del lato economico di ogni acquisto, la parte di incasso e impegno. Rimane al responsabile dell'acquisto solo la gestione dell'ordine, ovvero le modalità di spesa degli impegni.
+p. Nel modello distribuito , tutti i responsabili possono svolgere una parte del lato economico di ogni acquisto, la parte di incasso e impegno. Rimane al responsabile dell'acquisto solo la accettazione degli impegni , ovvero la raccolta delle modalità di spesa degli impegni.
 
 h3. Cassa distribuita
 
-p. Il modello prepagato inoltre prevede che si possa mantenere presso gli sportelli una quantità di denaro ancora non impegnata in acquisti, un credito, sia essa un resto da un acquisto precedente oppure un fondo che il membro mantiene sempre positivo per evitare di dover versare fisicamente il denaro in corrispondenza ad ogni impegno.
+p. Il modello prepagato prevede che si possa mantenere presso gli sportelli una quantità di denaro ancora non impegnata in acquisti, un credito, sia essa un resto da un acquisto precedente oppure un fondo che il membro mantiene sempre positivo per evitare di dover versare fisicamente il denaro ogni ad ogni acquisto al quale egli partecipa.
 
 p. Presso ogni responsabile quindi si trova fisicamente una parte del denaro che i membri hanno accreditato presso il gruppo. La quantità esatta dipende dai vari flussi di cassa.  
 
 p. I movimenti di cassa per ogni responsabile sono di tre tipi.
 
-* Un membro accredita del denaro sul suo conto, la cassa del responsabile riceve denaro
-* Il responsabile esegue un acquisto, la cassa del responsabile perde denaro
-* Due responsabili ripianano le loro differenze di cassa, la cassa del perde o riceve denaro a seconda dei casi
+* Un membro accredita del denaro sul suo conto e la cassa del responsabile riceve denaro
+* Il responsabile esegue un acquisto e la cassa del responsabile perde denaro
+* Due responsabili ripianano le loro differenze di cassa e la cassa del perde o riceve denaro a seconda dei casi
 
 h3. Autogoverno dei responsabili
 
