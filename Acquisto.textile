@@ -24,11 +24,18 @@ h3. Impegno e accettazione
 
 p. La dichiarazione di un impegno apre una questione amministrativa per il solo responsabile dell'acquisto specificato nell'impegno. Egli deve accettare o meno l'impegno , proprio in base alla presenza della descrizione d'ordine relativa all'impegno. Quindi nella fase di raccolta ordini il responsabile si trova due insiemi di impegni, quelli accettati e quelli in attesa di descrizione d'ordine.
 
-h3. Chiusura o fallimento dell'acquisto
+h3. Chiusura dell'acquisto
 
-p. 
+p. Quando la metà dei responsabili ha dato il proprio assenso alla chiusura dell'acquisto, il responsabile che lo ha aperto può chiuderlo per l'esecuzione materiale dell'acquisto. 
 
-h3. Cortocircuiti innocui
+p. Il fatto che possa chiuderlo è puramente amministrativo, egli lo chiuderà se e quando le condizioni poste nella descrizione d'acquisto saranno raggiunte.
 
-p. ...
+p. La chiusura di un acquisto determina la restituzione automatica di tutti gli impegni che il responsabile non ha accettato e la diminuzione della propria cassa di una somma pari a tutti gli impegni accettati.
+
+p. Egli è un possesso di una descrizione d'ordine per ogni impegno accettato , e quindi è in grado di stabilire esattamente cosa deve acquistare.
+
+h3. Fallimento dell'acquisto
+
+p. Il responsabile, rispettando possibilmente i picchetti specificati nella descrizione d'ordine può rinunciare all'acquisto. In caso di rinuncia tutti gli impegni vengono restituiti ai membri che li hanno richiesti e l'acquisto viene dimenticato
+
 
