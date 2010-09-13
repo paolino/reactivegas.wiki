@@ -1,53 +1,40 @@
-h1. Motivazioni e razionale 
+h2. Introduzione
 
-h2. Decentralizzazione
+p. Il primo obiettivo  di questo progetto è permettere la gestione decentralizzata delle attività economiche di un gruppo di acquisto, per gli acquisti in regime di prepagato. Nel modello d'acquisto prepagato il denaro necessario al pagamento del bene è già stato versato nelle _casse_ del gruppo al momento della chiusura di raccolta ordini per l'acquisto del  bene.
 
-p. L'obiettivo primario di questo software è favorire la gestione decentralizzata delle attività economiche del gruppo di acquisto in regime di prepagato.
+p. Il modello perseguito prevede l'affiancamento del ruolo di cassiere al ruolo di referente, inteso qui solo come _responsabile di un acquisto_, quindi escludendo tutte le attività di analisi del mercato. I due ruoli sono quindi impersonati entrambi da ogni  *responsabile*.
 
-p. Per realizzare tale obiettivo primario vengono realizzati  i seguenti obiettivi secondari:
-* *sportello distribuito* : per permettere ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come membri del gruppo.
-* *cassa distribuita* : per eliminare la figura del cassiere unico e per sostenere i responsabili d'acquisto  nella raccolta anticipata del denaro
-* *equipollenza dei responsabili* :per parificare l'importanza di chi impegna il suo tempo per il gruppo
-* *autogoverno dei responsabili* :per eliminare il ruolo di ammnistratore 
-* *conoscenza condivisa* : per rendere trasparente al gruppo intero il lavoro dei singoli responsabili e facilitare quindi un ricambio fluido dell'apparato amministrativo 
+p. I responsabili sono il sottogruppo del gruppo di acquisto che ha la responsabilità della gestione economica del prepagato.
 
-h2. Coerenza
+p. La modalità di espressione del responsabile è quella dichiarativa, egli si assume l'onere di dichiarare i fatti economici del gruppo. L 'andamento temporale economico  del gruppo d'acquisto è scandito dalla emissione di dichiarazioni da parte dei responsabili.
 
-p. Un gruppo di acquisto gestisce il denaro dei suoi partecipanti. La delicatezza del compito richiede un fondamento ineccepibile dei meccanismi gestionali. 
+h2. Obiettivi
 
-p. Al riguardo ecco i vantaggi provvisti dall'utilizzo dal software:
-* *trasparenza* :ogni responsabile condivide con gli altri responsabili tutta, ed esattamente la stessa conoscenza.
-* *correttezza* :le operazioni effettuate da ogni responsabile sono firmate digitalmente e contestualizzate allo stato osservato della conoscenza.
-* *solidità* :ogni responsabile può mantenere  aggiornata ed operare su una copia completa della conoscenza del gruppo.
+h3. Sportello distribuito
 
-h1. Dichiarazioni
+p. Lo sportello distribuito permette ai membri del gruppo di accedere alle attività economiche del gruppo tramite uno qualsiasi dei responsabili, che li riconosca come membri del gruppo. Lo sportello generalizza una funzione del responsabile d'acquisto.
 
-p. Le operazioni effettuate dai responsabili per conto del gruppo sono semplificate in uno schema dichiarativo. Ogni responsabile è quindi tenuto alla pubblicazione delle dichiarazioni che descrivono la propria attività. 
+p. Nel modello accentrato, ad ogni acquisto , il responsabile che lo esegue si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo il denaro per l'acquisto del quale egli è responsabile.
 
-p. Per quanto impegnative nella fase di apprendimento, esse sono limitate in numero e il loro utilizzo determina in tutto e per tutto la partecipazione al sistema. 
+p. Nel modello distribuito , ad ogni acquisto, tutti i responsabili possono svolgere il lato economico dell'acquisto, incasso e impegno, lasciando al responsabile dell'acquisto solo la gestione dell'ordine, ovvero le modalità di spesa degli impegni.
 
-p. Concettualmente le dichiarazioni permettono al responsabile di eseguire le funzioni di sportello, acquisto e amministrazione.
+h3. Cassa distribuita
 
-h2. Sportello
+p. Il modello prepagato inoltre prevede che si possa mantenere presso gli sportelli una quantità di denaro ancora non impegnata in acquisti, un credito, sia essa un resto da un acquisto precedente oppure un fondo che il membro mantiene sempre positivo per evitare di dover versare fisicamente il denaro in corrispondenza ad ogni impegno.
 
-p. Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni membro del gruppo (responsabili inclusi), che è in grado di riconoscere , ovvero associare al membro richiedente  la dichiarazione, il suo nomignolo all'interno del sistema. 
+p. Presso ogni responsabile quindi si trova fisicamente una parte del denaro che i membri hanno accreditato presso il gruppo. La quantità esatta dipende dai vari flussi di cassa.  
 
-p. Le dichiarazioni di sportello hanno quindi come soggetto logico i membri che le richiedono. 
+p. I movimenti di cassa per ogni responsabile sono di tre tipi.
 
-p. Presso un responsabile , ogni membro può depositare denaro sul suo conto ,impegnare una parte del suo credito per un acquisto o semplicemente richiedere che venga associato un nomignolo alla sua persona, aprendo il suo nuovo conto.
+* Un membro accredita del denaro sul suo conto, la cassa del responsabile riceve denaro
+* Il responsabile esegue un acquisto, la cassa del responsabile perde denaro
+* Due responsabili ripianano le loro differenze di cassa, la cassa del perde o riceve denaro a seconda dei casi
 
-h2. Acquisto
+h3. Autogoverno dei responsabili
 
-p. Ogni responsabile ha il dovere di gestire le raccolte di denaro per gli acquisti da lui effettuati. 
+p. L'amministrazione dei responsabili, ovvero l'ingresso e l'uscita dal loro sottogruppo è gestita d loro stessi attraverso una raccolta di assensi.
 
-p. Oltre alla dichiarazione di apertura d'acquisto, il responsabile  ha diritto e dovere di chiudere l'acquisto con successo o di farlo fallire. Il successo di un acquisto implica l'uscita dal gruppo del denaro impegnato dai membri. Il fallimento implica il ritorno del denaro impegnato nelle casse dei membri impegnanti.
+p. Similmente essi possono impedire ad un responsabile di eseguire un acquisto.
 
-p. Infine il responsabile ha il dovere di accettare o rifiutare gli impegni di denaro per l'acquisto , in base alla presenza delle condizioni informali da lui richieste per l'impegno. 
+p. Queste due forme di autogoverno permettono ai responsabili di svolgere le loro funzioni amministrative senza la presenza di un amministratore.
 
-h2. Amministrazione
-
-p. Per evitare l'amministrazione centralizzata, tramite le dichiarazioni si gestiscono delle votazioni democratiche. 
-
-p. Ogni responsabile ha il diritto di proporre l'elezione a responsabile di un membro del gruppo, alla quale corrisponde il diritto degli altri responsabili di assentire o dissentire. Similmente ogni responsabile ha diritto di proporre l'uscita dal gruppo di responsabili di uno di essi. 
-
-p. In entrambi i casi il responsabile richiedente ha diritto di ritirare la proposta, prima che gli assensi o i dissensi raggiungano il quorum.
