@@ -1,12 +1,18 @@
 h2. Linux
 
+h3. Preliminari
+
 Gli eseguibili per linux necessitano sicuramente la libreria gmp.
 Sotto ubuntu potete installarla con 
 
   *sudo apt-get install libgmp3c2*
 
-Do per scontato che le librerie gtk siano installate per il cliente grafico.
+h3. Cliente
+
+Per installare il cliente su macchine linux scaricare il programma cliente *Reactivegas* e la descrizione dell'interfaccia *reactivegas.glade* e metterli nella stessa cartella.
+
+Se per caso mancassero  le librerie gtk controllare la propria distribuzione per installarle.
 
 h2. Windows
 
-Per windows sono necessarie le dll di gtk. Da fare con pazienza.....
+Per windows sono necessarie le dll di gtk. Da fare con pazienza..... ci vorrebbe un aiuto da un possessore di windows :)
