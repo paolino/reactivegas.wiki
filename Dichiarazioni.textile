@@ -1,21 +1,8 @@
-h3. Dichiarazioni e loro semantica
+h2. Dichiarazioni e loro semantica
 
-p. Le seguenti dichiarazioni permettono al responsabile di operare le modifiche alla conoscenza
+p. Seguono le dichiarazioni con i loro moventi, significati, effetti e alcune delle motivazioni per un rifiuto all'inserimento da parte del sistema.
 
-# versamento sul conto di un utente
-# prelievo motivato dal conto di un utente
-# ricezione saldo da un responsabile
-# nuova proposta di acquisto
-# richiesta di impegno di denaro per un utente
-# fine di una raccolta impegni
-# fallimento di una raccolta impegni
-# inserimento di un nuovo utente
-# richiesta di elezione di un nuovo responsabile
-# richiesta di revoca di un responsabile
-# parere su una questione
-# chiusura prematura di una questione
-
-h4. Versamento sul conto di un utente 
+h3. Versamento sul conto di un utente 
 
 p.  Un membro del gruppo ci ha consegnato del denaro per foraggiare il suo conto. 
 
@@ -23,7 +10,7 @@ p. La nostra cassa e il conto dell'utente vengono aumentati dell'ammontare dichi
 
 p. Questa dichiarazione non può essere rifiutata dal sistema.
 
-h4. Prelievo motivato dal conto di un utente
+h3. Prelievo motivato dal conto di un utente
 
 p. Per un motivo eccezionale, che inseriamo nella motivazione preleviamo del denaro dal conto di un utente.
 
@@ -31,7 +18,7 @@ p. Il nostro debito nei confronti del gruppo diminuisce mentre diminuisce il cre
 
 p. Questa dichiarazione può essere rifiutata se il credito dell'utente non copre il prelievo dichiarato.
 
-h4. Ricezione saldo da un responsabile
+h3. Ricezione saldo da un responsabile
 
 p. Abbiamo ritirato del denaro da un altro responsabile
 
@@ -39,7 +26,7 @@ p. Il nostro debito aumenta della stessa quantità della quale diminuisce il deb
 
 p. Questa dichiarazione non può essere rifiutata dal sistema
 
-h4. Nuova proposta di acquisto
+h3. Nuova proposta di acquisto
 
 p. Abbiamo deciso di gestire un nuovo acquisto collettivo , al quale diamo un nome
 
@@ -47,7 +34,7 @@ p. Una procedura di raccolta ordini per l'acquisto dichiarato viene aperta. Para
 
 p. La dichiarazione viene rifiutata se esiste un acquisto aperto con lo stesso nome da noi scelto.
 
-h4. Richiesta di impegno di denaro per un utente
+h3. Richiesta di impegno di denaro per un utente
 
 p. Un membro del gruppo che riconosciamo ci richiede di impegnare una parte del suo credito in un acquisto aperto.
 
@@ -55,7 +42,7 @@ p. Il credito dell'utente viene diminuito della somma impegnata e viene richiest
 
 p. La dichiarazione viene rifiutata se il credito dell'utente non copre l'impegno.
 
-h4. Fine di una raccolta impegni
+h3. Fine di una raccolta impegni
 
 p. Abbiamo deciso di chiudere la raccolta ordini per un acquisto da noi aperto, avendo raggiunto le condizioni per eseguire fisicamente l'acquisto.
 
@@ -63,7 +50,7 @@ p. Il nostro debito diminuisce della somma di tutti gli impegni accettati. Gli i
 
 p. La dichiarazione viene rifiutata se la raccolta di assensi alla chiusura dell'acquisto non ha raggiunto la maggioranza
 
-h4. Fallimento di una raccolta impegni
+h3. Fallimento di una raccolta impegni
 
 p. Abbiamo deciso di rinunciare all'esecuzione di un acquisto da noi aperto.
 
@@ -71,13 +58,13 @@ p. Tutti gli impegni , accettati e in attesa di accettazione vengono restituiti 
 
 p. La dichiarazione non può essere rifiutata dal sistema.
 
-h4. Inserimento di un nuovo utente
+h3. Inserimento di un nuovo utente
 
 p. Una persona ci ha affidato un il suo nomignolo per essere inserita nell'insieme dei membri del gruppo di acquisto.
 
 p. La dichiarazione viene rifiutata se il nomignolo fa già parte del gruppo.
 
-h4. Richiesta di elezione di un nuovo responsabile
+h3. Richiesta di elezione di un nuovo responsabile
 
 p. Abbiamo ricevuto le chiavi da un membro che richiede di entrare nel gruppo dei responsabili.
 
@@ -85,7 +72,7 @@ p. Si apre una raccolta di assensi che ha come obbiettivo l'elezione del membro 
 
 p. La dichiarazione fallisce se il membro è già eletto o è già stata richiesta la sua elezione.
 
-h4. Richiesta di revoca di un responsabile
+h3. Richiesta di revoca di un responsabile
 
 p. Abbiamo deciso di richiedere la rimozione di un responsabile dal cerchio dei responsabili.
 
@@ -94,7 +81,7 @@ p. Si apre una raccolta di assensi che ha come obbiettivo la rimozione del membr
 
 p. La dichiarazione fallisce se il membro non è un responsabile o è già stata richiesta la sua rimozione.
 
-h4. Parere su una questione
+h3. Parere su una questione
 
 p. Abbiamo deciso di dare un assenso o un dissenso su una questione aperta
 
@@ -104,8 +91,10 @@ p. Gli effetti di un parere dipendono dall'obbiettivo della raccolta assensi e d
 
 p. La dichiarazione viene rifiutata se il responsabile si è già espresso sulla questione
 
-h4. Chiusura prematura di una questione
+h3. Chiusura prematura di una questione
 
 p. Abbiamo deciso di rinunciare ad raccolta di assensi da noi aperta.
 
 p. La raccolta di assensi viene cancellata dal sistema.
+
+p. La dichiarazione viene rifiutata se il responsabile non è l'autore della raccolta.
