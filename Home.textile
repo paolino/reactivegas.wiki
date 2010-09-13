@@ -1,5 +1,0 @@
-* [[Presentazione sistema]]
-* [[Obbiettivi]]
-* [[Teoria]]
-* [[Applicativi]]
-* [[Manuali]]
