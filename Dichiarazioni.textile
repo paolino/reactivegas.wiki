@@ -17,7 +17,19 @@ p. Le seguenti dichiarazioni permettono al responsabile di operare le modifiche 
 
 h4. Versamento sul conto di un utente 
 
+p.  Un membro del gruppo ci ha consegnato del denaro per foraggiare il suo conto. 
+
+p. La nostra cassa e il conto dell'utente vengono aumentati dell'ammontare dichiarato, quindi aumenta il nostro debito nei confronti del gruppo mentre aumenta il credito del membro.
+
+p. Questa dichiarazione non può essere rifiutata dal sistema.
+
 h4. Prelievo motivato dal conto di un utente
+
+p. Per un motivo eccezionale, che inseriamo nella motivazione preleviamo del denaro dal conto di un utente.
+
+p. Il nostro debito nei confronti del gruppo diminuisce mentre diminuisce il credito dell'utente. 
+
+p. Questa dichiarazione può essere rifiutata se il credito dell'utente non copre il prelievo dichiarato.
 
 h4. Ricezione saldo da un responsabile
 
