@@ -14,6 +14,13 @@ h3. Aggiornamento di gruppo
 
 p. Qualsiasi stato, compreso l'iniziale, può evolvere al successivo con l'applicazione di un aggiornamento, meglio specificato come *aggiornamento di gruppo*. Un aggiornamento di gruppo è un semplice contenitore di *aggiornamenti individuali*. Oltre al suo carico di aggiornamenti individuali esso apporta una firma, la firma del responsabile che lo ha prodotto. 
 
+bq. Le necessità di avere gli aggiornamenti di gruppo sono due.
+Primo, lo stato deve procedere a balzi. Tra un balzo e l'altro , lo stato di riferimento per le firme, il _contesto_ deve essere lo stesso per tutti.
+Secondo, deve essere scelto un ordinamento per l'ingresso degli aggiornamenti individuali. 
+Aggiornamenti di gruppo con ordinamenti di aggiornamenti individuali diversi possono produrre stati diversi.
+Per esempio. Se un utente non ha sufficiente credito per effettuare due impegni che sono contenuti in due aggiornamenti individuali diversi, la scelta sull'ordine di ingresso dei due aggiornamenti deciderà quale dei due impegni verrà accettato.
+
+ 
 p. Tutti i responsabili possono produrre e firmare un aggiornamento di gruppo, ma è buona prassi relegare il compito ad uno solo che lo esegue quotidianamente ad un'ora stabilita.
 
 p. Anche la firma dell'aggiornamento di gruppo è _contestualizzata_ allo stato al quale l'aggiornamento si riferisce. Ogni tentativo di applicare un aggiornamento di gruppo ad uno stato diverso da quello del _contesto_ della firma è scorretto.
@@ -32,7 +39,7 @@ p. La firma delle dichiarazioni è detta impropriamente *pubblicazione* in rifer
 
 h3. Inforgiabilità delle dichiarazioni, ovvero autenticità.
 
-Senza entrare nei meandri del concetto di non forgiabilità , questa caratteristica ci assicura che tutte le dichiarazioni che abbiamo in mano sono o corrotte ,e quindi non accettabili, oppure autentiche in quanto:
+Senza entrare nei meandri del concetto di non forgiabilità , questa caratteristica ci assicura che tutte le dichiarazioni che abbiamo in mano sono, o corrotte, e quindi non accettabili, o autentiche in quanto:
 
 # associabili ad uno ed un solo responsabile , detto *autore* della dichiarazione
 # riferibili ad uno ed uno solo stato economico , detto *contesto* della dichiarazione
