@@ -33,20 +33,71 @@ p. Questa dichiarazione può essere rifiutata se il credito dell'utente non copr
 
 h4. Ricezione saldo da un responsabile
 
+p. Abbiamo ritirato del denaro da un altro responsabile
+
+p. Il nostro debito aumenta della stessa quantità della quale diminuisce il debito del donatore.
+
+p. Questa dichiarazione non può essere rifiutata dal sistema
+
 h4. Nuova proposta di acquisto
+
+p. Abbiamo deciso di gestire un nuovo acquisto collettivo , al quale diamo un nome
+
+p. Una procedura di raccolta ordini per l'acquisto dichiarato viene aperta. Parallelamente si apre una raccolta di assensi per concederci la chiusura della raccolta di ordini.
+
+p. La dichiarazione viene rifiutata se esiste un acquisto aperto con lo stesso nome da noi scelto.
 
 h4. Richiesta di impegno di denaro per un utente
 
+p. Un membro del gruppo che riconosciamo ci richiede di impegnare una parte del suo credito in un acquisto aperto.
+
+p. Il credito dell'utente viene diminuito della somma impegnata e viene richiesta l'accettazione da parte del responsabile che ha aperto l'acquisto di accettare l'impegno.
+
+p. La dichiarazione viene rifiutata se il credito dell'utente non copre l'impegno.
+
 h4. Fine di una raccolta impegni
+
+p. Abbiamo deciso di chiudere la raccolta ordini per un acquisto da noi aperto, avendo raggiunto le condizioni per eseguire fisicamente l'acquisto.
+
+p. Il nostro debito diminuisce della somma di tutti gli impegni accettati. Gli impegni sui quali non ci siamo espressi vengono restituiti agli utenti che li avevano richiesti.
+
+p. La dichiarazione viene rifiutata se la raccolta di assensi alla chiusura dell'acquisto non ha raggiunto la maggioranza
 
 h4. Fallimento di una raccolta impegni
 
+p. Abbiamo deciso di rinunciare all'esecuzione di un acquisto da noi aperto.
+
+p. Tutti gli impegni , accettati e in attesa di accettazione vengono restituiti ai membri che li avevano richiesti.
+
+p. La dichiarazione non può essere rifiutata dal sistema.
+
 h4. Inserimento di un nuovo utente
+
+p. Una persona ci ha affidato un il suo nomignolo per essere inserita nell'insieme dei membri del gruppo di acquisto.
+
+p. La dichiarazione viene rifiutata se il nomignolo fa già parte del gruppo.
 
 h4. Richiesta di elezione di un nuovo responsabile
 
+p. Abbiamo ricevuto le chiavi da un membro che richiede di entrare nel gruppo dei responsabili.
+
+p. Si apre una raccolta di assensi che ha come obbiettivo l'elezione del membro nel cerchio dei responsabili.
+
+p. La dichiarazione fallisce se il membro è già eletto o è già stata richiesta la sua elezione.
+
 h4. Richiesta di revoca di un responsabile
 
+p. Abbiamo deciso di richiedere la rimozione di un responsabile dal cerchio dei responsabili.
+
+
+p. Si apre una raccolta di assensi che ha come obbiettivo la rimozione del membro nel cerchio dei responsabili.
+
+p. La dichiarazione fallisce se il membro non è un responsabile o è già stata richiesta la sua rimozione.
+
 h4. Parere su una questione
+
+p. Abbiamo deciso di dare un assenso o un dissenso su una questione aperta
+
+p. .....
 
 h4. Chiusura prematura di una questione
