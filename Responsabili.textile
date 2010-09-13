@@ -21,7 +21,7 @@ Una amministrazione accentrata soffre del problema del ricambio. Un buon amminis
 
 Al contrario se l'amministrazione é definita distribuita , i responsabili vanno e vengono senza alcun problema per il gruppo, tanto il loro ruolo é esattamente lo stesso di ogni loro pari, il loro comportamento protocollato.
 
-h3. L'esercizio democratico.
+h2. L'esercizio democratico.
 
 Per permettere al sistema di rimanere aggiornato su chi é attualmente un responsabile e chi no, é stato necessario introdurre un meccanismo decisionale all'interno del mondo degli eventi. La promozione o l'eliminazione di un responsabile é un evento che non puó essere emesso da un singolo responsabile, o almeno é auspicabile un consenso. Dal punto di vista informatico sono due eventi collettivi che nel gruppo di responsabili esprimono il voto democratico. Per ammettere un nuovo responsabile o eliminarlo si devono raccogliere la metá piú uno degli assensi. Senza entrare nel merito della democrazia (si spera che i responsabili vengono acclamati :) ) é interessante che si possa formalizzare un sistema decisionale all'interno del gruppo , anche se nel nostro caso risulta utile solo per gli eventi sopradetti.
 
