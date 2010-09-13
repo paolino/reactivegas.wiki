@@ -8,19 +8,25 @@ p. Ogni volta che un responsabile decide di gestire un acquisto collettivo, pubb
 
 h3. Descrizione d'acquisto
 
-p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un significato doppio. Da un lato rende consapevoli i membri del gruppo sulle caratteristiche del bene e sulla tempistica di realizzazione
+p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un significato doppio. Da un lato rende consapevoli i membri del gruppo sulle caratteristiche del bene e sulla tempistica di realizzazione.  Dall'altro specifica il grado di rispetto dell'acquisto alle _regole_ del gruppo sugli acquisti. 
 
-h3. Raccolte di impegni e assensi
+h3. Raccolta di assensi alla chiusura
 
-p. ...
+p. Uno degli effetti dell'apertura di un acquisto è la creazione di una questione amministrativa per i responsabili. La maggioranza di essi deve esprimere un parere positivo  sulla questione, prima che il responsabile che ha aperto l'acquisto possa chiuderlo positivamente e quindi realizzarlo. 
+
+h3. Raccolte di ordini e relativi impegni.
+
+p. Il secondo effetto è la possibilità per i membri del gruppo di impegnare il loro denaro in una quota dell'acquisto. I membri interessati possono contattare un responsabile che li riconosca come partecipanti al gruppo e chiedere la pubblicazione di una dichiarazione di impegno di una quantità stabilita di denaro nell'acquisto. 
+
+p. Poiché è raro che un ordine per l'acquisto sia completo data la quantità di denaro , essi sono tenuti a comunicare , quando non a contrattare la quota, al responsabile dell'acquisto le voci di spesa del loro impegno all'interno dell'acquisto. Questa descrizione informale è detta *descrizione di ordine*.
 
 h3. Impegno e accettazione
 
-p. ...
+p. La dichiarazione di un impegno apre una questione amministrativa per il solo responsabile dell'acquisto specificato nell'impegno. Egli deve accettare o meno l'impegno , proprio in base alla presenza della descrizione d'ordine relativa all'impegno. Quindi nella fase di raccolta ordini il responsabile si trova due insiemi di impegni, quelli accettati e quelli in attesa di descrizione d'ordine.
 
 h3. Chiusura o fallimento dell'acquisto
 
-p. ...
+p. 
 
 h3. Cortocircuiti innocui
 
