@@ -29,7 +29,7 @@ Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni memb
 
 h2. Referenza
 
-Ogni responsabile ha diritto di aprire delle raccolte di denaro per un nuovo acquisto. Normalmente ci si riferisce a questa funzione come referenza, in quanto i gruppi di acquisto dividono verticalmente il lavoro di analisi di mercato per _beni_ e chiamano gli addetti *referenti* dei beni. Oltre all'evento di apertura d'ordine, il responsabile che la emette , ha diritto/dovere di chiudere l'ordine con successo o di far fallire l'ordine. Gli ordini aperti sono obbiettivi validi per gli impegni di denaro d parte dei membri (funzione di sportello). Il successo di un ordine implica l'uscita dal gruppo del denaro impegnato dai membri. Il fallimento implica il ritorno del denaro impegnato nelle casse dei membri.
+Ogni responsabile ha diritto di aprire delle raccolte di denaro per un nuovo acquisto. Normalmente ci si riferisce a questa funzione come referenza, in quanto i gruppi di acquisto dividono verticalmente il lavoro di analisi di mercato per _beni_ e chiamano gli addetti *referenti* dei beni. Oltre all'evento di apertura d'ordine, il responsabile che la emette , ha diritto/dovere di chiudere l'ordine con successo o di far fallire l'ordine. Gli ordini aperti sono obiettivi validi per gli impegni di denaro da parte dei membri (funzione di sportello). Il successo di un ordine implica l'uscita dal gruppo del denaro impegnato dai membri. Il fallimento implica il ritorno del denaro impegnato nelle casse dei membri.
 
 h2. Governo
 
