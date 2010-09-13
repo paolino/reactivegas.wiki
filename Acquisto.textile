@@ -1,8 +1,11 @@
 h2. Modello di riferimento
 
-p. Il modello seguito dal sistema permette ai responsabili  di gestire in maniera semplice un acquisto. I responsabili hanno il diritto di prelievo sui conti degli utenti, ma il sistema fornisce una procedura più corretta e generale per l'esecuzione degli acquisti che essi sono tenuti ad utilizzare per fornire al resto del gruppo una visione dettagliata del loro andamento.
+p. La logica più complessa del sistema è la tracciatura di un acquisto. Il modello eseguito dal sistema permette ai responsabili  di gestire in maniera semplice un acquisto. I responsabili hanno anche il diritto di prelievo sui conti degli utenti, introdotto per gestire situazioni di eccezionalità, ma il sistema fornisce una procedura corretta e generale per l'esecuzione degli acquisti. I vantaggi di seguire uno schema dichiarativo specifico rispetto all'accesso diretto ai conti utenti sono:
+* Gestione della chiusura positiva e negativa della raccolta ordini per l'acquisto
+* Gestione della fase di accettazione ordini da parte del responsabile dell'acquisto
+* Gestione del permesso a procedere da parte degli altri responsabili
 
-p. Segue una spiegazione dettagliata di tale modello.
+p. Segue una spiegazione operativa dell'esecuzione di un acquisto.
 
 h3. Apertura di un acquisto collettivo
 
@@ -10,21 +13,23 @@ p. Ogni volta che un responsabile decide di gestire un acquisto collettivo, pubb
 
 h3. Descrizione d'acquisto
 
-p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un doppio significato. Da un lato informa i membri del gruppo sulle caratteristiche dei beni in acquisto e sulla tempistica di realizzazione dell'acquisto.  Dall'altro specifica il grado di rispetto dell'acquisto alle _regole_ del gruppo. La pubblicazione della descrizione deve essere considerata indispensabile per la concessione di realizzazione dell'acquisto.
+p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un doppio significato. Da un lato informa i membri del gruppo sulle caratteristiche dei beni in acquisto e sulla tempistica di realizzazione dell'acquisto.  Dall'altro specifica il grado di rispetto delle _regole_ del gruppo che ha l'acquisto. La pubblicazione della descrizione deve essere considerata indispensabile per la concessione che il responsabile deve ottenere per chiudere la raccolta di ordini.
 
 h3. Raccolta di assensi per la chiusura dell'acquisto.
 
-p. Uno degli effetti dell'apertura di un acquisto è la creazione di una questione amministrativa per i responsabili. La maggioranza di essi deve esprimere un parere positivo  sulla questione, prima che il responsabile che ha aperto l'acquisto possa chiuderlo positivamente e quindi realizzarlo. 
+p. Uno degli effetti dell'apertura di un acquisto è la creazione di una questione amministrativa per i responsabili. La maggioranza dei responsabili deve esprimere un parere positivo, prima che il responsabile che ha aperto l'acquisto possa chiuderlo positivamente e quindi realizzarlo. 
 
 h3. Raccolte di ordini e relativi impegni.
 
-p. Il secondo effetto è la possibilità per i membri del gruppo di impegnare il loro denaro in una quota dell'acquisto. I membri interessati possono contattare un responsabile che li riconosca come partecipanti al gruppo e chiedere la pubblicazione di una dichiarazione di impegno di una quantità stabilita di denaro nell'acquisto. La somma impegnata deve essere coperta dal loro conto al momento dell'inserimento della dichiarazione.
+p. Il secondo effetto è la possibilità per i membri del gruppo di impegnare il loro denaro in una quota dell'acquisto. I membri interessati possono contattare un responsabile qualsiasi che li riconosca come partecipanti al gruppo e chiedere la pubblicazione di una dichiarazione di impegno di una quantità stabilita di denaro nell'acquisto. La somma impegnata deve essere coperta dal loro conto al momento dell'inserimento della dichiarazione.
 
-p. E' raro che un ordine per un acquisto sia completo data la quantità di denaro impegnata. Deve quindi esistere una relazione informale tra il responsabile dell'acquisto e il membro impegnante per stabilire le modalità di spesa dell'impegno. La descrizione informale della spesa per un impegno è detta *descrizione di ordine*.
+p. E' raro che un ordine di un membro per un acquisto sia accettabile data solo la quantità di denaro impegnata. Deve quindi esistere una relazione informale tra il responsabile dell'acquisto e il membro impegnante per stabilire le modalità di spesa dell'impegno dichiarato. La descrizione informale della spesa per un impegno è detta *descrizione di ordine*.
 
 h3. Impegno e accettazione
 
-p. La dichiarazione di un impegno apre una questione amministrativa per il responsabile dell'acquisto specificato nell'impegno. La questione amministrativa legata ad ogni impegno si chiude quando il responsabile riceve la descrizione d'ordine e quindi accetta l'impegno. Quindi nella fase di raccolta impegni, per ogni acquisto il sistema ricorda due insiemi di impegni, quelli accettati e quelli in attesa di descrizione d'ordine.  
+p. La dichiarazione di un impegno apre una questione amministrativa per il responsabile dell'acquisto specificato nell'impegno. La questione amministrativa legata ad ogni impegno si chiude quando il responsabile riceve la descrizione d'ordine e quindi accetta l'impegno. Quindi nella fase di raccolta impegni, per ogni acquisto il sistema ricorda due insiemi di impegni, quelli accettati e quelli in attesa di descrizione d'ordine.
+
+p. Vale la pena notare che il responsabile d'acquisto può non essere in grado di associare il nome del membro alla persona fisica. Il compito di riconoscimento ricade sul responsabile che dichiara l'impegno per il membro. Ogni descrizione d'ordine che il responsabile riceve è valida in quanto associabile tramite il nome dell'utente ad una dichiarazione di impegno.
 
 h3. Chiusura dell'acquisto
 
@@ -32,12 +37,14 @@ p. Quando la metà dei responsabili ha dato il proprio assenso alla chiusura di 
 
 p. Il fatto che possa chiuderlo è puramente amministrativo, egli lo chiuderà se e quando le condizioni da lui inserite nella descrizione d'acquisto saranno raggiunte.
 
-p. La chiusura di un acquisto determina la restituzione automatica di tutti gli impegni che il responsabile non ha accettato e la diminuzione della propria cassa di una somma pari a tutti gli impegni accettati.
+p. Al momento della chiusura egli è un possesso di una descrizione d'ordine per ogni impegno accettato , e quindi è in grado di stabilire esattamente cosa deve acquistare.
 
-p. Egli è un possesso di una descrizione d'ordine per ogni impegno accettato , e quindi è in grado di stabilire esattamente cosa deve acquistare.
+p. La chiusura di un acquisto determina la restituzione automatica di tutti gli impegni che il responsabile non ha accettato e la diminuzione della propria cassa di una somma pari a tutti gli impegni accettati. La sua cassa quindi viene diminuita dei soldi che lui spende nell'acquisto reale.
+
+p. La diminuzione di cassa può risultare in un valore negativo. Egli si può rivolgere ai responsabili con cassa positiva per ricevere una somma così da portarsi in positivo e realizzare l'acquisto con il denaro dei membri che hanno ordinato. Può rimandare questa operazione al prossimo incontro se può anticipare il denaro mancante.
 
 h3. Fallimento dell'acquisto
 
-p. Il responsabile, rispettando possibilmente i picchetti specificati nella descrizione d'ordine può rinunciare all'acquisto. In caso di rinuncia tutti gli impegni vengono restituiti ai membri che li hanno richiesti e l'acquisto viene dimenticato
+p. Il responsabile, rispettando possibilmente i picchetti specificati nella descrizione d'acquisto può rinunciare all'acquisto. In caso di rinuncia tutti gli impegni, accettati e non, vengono restituiti ai membri che li hanno richiesti e l'acquisto viene dimenticato.
 
 
