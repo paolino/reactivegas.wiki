@@ -1,0 +1,40 @@
+h3. Dichiarazioni e loro semantica
+
+p. Le seguenti dichiarazioni permettono al responsabile di operare le modifiche alla conoscenza
+
+# versamento sul conto di un utente
+# prelievo motivato dal conto di un utente
+# ricezione saldo da un responsabile
+# nuova proposta di acquisto
+# richiesta di impegno di denaro per un utente
+# fine di una raccolta impegni
+# fallimento di una raccolta impegni
+# inserimento di un nuovo utente
+# richiesta di elezione di un nuovo responsabile
+# richiesta di revoca di un responsabile
+# parere su una questione
+# chiusura prematura di una questione
+
+h4. Versamento sul conto di un utente 
+
+h4. Prelievo motivato dal conto di un utente
+
+h4. Ricezione saldo da un responsabile
+
+h4. Nuova proposta di acquisto
+
+h4. Richiesta di impegno di denaro per un utente
+
+h4. Fine di una raccolta impegni
+
+h4. Fallimento di una raccolta impegni
+
+h4. Inserimento di un nuovo utente
+
+h4. Richiesta di elezione di un nuovo responsabile
+
+h4. Richiesta di revoca di un responsabile
+
+h4. Parere su una questione
+
+h4. Chiusura prematura di una questione
