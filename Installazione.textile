@@ -1,18 +1,9 @@
-h2. Linux
+h2. Introduzione
 
-h3. Preliminari
+Il software coincide con un solo programma. L'utente dedica al programma una cartella, dove il programma deve risiedere. 
+Sono disponibili le versioni per linux, windows e osx. Per altre piattaforme è necessario possedere una installazione recente del compilatore haskell ghc, e un compilatore C .
 
-Gli eseguibili per linux necessitano sicuramente la libreria gmp.
-Sotto ubuntu potete installarla con 
+h3. Preliminari.
 
-  *sudo apt-get install libgmp3c2*
-
-h3. Cliente
-
-Per installare il cliente su macchine linux scaricare il programma cliente *Reactivegas* e la descrizione dell'interfaccia *reactivegas.glade* e metterli nella stessa cartella.
-
-Se per caso mancassero  le librerie gtk controllare la propria distribuzione per installarle.
-
-h2. Windows
-
-Per windows sono necessarie le dll di gtk. Da fare con pazienza..... ci vorrebbe un aiuto da un possessore di windows :)
+I responsabili iniziali del gruppo vanno scelti in base alla loro disponibilità presso il resto del gruppo.  E' corretto, in generale introdurre i referenti se sono gli esecutori materiali degli acquisti , ma  la caratteristica più importante per un responsabile è la reperibilità.
+I responsabili quindi si riuniscono per comunicarsi vicendevolmente i nomi con i quali saranno riconosciuti dal gruppo. L'incontro è necessario per risolvere eventuali casi di omonimia, ma anche per sapere chi è chi.
