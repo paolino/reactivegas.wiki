@@ -2,6 +2,8 @@ h2. Come si prova il programma
 
 Create una cartella nuova e dalla pagina di download scaricateci il cliente per il vostro sistema e il file _configurazione_.
 Con quella configurazione il cliente interroga un server di prova dove agisce un gruppo di acquisto farlocco.
-Il cliente si aggiorna automaticamente sullo stato attuale del gruppo, per cui potete effettuare le _interrogazioni_.
-Se volete partecipare al gruppo farlocco, producendo i vostri eventi createvi delle chiavi nella pagina di amministrazione del cliente e speditele a me, che provvederó a emettere un evento di elezione. Naturalmente per essere eletti sará necessario raccogliere il 50% degli assensi tra i partecipanti ! 
+Lanciate pure il cliente che si aggiorna automaticamente sullo stato attuale del gruppo, per cui potete effettuare le _interrogazioni_.
+Se volete partecipare al gruppo farlocco, producendo i vostri eventi createvi delle chiavi nella pagina di amministrazione del cliente e speditele via mail a me, che provvederó a emettere un evento di elezione. Naturalmente per essere eletti sará necessario raccogliere il 50% degli assensi tra i partecipanti ! 
+
+Buon divertimento 
 
