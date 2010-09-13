@@ -1,21 +1,24 @@
-h2. Il potere dei responsabili.
+h3. Il potere dei responsabili.
 
-p. I responsabili possono essere visti con accezione negativa come un gruppo di potere all'interno del gruppo di acquisto. In realtà essi sono , presi singolarmente meno potenti dei vecchi referenti. Infatti nel vecchio schema , ai referenti si consegna il denaro per l'acquisto che essi gestiscono in maniera opaca. Nel sistema distribuito, i responsabili hanno l'obbligo di dichiarare tutti i fatti economici che li hanno riguardati, e gestiscono in maniera collettiva una parte del compito che prima era completamente nelle mani del referente. Comunque sia il taglio che viene dato alla figura del responsabile è quella di un servizio e i suoi poteri sono principalmente dei doveri.
-Seguono alcune considerazioni sull'ambiente di lavoro dei responsabili. 
+p. I responsabili possono essere visti con accezione negativa come un gruppo di potere all'interno del gruppo di acquisto. In realtà essi sono, presi singolarmente, meno potenti dei vecchi referenti. Infatti nel vecchio schema, ai referenti si consegna il denaro per l'acquisto che essi gestiscono in maniera opaca. Nel sistema distribuito, i responsabili hanno l'obbligo di dichiarare tutti i fatti economici che li hanno riguardati, e gestiscono in maniera collettiva una parte del compito che prima era completamente nelle mani del referente. Comunque sia il taglio che viene dato alla figura del responsabile è quella di un servizio e i suoi poteri sono sostanzialmente dei doveri.
 
-h3. La conoscenza o stato economico.
+h3. I doveri dei responsabili.
 
-p. I responsabili sono tecnicamente la parte del gruppo che può modificare lo stato economico del gruppo, detta conoscenza. Le loro modifiche avvengono attraverso delle dichiarazioni. Quindi la conoscenza si può sempre ricostruire completamente _sommando_ tutte le dichiarazioni dei responsabili dall'apertura del gruppo al sistema.
+p. I responsabili devono conoscere la semantica delle [[Dichiarazioni]] , devono controllare periodicamente lo stato economico del gruppo (vedi [[Conoscenza]]), e devono pubblicare il prima possibile tutte le dichiarazioni che riguardano il loro agire economico.
 
-p. Chiunque sia in possesso di tutte le dichiarazioni dei responsabili dall'inizio dei tempi, assieme allo stato iniziale del gruppo può ricostruire la conoscenza .
+p. Per capire il significato delle dichiarazioni, basta osservare gli altri responsabili lavorare, e , grazie alle caratteristiche della [[Conoscenza]], possono effettuare tutte le prove di dichiarazione che vogliono, osservando gli effetti su una copia di quella ufficiale.
 
-h3. Le dichiarazioni sono non forgiabili. 
+p. Il controllo periodico della conoscenza è obbligatorio per svolgere le funzioni amministrative che necessitano la partecipazione di almeno metà dei responsabili. Un altro buon motivo per controllarla è il loro obbligo di accettare o rigettare gli impegni (vedi [[Acquisto]]) dei partecipanti ad ogni acquisto del quale sono gli artefici.
 
-Senza entrare nel come questo sia possibile , questa caratteristica ci permette di essere sicuri che tutte le dichiarazioni che abbiamo in mano sono:
-# associabili ad uno ed un solo responsabile, detto *autore* della dichiarazione
-# riferibili ad uno stato economico preciso nel tempo, detto *contesto* della dichiarazione
+p. Il dovere a pubblicare le dichiarazioni che li hanno riguardati nella giornata è nei confronti dei membri che si sono affidati a loro come sportello. I membri che accreditano del denaro o che ne impegnano una parte presso un responsabile si aspettano una certa immediatezza nell'osservare l'effetto della loro azione nella conoscenza.
 
-Il metodo col quale possiamo osservare la correttezza di queste caratteristiche è chiamato _firma digitale_ . Semplificando leggermente lo schema, possiamo dire che ogni dichiarazione è accompagnata da una firma, che ci permette di assicurarci che l'autore è il tal responsabile e non un altro e che quella dichiarazione è valida solamente se il contesto è tale e non un altro. In parole povere possiamo sempre dire +questa dichiarazione è stata fatta dal responsabile *tizio* nel momento in cui lo stato economico del gruppo era *questo*+
+h3. I piaceri dei responsabili.
+
+p. Il piacere maggiore è quello di partecipare alla gestione di flussi di denaro relativamente complessi ed essere sicuri che gli effetti sono corretti, nonostante lo sforzo da parte loro sia minimo.
+
+p. Altro piacere è quello di poter lasciare la loro posizione di responsabile in qualsiasi momento , senza impedire il funzionamento del gruppo. Questa caratteristica è uno dei grandi risultati delle reti tra pari "P2P":http://it.wikipedia.org/wiki/P2p alle  quali questo progetto deve l'ispirazione.
+
+
 
 
 
