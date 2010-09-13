@@ -10,7 +10,7 @@ Senza entrare nei meandri del concetto di non forgiabilità , questa caratterist
 # associabili ad uno ed un solo responsabile, detto *autore* della dichiarazione
 # riferibili ad uno stato economico preciso nel tempo, detto *contesto* della dichiarazione
 
-p. Il metodo col quale possiamo osservare la correttezza di queste caratteristiche è chiamato _firma digitale_ . Semplificando leggermente lo schema, possiamo dire che ogni dichiarazione è accompagnata da una firma, che ci permette di assicurarci che l'autore è il tal responsabile e non un altro e che quella dichiarazione è valida solamente se il contesto è tale e non un altro. In parole povere possiamo sempre dire +questa dichiarazione è stata fatta dal responsabile *tizio* nel momento in cui lo stato economico del gruppo era *questo*+
+p. Il metodo col quale possiamo osservare la correttezza di queste caratteristiche è chiamato _firma digitale_ . Semplificando leggermente lo schema reale (vedi [[Aggiornamenti]]) , possiamo dire che ogni dichiarazione è accompagnata da una firma, che ci permette di assicurarci che l'autore è il tal responsabile e non un altro e che quella dichiarazione è valida solamente se il contesto è tale e non un altro. In parole povere possiamo sempre dire +questa dichiarazione è stata fatta dal responsabile *tizio* nel momento in cui lo stato economico del gruppo era *questo*+
 
 p. La forza della non forgiabilità delle dichiarazioni sta quindi nella possibilità di mantenerle dove ci pare, non abbiamo bisogno di una cassaforte per essere sicuri che non vengano manomesse. Esse non possono essere manomesse, qualsiasi tipo di manomissione richiederebbe una nuova firma, per renderle autentiche
 
