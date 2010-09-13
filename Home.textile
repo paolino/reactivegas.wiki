@@ -3,17 +3,34 @@ h1. Motivazioni e razionale
 h2. Decentralizzazione
 
 Obiettivo primario é permettere la decentralizzazione delle attivitá amministrative del gruppo di acquisto.
-Un elenco informale delle implicazioni :
-* permettere ai membri del gruppo di accedere alle attivitá economiche tramite uno qualsiasi dei responsabili
-* sollevare completamente il cassiere dal suo ruolo, realizzando un sistema di cassa distribuita tra i responsabili
-* parificare la dignitá di chi impegna il suo tempo per tenere  correttamente in funzione le attivitá
-* praticare la democrazia , quando é necessario
-* permettere un ricambio fluido dell'apparato amministrativo 
+Ecco un elenco informale degli effetti e delle loro implicazioni :
+* *sportello distribuito* :permettere ai membri del gruppo di accedere alle attivitá economiche tramite uno qualsiasi dei responsabili 
+* *cassa distribuita* :sollevare completamente il cassiere dal suo ruolo, realizzando un sistema di cassa distribuita tra i responsabili 
+* *equipotenza dei responsabili* :parificare la dignitá di chi impegna il suo tempo per tenere  correttamente in funzione le attivitá 
+* *autogoverno dei responsabili* :praticare la democrazia , quando é necessario 
+* *conoscenza condivisa* : permettere un ricambio fluido dell'apparato amministrativo 
 
-h2. Trasparenza,  correttezza , soliditá
+h2. Coerenza
 
-* Ogni individuo del gruppo di responsabili condivide con gli altri tutta, ed esattamente la stessa conoscenza.
-* Gli eventi emessi da ogni responsabile sono firmati digitalmente e contestualizzati allo stato attuale della conoscenza
-* Ogni responsabile possiede una copia completa dello stato del gruppo.
+Un gruppo di acquisto gestisce il denaro dei suoi membri, senza scopo di lucro. La delicatezza del compito richiede un fondamento ineccepibile dei meccanismi gestionali. 
+Ecco il modello eseguito dal software:
 
+* *trasparenza* :ogni responsabile condivide con gli altri tutta, ed esattamente la stessa conoscenza.
+* *correttezza* :le operazioni effettuate da ogni responsabile sono firmate digitalmente e contestualizzate allo stato attuale della conoscenza.
+* *soliditá* :ogni responsabile possiede una copia completa della conoscenza del gruppo.
 
+h1. Eventi
+
+Le operazioni effettuate dai responsabili per conto del gruppo sono semplificate in uno schema ad eventi. Ogni responsabile é quindi tenuto alla pubblicazione di eventi che descrivono la propria attivitá.
+
+h2. Sportello
+
+Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni membro del gruppo (responsabili inclusi). Quindi una parte degli eventi servono a descrivere operazioni che hanno come soggetto logico i membri. Presso un responsabile , ogni membro puó depositare denaro sul suo conto di membro o impegnare una parte del suo credito per un acquisto.
+
+h2. Referenza
+
+Ogni responsabile ha diritto di aprire delle raccolte di denaro per un nuovo acquisto. Normalmente ci si riferisce a questa funzione come referenza, in quanto i gruppi di acquisto dividono verticalmente il lavoro di analisi di mercato per _beni_. Oltre all'evento di apertura d'ordine, il responsabile che la emette , ha diritto/dovere di chiudere l'ordine con successo o di far fallire l'ordine. Gli ordini aperti sono obbiettivi validi per gli impegni di denaro d parte dei membri (funzione di sportello). Il successo di un ordine implica l'uscita dal gruppo del denaro impegnato dai membri. Il fallimento implica il ritorno del denaro impegnato nelle casse dei membri.
+
+h2. Governo
+
+Ogni responsabile ha il diritto di proporre l'elezione a responsabile di un membro del gruppo, alla quale corrisponde il diritto degli altri responsabili di assentire. Similmente ogni responsabile ha diritto di proporre l'estromissione dal gruppo di responsabili di uno di essi, al quale corrisponde il diritto di assentire degli altri. In entrambi i casi il responsabile richiedente ha diritto di ritirare la proposta.
