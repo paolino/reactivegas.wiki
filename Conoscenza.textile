@@ -1,0 +1,17 @@
+h3. La conoscenza o stato economico.
+
+p. I responsabili sono la parte del gruppo che può modificare lo stato economico del gruppo, detta conoscenza. Le loro modifiche avvengono attraverso delle dichiarazioni. Quindi la conoscenza si può sempre ricostruire completamente _sommando_ tutte le dichiarazioni dei responsabili dall'apertura del gruppo al sistema.
+
+p. Chiunque sia in possesso di tutte le dichiarazioni dei responsabili dall'inizio dei tempi, assieme allo stato iniziale del gruppo può ricostruire la conoscenza attuale.
+
+h3. Le dichiarazioni non sono forgiabili, ovvero esse sono autentiche.
+
+Senza entrare nei meandri del concetto di non forgiabilità , questa caratteristica ci permette di essere sicuri che tutte le dichiarazioni che abbiamo in mano sono o corrotte ,e quindi non accettabili, oppure:
+# associabili ad uno ed un solo responsabile, detto *autore* della dichiarazione
+# riferibili ad uno stato economico preciso nel tempo, detto *contesto* della dichiarazione
+
+p. Il metodo col quale possiamo osservare la correttezza di queste caratteristiche è chiamato _firma digitale_ . Semplificando leggermente lo schema, possiamo dire che ogni dichiarazione è accompagnata da una firma, che ci permette di assicurarci che l'autore è il tal responsabile e non un altro e che quella dichiarazione è valida solamente se il contesto è tale e non un altro. In parole povere possiamo sempre dire +questa dichiarazione è stata fatta dal responsabile *tizio* nel momento in cui lo stato economico del gruppo era *questo*+
+
+p. La forza della non forgiabilità delle dichiarazioni sta quindi nella possibilità di mantenerle dove ci pare, non abbiamo bisogno di una cassaforte per essere sicuri che non vengano manomesse. Esse non possono essere manomesse, qualsiasi tipo di manomissione richiederebbe una nuova firma, per renderle autentiche
+
+p. Rimane il problema di non perdere le dichiarazioni, che è facilmente risolubile, basta mantenere sincronizzate molte copie. Per esempio ogni responsabile può mantenerne una copia, e quindi ricostruire  lo stato economico del gruppo a suo piacimento.
