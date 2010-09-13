@@ -1,2 +1,1 @@
-* *Ampliamento del report.* L'ampliamento prevede la tracciatura degli ultimi N movimenti per utente e per responsabile. Il framework è già a posto. Manca da decidere se usare sql o un file, propendo per la seconda.
-* *Eliminazione storico acquisti nello stato.* Che ha come conseguenza liberare il vincolo dell'irripetibilità del nome. Si passerebbe a mostrare gli ultimi N chiusi nel report. Lo stato in memoria perderebbe quindi la crescita lineare negli  acquisti chiusi. Ottimo.
+* Studiare l'integrazione del progetto con gli altri framework per i gruppi di acquisto. Studiare un modello di report sql sufficiente agli altri framework per mantenersi aggiornati sullo stato economico del gruppo.
