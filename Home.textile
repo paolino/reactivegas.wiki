@@ -1,14 +1,22 @@
-h2. Prepagato e responsabili
+h3. Prepagato
 
 p. L'obiettivo  di questo progetto è fornire un supporto informatico alla gestione  delle attività economiche di un gruppo di acquisto, per  i gruppi che utilizzano il *prepagato* come metodo di raccolta denaro. Nel prepagato, il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della realizzazione dell'acquisto.
 
-p. Il sistema *reactivegas* prevede l'affiancamento del ruolo di _cassiere_ al ruolo di _referente di bene_. I referenti di bene , detti semplicemente referenti hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per il prodotto da loro referenziato. Solitamente essi si trovano a gestire anche l'acquisto. Il sistema considera separata quest'ultima funzione dalla figura del referente e la incorpora a quella del cassiere. 
+h3. Responsabili
 
-p. I responsabili sono il sottogruppo dei partecipanti al gruppo di acquisto che tracciano i movimenti di denaro del prepagato. I _referenti_  impegnati ad eseguire gli acquisti dei prodotti per i quali ricercano il mercato, devono partecipare al gruppo come responsabili in quanto attori economici. I referenti devono delegare la gestione economica di un acquisto ad un responsabile se non possono accedere al sistema telematico.
+p. Il sistema *reactivegas* prevede il tracciamento delle operazioni economiche attraverso le dichiarazioni di un sottogruppo del gruppo di acquisto. I membri del sottogruppo sono chiamati *responsabili*. Con le loro dichiarazioni essi mantengono aggiornato il sistema informatico. Le loro dichiarazioni rispecchiano gli avvenimenti economici del gruppo di acquisto.
+
+p. I referenti di bene , detti semplicemente referenti, hanno in tutti i gruppi di acquisto la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. Il sistema informatico separa la funzione di responsabile d'acquisto da quella di referente di bene e affida al responsabile d'acquisto il compito supplementare di *cassiere*.
+
+p. Contrariamente alla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili, che sono quindi equivalenti rispetto al resto del gruppo. 
+
+bq. I referenti che normalmente eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile se non possono accedere al sistema telematico.
+
+h3 . Dichiarazioni
 
 p. La modalità di espressione del responsabile è dichiarativa. Egli si assume l'onere di dichiarare i fatti economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
-h2. Obiettivi
+h2. Obiettivi del sistema reactivegas
 
 h3. Sportello distribuito
 
