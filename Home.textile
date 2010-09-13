@@ -2,18 +2,18 @@ h1. Motivazioni e razionale
 
 h2. Decentralizzazione
 
-Obiettivo primario é permettere la decentralizzazione delle attivitá amministrative del gruppo di acquisto.
-Ecco un elenco informale degli effetti e delle loro implicazioni :
-* *sportello distribuito* :permettere ai membri del gruppo di accedere alle attivitá economiche tramite uno qualsiasi dei responsabili 
-* *cassa distribuita* :sollevare completamente il cassiere dal suo ruolo, realizzando un sistema di cassa distribuita tra i responsabili 
-* *equipotenza dei responsabili* :parificare la dignitá di chi impegna il suo tempo per tenere  correttamente in funzione le attivitá 
-* *autogoverno dei responsabili* :praticare la democrazia , quando é necessario 
-* *conoscenza condivisa* : permettere un ricambio fluido dell'apparato amministrativo 
+Obiettivo primario di questo lavoro é permettere la decentralizzazione delle attivitá amministrative del gruppo di acquisto.
+L'obiettivo primario ha le seguenti implicazioni:
+* *sportello distribuito* :permette ai membri del gruppo di accedere alle attivitá economiche del gruppo  tramite uno qualsiasi dei responsabili.
+* *cassa distribuita* :elimina la figura del cassiere unico, necessario per i pagamenti anticipati, realizzando un sistema di cassa distribuita tra i responsabili 
+* *equipotenza dei responsabili* :parifica l'importanza di chi impegna il suo tempo per tenere correttamente in funzione le attivitá 
+* *autogoverno dei responsabili* :impone la democrazia nelle scelte , quando é necessario 
+* *conoscenza condivisa* : rende trasparente al gruppo intero il lavoro dei singoli responsabili e permette un ricambio fluido dell'apparato amministrativo 
 
 h2. Coerenza
 
 Un gruppo di acquisto gestisce il denaro dei suoi membri, senza scopo di lucro. La delicatezza del compito richiede un fondamento ineccepibile dei meccanismi gestionali. 
-Ecco il modello eseguito dal software:
+I vantaggi provvisti dall'utilizzo dal software:
 
 * *trasparenza* :ogni responsabile condivide con gli altri tutta, ed esattamente la stessa conoscenza.
 * *correttezza* :le operazioni effettuate da ogni responsabile sono firmate digitalmente e contestualizzate allo stato attuale della conoscenza.
@@ -25,7 +25,7 @@ Le operazioni effettuate dai responsabili per conto del gruppo sono semplificate
 
 h2. Sportello
 
-Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni membro del gruppo (responsabili inclusi). Quindi una parte degli eventi servono a descrivere operazioni che hanno come soggetto logico i membri. Presso un responsabile , ogni membro puó depositare denaro sul suo conto di membro o impegnare una parte del suo credito per un acquisto.
+Ogni responsabile esegue la sua funzione di sportello nei confronti di ogni membro del gruppo (responsabili inclusi). Quindi una parte degli eventi servono a descrivere operazioni che hanno come soggetto i membri. Presso un responsabile , ogni membro puó depositare denaro sul suo conto di membro o impegnare una parte del suo credito per un acquisto.
 
 h2. Referenza
 
