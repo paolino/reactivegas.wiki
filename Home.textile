@@ -32,9 +32,9 @@ p. I movimenti di cassa per ogni responsabile sono di tre tipi.
 
 h3. Autogoverno dei responsabili
 
-p. L'amministrazione dei responsabili, ovvero l'ingresso e l'uscita dal loro sottogruppo è gestita d loro stessi attraverso una raccolta di assensi.
+p. L'amministrazione dei responsabili, ovvero l'ingresso e l'uscita dal loro sottogruppo dei membri è gestita da loro stessi attraverso una raccolta di assensi.
 
-p. Similmente essi possono impedire ad un responsabile di eseguire un acquisto.
+p. Similmente essi possono impedire ad un responsabile di eseguire un acquisto, non concedendo l'assenso per la chiusura della fase di raccolta ordini.
 
-p. Queste due forme di autogoverno permettono ai responsabili di svolgere le loro funzioni amministrative senza la presenza di un amministratore.
+p. Queste due forme di autogoverno permettono ai responsabili di svolgere le loro funzioni amministrative senza la presenza di un amministratore, che risulterebbe un ruolo superiore, anch'esso da gestire.
 
