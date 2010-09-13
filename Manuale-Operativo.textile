@@ -2,62 +2,30 @@ h1. Operazioni di partenza
 
 Questo manuale percorre i passi necessari a far partire il sistema per un gruppo di acquisto. 
 I responsabili del gruppo devono possedere un elaboratore e avere un accesso alla rete. Non é necessaria la banda larga.
-Il manuale entra anche nelle operazioni per lanciare il servizio in rete, che pochi gruppi possono permettersi.
-Per ovviare al costo dell'affitto di una macchina dedicata (gli hosting a buon mercato  non prevedono l'utilizzo di software del cliente come servente) , ci si puó consorziare o utilizzare il [[servizio|Supporto ]] da noi offerto pagando un contributo annuo per l'affitto del servente e  anche per lo sviluppo del sistema.
+Il manuale entra nella seconda parte anche nelle operazioni per lanciare il servizio in rete, che pochi gruppi possono permettersi.
+Per ovviare al costo dell'affitto di una macchina dedicata , ci si puó consorziare o utilizzare il [[servizio|Supporto ]] da noi offerto pagando un contributo annuo per l'affitto del servente e  anche per lo sviluppo del sistema.
 
 h2. Preliminari
 
-Scaricando il software si trovano 5 programmi nella cartella. Ogni responsabile ha bisogno solo di NuoveChiavi e PatchResponsabile e quindi
-li metterá entrambi in una cartella vuota, detta cartella di lavoro. 
+Scaricando il software si trovano 3 programmi nella cartella. Ogni responsabile ha bisogno solo del programma Cliente che quindi metterá  in una cartella vuota, detta cartella di lavoro. Il programma Server é utile solo in caso si voglia aprire il servizio .
 
-Uno dei responsabili (_probabilmente chi sta leggendo il manuale_) prepara oltre alla sua cartella , altre due cartelle. Nella prima copia NuoveChiavi e StatoIniziale e PatchSincronizzatore, nella seconda solo Server.
-
-bq. D'ora in poi ci riferiremo alle cartelle supplementari come a quella del sincronizzatore e del servente.
+Uno dei responsabili (_probabilmente chi sta leggendo il manuale_) mette nella sua cartella anche Boot. D'ora in poi , in questo documento, tale responsabile sará chiamato *sincronizzatore*. Vedere anche [[ la documentazione|Sincronizzazione ]] relativa. 
 
 h2. Creazione delle chiavi per il gruppo responsabili. 
 
-Ogni responsabile crea la sua coppia di chiavi nella sua cartella della sua macchina. La chiave privata gli rimane come unica copia , mentre la pubblica  viene raccolta con le altre chiavi pubbliche dei responsabili. La raccolta puó avvenire via mail o per incontro, non ha molta importanza. 
+Ogni responsabile crea la sua chiave (formata da due file) nella sua cartella della sua macchina. La parte privata gli rimane come unica copia , mentre la parte pubblica  viene raccolta con le altre parti pubbliche di chiave dei responsabili, presso il sincronizzatore. La raccolta puó avvenire via mail o per incontro, non ha molta importanza. Finita questa operazione , tutte le parti pubbliche delle chiavi dei responsabili iniziali, si trovano presso il sincronizzatore , nella sua cartella di lavoro. 
 
-Anche nella cartella del sincronizzatore vengono create le sue chiavi , introducendo *sincronizzatore* come nome
-Il programma da usare é NuoveChiavi, che chiede un nome e per quel nome crea due file , nome.publ e nome.priv , nella 
-cartella di lavoro 
+h2. Preparazione dello stato iniziale e del biglietto di partecipazione per il servente.
 
-La chiave pubblica del sincronizzatore deve essere conosciuta a tutti i responsabili, mentre la privata deve essere affidata ad uno solo alla
-volta. [[Impotenza del sincronizzatore|Sincronizzatore ]]
+Il sincronizzatore crea la sua chiave di responsabile e anche quella per il nome _sincronizzatore_, che si vanno ad aggiungere alle parti pubbliche. Ora lanciando il programma Boot, e impostato un nome per il gruppo, viene creato il file "stato" e il file suffissato _gruppo_.
 
-bq. Alla fine della operazione ogni responsabile deve avere nella sua cartella di lavoro, la chiave pubblica del sincronizzatore e la sua chiave privata, mentre nella cartella del sincronizzatore devono esserci tutte la chiavi pubbliche dei responsabili e la sua chiave privata.
+h2. Preparazione delle cartelle dei responsabili.
 
-h2. Creazione dello stato iniziale.
+Il sincronizzatore spedisce il file "stato" e il file "sincronizzatore.publ" a tutti i responsabili che li mettono nella loro cartella di lavoro.
+Il file suffissato gruppo deve essere mandato all'amministratore del servizio. 
 
-Lo stato iniziale del gruppo deve contenere solo il fatto che i responsabili del gruppo sono stati eletti. 
+h2. Operativitá
+Il gruppo é operativo, ogni responsabile puó eseguire il suo Cliente e cominciare a produrre eventi. Il sincronizzatore esegue con frequenza stabilita nel gruppo l'operazione si sincronizzione, oltre a produrre le i suoi eventi come responsabile.
 
-Il programma da usare é StatoIniziale, che legge tutte le chiavi pubbliche nella cartella e crea il file "iniziale" e "iniziale.server" corrispondenti entrambi allo stato iniziale . Il primo é lo stato nella forma adatta ai responsabili , il secondo in quella adatta al servizio. (_vedi sotto_)
-
-Lo stato deve essere copiato in tutte le cartelle di lavoro dei responsabili e del servente nelle forme corrette
-
-bq. Alla fine dell'operazione ogni responsabile ha 3 files nella cartella di lavoro. La sua chiave privata, quella pubblica del sincronizzatore e lo stato iniziale. Nella cartella del sincronizzatore si trova la sua chiave privata e  il file "iniziale"  .In quella del servente il  file "iniziale.server" e la chiave pubblica del sincronizzatore.
-
-h2. Boot del servizio in rete.
-
-h3. Nel caso si possieda una macchina in rete
-
-La cartella del servente deve essere copiata su una macchina sempre presente in rete, che d'ora in poi identifichiamo come *host* intendendo in suo nome internet con eventuale suffisso di porta. Il servizio sale sulla 9090 con il programma Server, altrimenti specificare una porta diversa come argomento.
-
-h3. Nel caso ci si appoggi ad un servizio giá aperto
-
-È necessario spedire all'amministratore del servizio la cartella  del servente. 
-
-h2. Come i responsabili aggiungono gli eventi
-
-Il programma PatchResponsabile , lanciato nella cartella di lavoro , vi offre un percorso per la costruzione di nuovi [[eventi|Eventi]] relativi allo stato attuale del gruppo. Il programma prende come argomento l'host del servizio e attraverso domande conduce alla produzione di una patch, un insieme di eventi da aggiungere alla conoscenza del gruppo. 
-
-h3. Cosa fa PatchResponsabile in rete
-
-Il programma contatta il servente e si fa mandare tutti gli aggiornamenti necessari a portare il file di stato nella situazione che é attuale per tutti i responsabili, tipicamente quella determinata fino all'arrivo degli eventi del giorno prima, poi forma la patch con le domande al responsabile e la consegna al servente affinché venga inserita nel prossimo aggiornamento.
-
-h2. Intervento di sincronizzazione
-
-La cartella del sincronizzatore rimane in mano ad una persona (_sempre quella che sta leggendo :) _), egli ha la responsabilitá supplementare di lanciare PatchSincronizzatore ogni sera per formare l'aggiornamento quotidiano condiviso da tutti i responsabili.
-Il programma prende come argomento l'host del servizio.
-
-h3. Cosa fa PatchSincronizzatore in rete
+h2. Aggiornamento dello stato locale.
+Normalmente la frequenza di sincronizzazione é giornaliera e quindi i responsabili sono tenuti ad aggiornare il loro stato locale ogni giorno.
