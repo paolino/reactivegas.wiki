@@ -1,8 +1,8 @@
-_* questa pagina non é aggiornata *_
+
 
 h1. Operazioni di partenza
 
-Questo manuale percorre i passi necessari a far partire il sistema *reactivegas* per un gruppo di acquisto. 
+Questo manuale percorre i passi necessari a far partire il sistema  *reactivegas*  per un gruppo di acquisto. 
 
 h2. Prerequisiti
 
@@ -28,18 +28,11 @@ Dalla pagina di amministrazione del cliente, ogni  responsabile crea la sua chia
 
 h2. Preparazione della configurazione iniziale e del biglietto di partecipazione per il servente.
 
-Il sincronizzatore , attraverso la pagina di amministrazione del suo clinte, oltre la sua chiave di responsabile crea anche quella di _sincronizzatore_, che si va ad aggiungere alle parti pubbliche nella sua cartella, poi completa la parte configurativa con nome del servente e porta , imposta un nome per il gruppo di acquisto e  seleziona la creazione della configurazione. Nella sua cartella si ritrova un file *configurazione* e un file con suffisso *gruppo*. Il primo deve essere rispedito a ogni responsabile mentre il secondo all'amministratore del servente. Nel caso si utilizzi reactivegas.net, si puó spedire a 
-Nella Ora lanciando il programma Boot, e impostato un nome per il gruppo, viene creato il file "stato" e il file suffissato _gruppo_.
-
-h2. Preparazione delle cartelle dei responsabili.
-
-Il sincronizzatore spedisce il file "stato" e il file "sincronizzatore.publ" a tutti i responsabili che li mettono nella loro cartella di lavoro.
-Il file suffissato gruppo deve essere mandato all'amministratore del servizio. 
+Il sincronizzatore , attraverso la pagina di amministrazione del suo clinte, oltre la sua chiave di responsabile crea anche quella di _sincronizzatore_, che si va ad aggiungere alle parti pubbliche nella sua cartella, poi completa la parte configurativa con nome del servente e porta , imposta un nome per il gruppo di acquisto e  seleziona la creazione della configurazione. Nella sua cartella si ritrova un file *configurazione* e un file con suffisso *gruppo*. Il primo deve essere rispedito a ogni responsabile mentre il secondo all'amministratore del servente. Nel caso si utilizzi reactivegas.net, si puó spedire a _reactivegas@gmail.com_.
 
 h2. Operativitá
 
-Il gruppo é operativo, ogni responsabile puó eseguire il suo Cliente e cominciare a produrre eventi. Il sincronizzatore esegue con frequenza stabilita nel gruppo l'operazione di sincronizzazione, oltre a produrre  i suoi eventi come responsabile.
+Una volta ricevuta conferma dall'amministratore del servente dell'inserimento del gruppo. Il responsabile di sincronizzazione effettua la sincronizzazione iniziale dalla pagina di amministrazione del proprio cliente.
 
-h2. Aggiornamento dello stato locale.
+Il gruppo é operativo, ogni responsabile puó , attraverso il suo cliente,  produrre eventi. Il sincronizzatore esegue, con frequenza stabilita nel gruppo, l'operazione di sincronizzazione, oltre a produrre  i suoi eventi come responsabile.
 
-Normalmente la frequenza di sincronizzazione é giornaliera e quindi i responsabili sono tenuti ad aggiornare il loro stato locale ogni giorno.
