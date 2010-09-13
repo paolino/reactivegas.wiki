@@ -1,5 +1,4 @@
 
-
 h1. Operazioni di partenza
 
 Questo manuale percorre i passi necessari a far partire il sistema  *reactivegas*  per un gruppo di acquisto. 
@@ -12,7 +11,7 @@ I responsabili del gruppo devono possedere un elaboratore e avere un accesso all
 
 Il funzionamento del software prevede la presenza di un servizio sulla rete. Se il gruppo possiede un servente sul quale puó aprire il servizio é possibile installare la parte _servente_  del sistema. Vedere [[Servente]] per le istruzioni.
 
-Per ovviare al costo dell'affitto di una macchina dedicata , ci si puó consorziare o utilizzare il [[servizio|Supporto ]] che fornisco sul servente *reactivegas.net* alla porta 1433 . Il servizio é gratuito, ma limitato in alcuni aspetti. 
+Per ovviare al costo dell'affitto di una macchina dedicata , ci si puó consorziare o utilizzare il _servizio_ che fornisco sul servente *reactivegas.net* alla porta 1433 . Il servizio é gratuito, ma limitato in alcuni aspetti. 
 
 _È benaccetto un contributo annuo per l'affitto del servente e  anche per lo sviluppo del sistema_
 
