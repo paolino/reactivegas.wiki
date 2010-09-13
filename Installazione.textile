@@ -1,0 +1,12 @@
+h2. Linux
+
+Gli eseguibili per linux necessitano sicuramente la libreria gmp.
+Sotto ubuntu potete installarla con 
+
+  *sudo apt-get install libgmp3c2*
+
+Do per scontato che le librerie gtk siano installate per il cliente grafico.
+
+h2. Windows
+
+Per windows sono necessarie le dll di gtk. Da fare con pazienza.....
