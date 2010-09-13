@@ -1,3 +1,5 @@
+_* questa pagina non é aggiornata *_
+
 h1. Operazioni di partenza
 
 Questo manuale percorre i passi necessari a far partire il sistema per un gruppo di acquisto. 
