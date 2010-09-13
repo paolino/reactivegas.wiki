@@ -1,8 +1,1 @@
-h1. Cliente testuale
-
-Il cliente testauale é il cliente di riferimento per le specifiche presentate in queste pagine. Altri eventuali clienti, grafici o via browser sono costruiti intorno alle funzionalitá del cliente testuale.
-
-h1. Architettura
-
-La comunicazione a riga di comando impone numerosissimi limiti nel gestire il rapporto con l'utente. La via utilizzata qui é un albero strutturalmente dinamico di operazioni che l'utente si trova a percorrere. Alcune di queste operazioni conducono ad un cambiamento delle due variabili cliente, lo "stato" e la "patch". 
-
+... da venire
