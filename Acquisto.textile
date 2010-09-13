@@ -4,11 +4,11 @@ p. Segue una spiegazione dettagliata sul modello eseguito dal sistema nella gest
 
 h3. Apertura di un acquisto collettivo
 
-p. ...
+p. Ogni volta che un responsabile decide di gestire un acquisto collettivo, pubblica una dichiarazione di apertura nuovo acquisto.Nella dichiarazione inserisce un nome che deve essere distinto dagli eventuali altri acquisti aperti. Al di la del nome egli è tenuto a descrivere al gruppo di acquisto le caratteristiche dell'acquisto.
 
 h3. Descrizione d'acquisto
 
-p. ...
+p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un significato doppio. Da un lato rende consapevoli i membri del gruppo sulle caratteristiche del bene e sulla tempistica di realizzazione
 
 h3. Raccolte di impegni e assensi
 
@@ -25,3 +25,4 @@ p. ...
 h3. Cortocircuiti innocui
 
 p. ...
+
