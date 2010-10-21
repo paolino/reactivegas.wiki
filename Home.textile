@@ -12,7 +12,7 @@ p. Contrariamente alla funzione di responsabile d'acquisto la funzione di cassie
 
 bq. I referenti che non possono accedere al sistema telematico e che eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile. 
 
-h3 . Dichiarazioni
+h3. Dichiarazioni
 
 p. La modalità di espressione per i responsabili è dichiarativa. Essi si assumono l'onere di dichiarare gli eventi economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
