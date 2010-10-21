@@ -46,4 +46,4 @@ p. Similmente essi possono impedire ad un responsabile di eseguire un acquisto, 
 
 p. Queste due forme di autogoverno permettono ai responsabili di svolgere le funzioni amministrative del gruppo senza la presenza di un amministratore, che risulterebbe un ruolo superiore, anch'esso da gestire.
 
-[[_pages| Approfondimenti]]
+[[Approfondimenti | _pages]]
