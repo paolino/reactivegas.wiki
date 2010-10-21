@@ -43,7 +43,7 @@ $HTTP["host"] == "tarogas.reactivegas.org" {
 		}	
 	}
 	$SERVER["socket"] == ":80" {
-		$HTTP["url"] =~ "^/remote" { 
+		$HTTP["url"] =~ "^/static" { 
 			scgi.server = ("/" =>
 				("127.0.0.1" => 
 				("host" => "127.0.0.1","port" => var.scgi-port,"check-local" => "disable")
@@ -62,6 +62,6 @@ h2. Boot del servizio
 
 p. Avendo scaricato il programma per l'architettura del vostro servente (o compilato dai sorgenti), lo potete lanciare con
 
-bc. server -p 5000 -t segreto /home/paolino/tarogas
+bc. server -p 5000 /home/paolino/gruppi 123456
 
-p. Il comando lancia il servizio sulla porta 5000 , che rispecchia le configurazioni sopra , impone che la password di gestione dei tokens sia "segreto" e che la cartella di lavoro sia la "/home/paolino/tarogas"
+p. Il comando lancia il servizio sulla porta 5000 , che rispecchia le configurazioni sopra , impone che la password di gestione del servizio sia 123456 e che la cartella di lavoro sia la "/home/paolino/gruppi"
