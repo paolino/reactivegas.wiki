@@ -1,26 +1,4 @@
-h2. Fase di boot
 
-p. La fase di boot esiste per evitare il _tour de force_  che risulterebbe necessario per l'elezione attraverso il metodo di raccolta assensi dei responsabili che formano il gruppo iniziale. Essa quindi permette di far partire il sistema da uno stato in cui le chiavi di tali responsabili fanno già parte della conoscenza.
-
-h3. Descrizione
-
-p. Ci si affida solo per questa fase ad un amministratore che gestirà l'introduzione delle chiavi iniziali. Nella fase di boot la sicurezza è gestita tramite _tokens_ , che sarebbero codici di accesso temporanei. L'idea è che ogni responsabile iniziale viene in possesso, tramite metodo esterno al sistema, di un token che gli permetterà di inserire (e creare) le sue chiavi nel gruppo iniziale.
-
-p. I tokens sono creati dal sistema su richiesta dell'amministratore temporaneo che a sua volta possiede un token particolare che gli viene comunicato da chi ha lanciato il programma sul servente. Quel particolare token viene passato sulla riga di comando e quindi risulta cablato nel sistema.
-
-h3. Flusso informatico
-
-# L'amministratore temporaneo riceve il token cablato dal gestore del servizio
-
-# Egli richiede al sistema di produrre un numero di  token pari al numero di responsabili iniziali e,  con perizia, ne comunica uno diverso a ciascuno dei responsabili
-
-# Essi, usando il token ricevuto, caricano le loro chiavi nel sistema. Se decidono di fidarsi del sistema, possono produrre direttamente le loro chiavi sul sistema, altrimenti le producono con il loro cliente a casa propria e sul sistema caricano il file prodotto.
-
-# Quando tutti i token sono stati utilizzati, il sistema annulla la fase di boot, il token di amministratore perde le sue prerogative e il sistema passa alla fase operativa.
-
-bq. Durante questa fase l'amministratore temporaneo può richiedere nuovi token o eliminarne tra i non utilizzati. Il primo caso serve ad introdurre eventuali ritardatari nel gruppo iniziale, il secondo a forzare la chiusura della fase di boot, quando i tempi sono maturi e qualche responsabile non ha comunque utilizzato il suo token e quindi risulterà escluso dalla conoscenza iniziale.
-
-h2. Fase operativa
 
 p. La fase operativa prevede un flusso di dichiarazioni da parte dei responsabili, dichiarazioni che descrivono la loro attività. Le dichiarazioni sono il solo mezzo per modificare la conoscenza, e possono essere redatte solo dai responsabili. Attraverso le dichiarazioni essi modificano anche il gruppo dei responsabili , rendendo inutile la presenza di un amministratore.
 
