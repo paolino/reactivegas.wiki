@@ -1,30 +1,31 @@
 h3. Prepagato
 
-p. L'obiettivo  di questo progetto è fornire un supporto informatico alla gestione  delle attività economiche di un gruppo di acquisto, per  i gruppi che utilizzano il *prepagato* come metodo di raccolta denaro. Nel prepagato, il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della realizzazione dell'acquisto.
+p. L'obiettivo  di questo progetto è fornire un supporto informatico alla gestione  delle attività economiche dei gruppi di acquisto. Lo schema economico è _cablato_ nel sistema e impone quindi un modello economico.  
+p. I due assunti fondamentali sono l'utilizzo del *prepagato* e l'indipendenza dal sistema bancario. Nel prepagato, il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle _casse_  del gruppo al momento della realizzazione dell'acquisto. L'indipendenza dal sistema bancario inserisce la funzionalità di cassa nel gruppo di acquisto che. Attraverso l'utilizzo di tecnologie informatiche, la funzione di cassiere viene distribuita tra i membri del gruppo.
 
 h3. Responsabili
 
-p. Il sistema *reactivegas* prevede il tracciamento delle operazioni economiche attraverso le dichiarazioni di un sottogruppo del gruppo di acquisto. I membri del sottogruppo sono chiamati *responsabili*. Con le loro dichiarazioni essi mantengono aggiornato il sistema informatico. Le loro dichiarazioni riflettono semplicemente gli eventi economici del gruppo di acquisto.
+p. Il sistema prevede il tracciamento delle operazioni economiche attraverso la redazione di  *dichiarazioni* pubbliche di un sottogruppo del gruppo di acquisto. I membri del sottogruppo sono chiamati *responsabili*.  Le loro dichiarazioni,  riflettendo gli eventi economici del gruppo di acquisto, mantengono sincronizzato il sistema informatico con la realtà.
 
-p. In tutti i gruppi di acquisto i referenti di prodotto, detti semplicemente referenti, hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. Il sistema informatico separa la funzione di responsabile d'acquisto da quella di referente di prodotto e affida al responsabile d'acquisto il compito supplementare di *cassiere*. La funzione primaria di referente di prodotto rimane completamente esterna al sistema.
+p. Storicamente, in tutti i gruppi di acquisto i referenti di prodotto, detti semplicemente referenti, hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. Il sistema informatico separa la funzione di responsabile d'acquisto da quella di referente di prodotto e affida al _responsabile d'acquisto_ il compito supplementare di *cassiere*. Quindi la funzione primaria di referente di prodotto rimane completamente esterna al sistema.
 
-p. Contrariamente alla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili. I responsabili sono quindi equivalenti come cassieri rispetto al resto del gruppo. 
+p. Diversamente dalla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili. I responsabili come cassieri occupano posizioni equivalenti rispetto al resto del gruppo, ovvero i membri del gruppo possono accedere alle casse del gruppo attraverso un qualsiasi responsabile.
 
-bq. I referenti che non possono accedere al sistema telematico e che eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile. 
+bq. I referenti che non possono accedere al sistema telematico e che eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile, nel caso intendano usare il denaro prepagato per gli acquisti.
 
 h3. Dichiarazioni
 
-p. La modalità di espressione per i responsabili è dichiarativa. Essi si assumono l'onere di dichiarare gli eventi economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
+p. La modalità di espressione dei responsabili è dichiarativa. Essi si assumono l'onere di dichiarare gli eventi economici del gruppo. L'andamento economico del gruppo d'acquisto è quindi scandito dalla pubblicazione di dichiarazioni da parte dei responsabili.
 
 h2. Obiettivi del sistema reactivegas
 
 h3. Sportello distribuito
 
-p. Lo sportello distribuito è la funzione del responsabile che permette ai membri del gruppo di accedere alle attività economiche del gruppo. Ogni responsabile che li riconosca come membri del gruppo, può servirli in queste operazioni. 
+p. Lo sportello distribuito è la funzione del responsabile che permette ai membri del gruppo di accedere alle attività economiche del gruppo. Ogni responsabile che riconosca una persona come membro del gruppo, può servirlo nella gestione del suo prepagato.
 
-p. Nel modello non distribuito, il responsabile di un acquisto si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo il denaro per l'acquisto del quale egli è responsabile.
+p. Nel modello *non distribuito*, il responsabile di un acquisto si rende disponibile a tutto il gruppo per raccogliere il denaro relativo agli ordini dei membri. Egli raccoglie solo , e tutto, il denaro per l'acquisto del quale egli è responsabile.
 
-p. Nel modello distribuito , tutti i responsabili possono svolgere una parte rilevante del lato economico di ogni acquisto, la parte di incasso e impegno. Rimane al responsabile dell'acquisto la accettazione degli impegni , ovvero la raccolta delle modalità di spesa degli impegni.
+p. Nel modello *distribuito* , tutti i responsabili possono svolgere una parte rilevante del lato economico di ogni acquisto, la parte di incasso e impegno. Rimane al responsabile dell'acquisto la accettazione degli impegni , ovvero la raccolta delle modalità di spesa degli impegni all'interno dell'acquisto: gli ordini.
 
 h3. Cassa distribuita
 
@@ -34,9 +35,9 @@ p. Presso ogni responsabile quindi si trova fisicamente una parte del denaro che
 
 p. I movimenti di cassa per ogni responsabile sono di tre tipi.
 
-* Un membro accredita del denaro sul suo conto e la cassa del responsabile riceve denaro
-* Il responsabile esegue un acquisto e la cassa del responsabile perde denaro
-* Due responsabili ripianano le loro differenze di cassa e la cassa del perde o riceve denaro a seconda dei casi
+* Un membro accredita del denaro sul suo conto presso un responsabile e la cassa del responsabile riceve denaro
+* Il responsabile esegue un acquisto e la sua cassa perde denaro
+* Due responsabili ripianano le loro differenze di cassa e la cassa del responsabile perde o riceve denaro a seconda dei casi
 
 h3. Autogoverno dei responsabili
 
