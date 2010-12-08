@@ -52,12 +52,13 @@ Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pez
 
 Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pezzi*  e stima la variazione massima dal valore di **Grandezza del pezzo**. L'unità di misura deve essere compatibile con la annotazione di **Tipo di Misura**
 
-## Riferimento listino
+### Riferimento listino
 
 Spesso l'acquisto avviene presso un distributore che richiede l'associazione con un riferimento o codice identificativo. Questa annotazione quindi permette al referente di associare il bene descritto con la riga del listino del fornitore. Il suo oggetto è un codice alfanumerico. L'annotazione deve essere unica se presente.
 
-
 ## Esempi di descrizione di beni acquistabili
+
+Un caffè acquistato in pacchetti
 
 * Classe: caffè
 * Classe: biologico
@@ -70,6 +71,8 @@ Spesso l'acquisto avviene presso un distributore che richiede l'associazione con
 * Impacchettamento: In pacchi
 * Costo al pacco: 2€ e 13 centesimi
 * Grandezza del pacco: 250 grammi
+
+Un formaggio acquistato in pezzi
 
 * Classe: formaggio
 * Classe: casalingo
