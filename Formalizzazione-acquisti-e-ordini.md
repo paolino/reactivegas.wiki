@@ -6,7 +6,7 @@ Dobbiamo ipotizzare che qualsiasi bene acquistabile dal gruppo sia descrivibile 
 Questa posizione è indipendentemente dagli eventuali acquisti che la indicano come voce. Questo significa che il tempo e la relazione ad un acquisto non modificano la posizione di un bene nello spazio dei beni.
 Per descrivere i beni acquistabili utilizziamo la nozione di annotazione. Una descrizione di bene acquistabile è formata da un insieme di annotazioni che lo riguardano. Ogni annotazione è composta da un predicato che è il significato della annotazione, e da un oggetto della predicazione. 
 
-## Significato delle annotazioni
+## Descrizione di un bene acquistabile
 
 Segue una descrizione dei predicati che possono apparire nelle annotazioni che definiscono un bene acquistabile. Per loro natura alcune sono obbligatorie e uniche altre facoltative e multiple.
 
@@ -48,13 +48,13 @@ Annotazione alternativa al **Costo Unitario**. Il valore in euro indica il prezz
 
 Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pezzi*  e indica la quantità media contenuta in ogni pezzo. L'unità di misura deve essere compatibile con la annotazione di **Tipo di Misura**.
 
-### Variazione
+### Variazione grandezza del pezzo
 
 Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pezzi*  e stima la variazione massima dal valore di **Grandezza del pezzo**. L'unità di misura deve essere compatibile con la annotazione di **Tipo di Misura**
 
 ## Riferimento listino
 
- Spesso l'acquisto avviene presso un distributore che nel modello relazionale richiede l'associazione con un riferimento o codice identificativo. Questa annotazione quindi permette al referente di associare il bene descritto con la riga del listino. Il suo oggetto è un codice alfanumerico. L'annotazione deve essere unica se presente.
+Spesso l'acquisto avviene presso un distributore che richiede l'associazione con un riferimento o codice identificativo. Questa annotazione quindi permette al referente di associare il bene descritto con la riga del listino del fornitore. Il suo oggetto è un codice alfanumerico. L'annotazione deve essere unica se presente.
 
 
 ## Esempi di descrizione di beni acquistabili
@@ -82,7 +82,7 @@ Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pez
 * Grandezza del pezzo: 1 chilogrammo
 * Variazione: 300 grammi
 
-## Allargamento a voce d'acquisto
+## Allargamento della descrizione a voce d'acquisto
 
 La descrizione di un bene, che dovrebbe distinguerlo dagli altri beni non ha nessuna relazione con l'ipotesi di acquistarlo o di ordinarlo presso un acquisto di gruppo. Seguono un paio di annotazioni specifiche per l' "acquistabilità". La presenza della seguente annotazione è sufficiente per un bene acquistabile ad assumere il ruolo di voce d'acquisto.
 
@@ -115,25 +115,24 @@ La predicazione ha come oggetto un numero puro che indica il numero di pacchi o 
 * Quantità ordinata: 3 kg
 
 
+## Definizione di acquisto e ordine
 
+In base alle definizioni precedenti un acquisto collettivo gestito da un responsabile è semplicemente un insieme di voci d'acquisto valide che hanno come annotazione di **Riferimento di acquisto** lo stesso codice.
 
+## Definizione di ordine
 
+Un ordine è un insieme di voci d'ordine valide che, come per l'acquisto, anno come annotazione di **Riferimento di acquisto** lo stesso codice e come **Membro acquirente* nickname
 
+## Conclusioni operative e espressive
 
+L'introduzione di una corretta descrizione dei beni acquistabili ci permette di risolvere parzialmente le informalità nella gestione degli acquisti da parte dei responsabili. 
 
+Operativamente l'apertura di un acquisto può essere corredata da una descrizione di acquisto formalizzata in voci d'acquisto che possono essere reperite da una base di dati che contiene le descrizioni dei beni acquistabili. La descrizione dei beni viene disaccoppiata dagli acquisti.
 
+Le richieste di impegno nel caso l'acquisto sia corredato di descrizione, devono essere vincolate a un ordine formalizzato che offre al membro la facoltà di controllo sui propri ordini. La responsabilità di redazione ordine risulta spostata sul membro, alleviando il responsabile da  errori di interpretazione degli ordini.
 
-
-
-
-## Frammentazione di un acquisto
-
-Per permettere la formulazione degli ordini agli utenti ogni acquisto viene scomposto in un insieme di voci di acquisto. Quando un acquisto consiste di una sola voce il passaggio pare inutile, ma questo tipo di acquisti sono rari. Le voci sono la descrizione formale di uno dei beni in acquisto all'interno di 
-un acquisto. 
-
-
-## Ordini e voci.
-
+Un ultimo piccolo vantaggio potrebbe essere introdotto per i beni acquistati in pezzi, che prevedono una sicura fase di conguaglio per il responsabile. In questo caso la chiusura di un acquisto aprirebbe formalmente tante procedure di conguaglio quante voci d'ordine riguardanti i beni acquistati in pezzi.
+Infatti il responsabile si ritroverebbe le richieste di precisazione delle consegne in peso o volume, con conguaglio automatico. 
 
 
 
