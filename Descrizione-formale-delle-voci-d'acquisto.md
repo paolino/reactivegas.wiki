@@ -52,19 +52,24 @@ Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pez
 
 Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pezzi*  e stima la variazione massima dal valore di **Grandezza del pezzo**. L'unità di misura deve essere compatibile con la annotazione di **Tipo di Misura**
 
-## Esempio caffè
+## Riferimento listino
+
+ Spesso l'acquisto avviene presso un distributore che nel modello relazionale richiede l'associazione con un riferimento o codice identificativo. Questa annotazione quindi permette al referente di associare il bene descritto con la riga del listino. Il suo oggetto è un codice alfanumerico. L'annotazione deve essere unica se presente.
+
+
+## Esempi di descrizione di beni acquistabili
 
 * Classe: caffè
 * Classe: biologico
 * Classe: solidale
 * Classe: macinato
-* Filiera: Mappamondo
+* Classe: arabica
+* Filiera: Messico
+* Filiera: Rebelde
 * Tipo di misura: Peso
 * Impacchettamento: In pacchi
 * Costo al pacco: 2€ e 13 centesimi
 * Grandezza del pacco: 250 grammi
-
-## Esempio caciotta
 
 * Classe: formaggio
 * Classe: casalingo
@@ -76,6 +81,45 @@ Questa annotazione ha valore quando il valore di **Impacchettamento** è *In pez
 * Costo unitario: 9€ al chilogrammo
 * Grandezza del pezzo: 1 chilogrammo
 * Variazione: 300 grammi
+
+## Allargamento a voce d'acquisto
+
+La descrizione di un bene, che dovrebbe distinguerlo dagli altri beni non ha nessuna relazione con l'ipotesi di acquistarlo o di ordinarlo presso un acquisto di gruppo. Seguono un paio di annotazioni specifiche per l' "acquistabilità". La presenza della seguente annotazione è sufficiente per un bene acquistabile ad assumere il ruolo di voce d'acquisto.
+
+### Riferimento acquisto 
+
+La presenza di questa annotazione rivela che il bene descritto si trova in acquisto insieme ad altri e il codice che reca in oggetto dovrebbe identificare l'istanza di acquisto che il referente sta gestendo.
+
+## Allargamento voce d'ordine
+
+Una voce d'acquisto nella quale è specificato un acquirente e una quantità ordinata è la definizione di voce d'ordine. Seguono le due annotazioni.
+
+### Membro acquirente
+
+La predicazione ha come oggetto il nickname dell'utente del gruppo che richiede l'acquisto di questo bene
+
+### Quantità ordinata
+
+La predicazione ha come oggetto un numero puro che indica il numero di pacchi o pezzi o, nel caso di acquisti sfusi, una quantità compatibile con il ** Tipo di Misura**
+
+## Esempio di voce d'ordine
+
+* Classe: semi
+* Classe: lenticchie
+* Filiera: Aliantos
+* Tipo di misura: Peso
+* Impacchettamento: Sfuso
+* Costo unitario: 5 euro al chilogrammo
+* Riferimento acquisto: 8042-8902-1234
+* Membro acquirente: paolino
+* Quantità ordinata: 3 kg
+
+
+
+
+
+
+
 
 
 
