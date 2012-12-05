@@ -30,7 +30,7 @@ p. Nel modello *distribuito* , tutti i responsabili possono svolgere una parte r
 
 h3. Cassa distribuita
 
-p. Il modello prepagato prevede che ogni membro possa mantenere nelle casse del gruppo una quantità di denaro ancora non impegnata in acquisti (un credito), sia essa generata dal resto da un acquisto precedente oppure un fondo che il membro mantiene sempre positivo per evitare di dover versare fisicamente il denaro ad ogni acquisto al quale egli partecipa.
+p. Il modello prepagato prevede che ogni membro possa mantenere nelle casse del gruppo una quantità di denaro ancora non impegnata in acquisti (un credito), sia essa generata dal resto di un acquisto precedente oppure un fondo che il membro mantiene sempre positivo per evitare di dover versare il denaro ad ogni acquisto al quale egli partecipa.
 
 p. Presso ogni responsabile quindi si trova fisicamente una parte del denaro che i membri hanno accreditato presso il gruppo. La quantità esatta dipende dai vari flussi di cassa avvenuti.
 
