@@ -8,9 +8,9 @@ p. La logica più complessa del sistema è la tracciatura di un acquisto. Il mod
 
 p. Segue una spiegazione operativa dell'esecuzione di un acquisto.
 
-h3. Apertura di un acquisto collettivo
+h3. Apertura di un acquisto
 
-p. Ogni volta che un responsabile decide di gestire un acquisto collettivo, pubblica una dichiarazione di apertura nuovo acquisto. Nella dichiarazione inserisce un nome che deve essere distinto dagli eventuali altri acquisti aperti. Oltre alla dichiarazione, egli è tenuto a descrivere al gruppo le caratteristiche dell'acquisto.
+p. Ogni volta che un responsabile decide di gestire un acquisto, pubblica una dichiarazione di apertura nuovo acquisto. Nella dichiarazione inserisce un nome che deve essere distinto dagli eventuali altri acquisti aperti. Oltre alla dichiarazione, egli è tenuto a descrivere al gruppo le caratteristiche dell'acquisto.
 
 h3. Descrizione d'acquisto
 
