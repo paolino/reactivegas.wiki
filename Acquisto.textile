@@ -14,7 +14,7 @@ p. Ogni volta che un responsabile decide di gestire un acquisto, pubblica una di
 
 h3. Descrizione d'acquisto
 
-p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un doppio significato. Da un lato informa i membri del gruppo sulle caratteristiche dei beni in acquisto e sulla tempistica di realizzazione dell'acquisto.  Dall'altro specifica il grado di rispetto delle _regole_ del gruppo che ha l'acquisto. La pubblicazione della descrizione deve essere considerata indispensabile per la concessione che il responsabile deve ottenere per chiudere la raccolta di ordini.
+p. La descrizione dell'acquisto , che deve poter essere letta da tutti i membri, è un atto informale che ha un doppio significato. Da un lato informa i membri del gruppo sulle caratteristiche dei beni in acquisto e sulla tempistica di realizzazione dell'acquisto.  Dall'altro specifica il grado di rispetto delle _regole_ del gruppo. La pubblicazione della descrizione deve essere considerata indispensabile per la concessione a chiudere l'acquisto 
 
 h3. Raccolta di assensi per la chiusura dell'acquisto.
 
