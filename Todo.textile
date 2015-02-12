@@ -1,1 +1,4 @@
 * Studiare l'integrazione del progetto con gli altri framework per i gruppi di acquisto. Studiare un modello di report sql sufficiente agli altri framework per mantenersi aggiornati sullo stato economico del gruppo.
+
+* Sviluppare il database merci
+
