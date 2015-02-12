@@ -1,8 +1,11 @@
+@GAS, G.A.S., prepagato, gruppo di acquisto solidale, gruppo d'acquisto solidale, web,  software, open source@
+
 h3. Prepagato
 
-p. L'obiettivo  di questo progetto è di fornire un supporto informatico alle attività economiche dei gruppi di acquisto solidale (GAS o G.A.S.) . Lo schema economico è cablato nel sistema e richiede quindi l'accettazione del modello da parte dei gruppi che lo utilizzano.  
+p. L'obiettivo  di questo progetto è di fornire un supporto informatico alle attività economiche dei gruppi di acquisto solidale . Lo schema economico è cablato nel sistema e richiede quindi l'accettazione del modello da parte dei gruppi che lo utilizzano.  
 
-p. I due assunti fondamentali sono l'utilizzo del *prepagato* e l'indipendenza dal sistema bancario. Nel prepagato il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle casse  del gruppo al momento della realizzazione dell'acquisto. L'indipendenza dal sistema bancario inserisce la funzionalità di cassa nel gruppo di acquisto. Attraverso l'utilizzo di tecnologie informatiche, la funzione di cassiere viene distribuita tra i membri del gruppo.
+p. I due assunti fondamentali sono l'utilizzo del *prepagato* e l'*indipendenza dal sistema bancario*. 
+Con il prepagato il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle casse  del gruppo al momento della realizzazione dell'acquisto. L'indipendenza dal sistema bancario inserisce la funzionalità di cassa nel gruppo di acquisto. Attraverso l'utilizzo di tecnologie informatiche, la funzione di cassiere viene distribuita tra i membri del gruppo.
 
 h3. Responsabili
 
