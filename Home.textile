@@ -2,20 +2,28 @@
 
 h3. Prepagato
 
-p. L'obiettivo  di questo progetto è di fornire un supporto informatico alle attività economiche dei gruppi di acquisto solidale . Lo schema economico è cablato nel sistema e richiede quindi l'accettazione del modello da parte dei gruppi che lo utilizzano.  
+p. L'obiettivo  di questo progetto è di fornire un supporto informatico alle attività economiche dei gruppi di acquisto solidale . 
+Lo schema economico è cablato nel sistema e richiede quindi l'accettazione del modello da parte dei gruppi che lo utilizzano.  
 
 p. I due assunti fondamentali sono l'utilizzo del *prepagato* e l' *indipendenza dal sistema bancario*. 
-Con il prepagato il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle casse  del gruppo al momento della realizzazione dell'acquisto. L'indipendenza dal sistema bancario inserisce la funzionalità di cassa nel gruppo di acquisto. Attraverso l'utilizzo di tecnologie informatiche, la funzione di cassiere viene distribuita tra i membri del gruppo.
+Con il prepagato il denaro necessario ad ogni membro per il pagamento dei beni da acquistare è già stato versato nelle casse  del gruppo al momento della realizzazione dell'acquisto. 
+L'indipendenza dal sistema bancario inserisce la funzionalità di cassa nel gruppo di acquisto. Attraverso l'utilizzo di tecnologie informatiche, la funzione di cassiere viene distribuita tra i membri del gruppo.
 
 h3. Responsabili
 
-p. Il sistema prevede il tracciamento delle operazioni economiche attraverso la redazione di  *dichiarazioni* pubbliche di un sottogruppo di membri del gruppo di acquisto. I membri di tale sottogruppo sono chiamati *responsabili*.  Le loro dichiarazioni,  riflettendo gli eventi economici del gruppo di acquisto, mantengono sincronizzato il sistema informatico con la realtà.
+p. Il sistema prevede il tracciamento delle operazioni economiche attraverso la redazione di  *dichiarazioni* pubbliche di un sottogruppo di membri del gruppo di acquisto. 
+I membri di tale sottogruppo sono chiamati *responsabili*.  
+Le loro dichiarazioni,  riflettendo gli eventi economici del gruppo di acquisto, mantengono sincronizzato il sistema informatico con la realtà.
 
-p. Storicamente, in tutti i gruppi di acquisto i referenti di prodotto, detti semplicemente referenti, hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. Il sistema reactivegas separa la funzione di *responsabile d'acquisto* da quella di *referente di bene* e affida al *responsabile d'acquisto* il compito supplementare di *cassiere*. Quindi la funzione primaria di *referente di bene* rimane esterna al sistema.
+p. Storicamente, in tutti i gruppi di acquisto i referenti di prodotto, detti semplicemente referenti, hanno la funzione di analizzare il mercato per presentare al gruppo delle scelte di acquisto per i prodotti da loro referenziati. 
+Solitamente essi si trovano a gestire anche l'acquisto dei beni referenziati. 
+Il sistema reactivegas separa la funzione di *responsabile d'acquisto* da quella di *referente di bene* e affida al *responsabile d'acquisto* il compito supplementare di *cassiere*. 
+Quindi la funzione primaria di *referente di bene* rimane esterna al sistema.
 
-p. Diversamente dalla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili. I responsabili come cassieri occupano posizioni equivalenti rispetto al resto del gruppo, ovvero i membri del gruppo possono accedere alle casse del gruppo attraverso un qualsiasi responsabile.
+p. Diversamente dalla funzione di responsabile d'acquisto la funzione di cassiere è condivisa tra i responsabili. 
+I responsabili,come cassieri, occupano posizioni equivalenti rispetto al resto del gruppo, ovvero i membri del gruppo possono accedere alle casse del gruppo attraverso uno qualsiasi dei responsabili.
 
-bq. I referenti che non possono accedere al sistema telematico e che eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile, nel caso intendano usare il denaro prepagato per gli acquisti.
+bq. I referenti che non possono accedere al sistema  e che eseguono gli acquisti devono delegare la gestione  degli acquisti ad un responsabile, nel caso intendano usare il denaro prepagato per gli acquisti.
 
 h3. Dichiarazioni
 
