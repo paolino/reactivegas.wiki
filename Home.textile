@@ -1,4 +1,4 @@
-@GAS, G.A.S., prepagato, gruppo di acquisto solidale, gruppo d'acquisto solidale, web,  software, open source@
+@GAS, G.A.S., gestione prepagato, gruppo di acquisto solidale, gruppo d'acquisto solidale, web,  software, open source, gestionale@
 
 h3. Prepagato
 
