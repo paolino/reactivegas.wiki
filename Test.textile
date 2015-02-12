@@ -1,4 +1,4 @@
-* Un istanza del sistema è in funzione presso "tarogas":https://lambdasistemi.net/reactivegas.
+* Un istanza del sistema è in funzione presso "lambdasistemi.net":https://lambdasistemi.net/reactivegas.
 Il servizio è in https con certificato autofirmato. Il browser chiederà una accettazione per entrare.
 
 
