@@ -65,3 +65,9 @@ p. Avendo scaricato il programma per l'architettura del vostro servente (o compi
 bc. server -p 5000 /home/paolino/gruppi 123456
 
 p. Il comando lancia il servizio sulla porta 5000 , che rispecchia le configurazioni sopra , impone che la password di gestione del servizio sia 123456 e che la cartella di lavoro sia la "/home/paolino/gruppi"
+
+p. Attualmente mi pare che ci sia una space leak nel logging, quindi è necessario farlo sfogare.
+Consiglio quindi di non lasciare il processo girare in screen o in background in generale senza redirezionarlo. Questo è il comando che utilizzo sotto screen 
+
+bc. server -p 5000 /home/paolino/gruppi 123456 > log.server
+
