@@ -6,7 +6,7 @@ p. Chiunque quindi ,in possesso di tutte le dichiarazioni dei responsabili dall'
 
 h3. Stato iniziale
 
-p. Lo stato iniziale del gruppo è una conoscenza valida che contiene soltanto le chiavi dei responsabili che partecipano al gruppo iniziale. Lo stato iniziale può essere modificato dalle dichiarazioni dei responsabili che hanno inserito le loro chiavi nello stesso.
+p. Lo stato iniziale del gruppo è una conoscenza valida che contiene soltanto le chiavi del primo responsabile.
 
 p. La creazione dello stato iniziale quindi è una fase preistorica della conoscenza e infatti viene gestita dal sistema in maniera diversa (vedi [[Boot]]). 
 
