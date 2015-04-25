@@ -16,14 +16,9 @@ p. Qualsiasi stato, compreso l'iniziale, può evolvere al successivo con l'appli
 
 bq. Le necessità di avere gli aggiornamenti di gruppo sono due.
 Primo, lo stato deve procedere a balzi. Tra un balzo e l'altro , lo stato di riferimento per le firme, il _contesto_ deve essere lo stesso per tutti.
-Secondo, deve essere scelto un ordinamento per l'ingresso degli aggiornamenti individuali. 
-Aggiornamenti di gruppo con ordinamenti di aggiornamenti individuali diversi possono produrre stati diversi.
-Per esempio. Se un utente non ha sufficiente credito per effettuare due impegni che sono contenuti in due aggiornamenti individuali diversi, la scelta sull'ordine di ingresso dei due aggiornamenti deciderà quale dei due impegni verrà accettato.
-
+Secondo, le modifiche dello stato sono da intendersi come una fase interlocutoria tra i responsabili e quindi una fase in cui i responsabili raggiungono un *accordo* sulla modifica.
  
-p. Tutti i responsabili possono produrre e firmare un aggiornamento di gruppo, ma è buona prassi relegare il compito ad uno solo che lo esegue quotidianamente ad un'ora stabilita.
-
-p. Anche la firma dell'aggiornamento di gruppo è _contestualizzata_ allo stato al quale l'aggiornamento si riferisce. Ogni tentativo di applicare un aggiornamento di gruppo ad uno stato diverso da quello del _contesto_ della firma è scorretto.
+p. Tutti i responsabili possono firmare un aggiornamento di gruppo, ma è buona prassi delegare il compito ad uno solo che lo esegua ad intervalli stabiliti.
 
 p. L'applicazione di un aggiornamento di gruppo ad uno stato lo porta nel successivo. Da qualsiasi stato valido del passato si può raggiungere lo stato attuale attraverso l'applicazione della giusta serie di aggiornamenti di gruppo.
 
@@ -31,15 +26,15 @@ h3. Aggiornamento individuale
 
 p. Gli aggiornamenti individuali che costituiscono l'informazione firmata nell'aggiornamento di gruppo sono prodotti dai responsabili. 
 
-p. Ogni aggiornamento individuale contiene un insieme di dichiarazioni e una firma contestualizzata allo stato osservato dal responsabile al momento della redazione. 
+p. Ogni aggiornamento individuale contiene un insieme di dichiarazioni e una firma contestualizzata allo stato osservato dal responsabile al momento della loro redazione. 
 
 p. Le dichiarazioni contenute in un aggiornamento individuale sono considerate prodotte dal responsabile che le ha firmate. Quindi ogni responsabile può firmare solo le sue dichiarazioni.
 
-p. La firma delle dichiarazioni è detta impropriamente *pubblicazione* in riferimento al fatto che essendo firmate, e quindi autentiche,   possono essere rese pubbliche.
+p. La firma delle dichiarazioni è detta impropriamente *pubblicazione* in riferimento al fatto che essendo firmate, e quindi autentiche, possono essere rese pubbliche e condivisi i loro potenziali effetti.
 
 h3. Inforgiabilità delle dichiarazioni, ovvero autenticità.
 
-Senza entrare nei meandri del concetto di non forgiabilità , questa caratteristica ci assicura che tutte le dichiarazioni che abbiamo in mano sono, o corrotte, e quindi non accettabili, o autentiche in quanto:
+Questa caratteristica ci assicura che tutte le dichiarazioni che abbiamo in mano sono, o corrotte, e quindi non accettabili, o autentiche in quanto:
 
 # associabili ad uno ed un solo responsabile , detto *autore* della dichiarazione
 # riferibili ad uno ed uno solo stato economico , detto *contesto* della dichiarazione
@@ -48,4 +43,4 @@ p. Il metodo col quale possiamo dare alle dichiarazioni questa caratteristica è
 
 p. La non forgiabilità delle dichiarazioni ci permette, inoltre, di non preoccuparci della loro custodia: non abbiamo bisogno di una cassaforte per essere sicuri che non vengano manomesse. Esse non possono essere manomesse, qualsiasi tipo di manomissione richiederebbe una nuova firma, per renderle autentiche.
 
-p. Rimane il problema di non perdere le dichiarazioni, che si risolve facilmente mantenendo delle copie , per esempio,  presso ogni responsabile.
+p. Rimane il problema di non perdere le dichiarazioni, che si risolve facilmente mantenendo delle copie , per esempio,  presso ogni responsabile, o un servizio centralizzato.
