@@ -126,7 +126,7 @@ In base alle definizioni precedenti un acquisto collettivo gestito da un respons
 
 ## Definizione di ordine
 
-Un ordine è un insieme di voci d'ordine valide che, come per l'acquisto, anno come annotazione di **Riferimento di acquisto** lo stesso codice e come **Membro acquirente* nickname
+Un ordine è un insieme di voci d'ordine valide che, come per l'acquisto, hanno come annotazione di **Riferimento di acquisto** lo stesso codice e come **Membro acquirente** un nomignolo 
 
 ## Conclusioni operative e espressive
 
