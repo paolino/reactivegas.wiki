@@ -1,4 +1,4 @@
-#                !!!  undeployed !!!
+# (Questa parte non è attualmente operativa, sebbene sviluppata)
 
 La possibilità di distinguere i beni in commercio tra loro è il primo passo per formalizzare la gestione degli ordini, una parte del lavoro dei responsabili in fase di acquisto. Alcune considerazioni sono facilmente comprensibili, altre richiedono un'analisi più approfondita.
 
