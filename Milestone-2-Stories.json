@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T22:07:14.631Z",
+  "updatedAt": "2026-09-05T22:14:24.640Z",
   "operationalState": "running",
-  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 has passed independent cold CI and its full audit continues. Correspondence review required a replacement after a zero-build commissioning block; the replacement is in preflight. The mutation assessment remains unaccepted. Kelgroups audit stopped at a provider refusal after a passing gate and additional property findings; retained evidence is being handed back without bypassing the refusal. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. Correspondence commissioning is being repaired after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -714,7 +714,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The correspondence owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. The first fresh auditor returned a zero-build contract block: dispatch/campaign bindings were missing. Its terminal report is preserved. A fresh replacement has acknowledged the packet and is in preflight; current audit-ledger ownership and campaign-history wording are being clarified. No independent semantic verdict or acceptance yet.",
+      "summary": "The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; a fresh replacement requires the complete corrected packet. No semantic verdict or acceptance yet.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
       "next": "Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.",
       "dependencies": [
@@ -769,10 +769,10 @@
         "note": "Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice."
       },
       "owner": "Simulator ticket owner",
-      "state": "review",
-      "summary": "Simulator C1 owner validation completed at9717405 with frozen gatev16 and full final CI passing. After a zero-build commissioning block, the current ledger was bound and a fresh replacement started the entire original audit scope. Its independent cold full CI has passed and the frozen gate plus targeted probes continue. No terminal verdict, acceptance or landing yet; C2/C3/C4 remain required.",
+      "state": "blocked",
+      "summary": "C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. Its owner is reconciling the actual frozen-gate result and requesting an administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Finish final packet preflight and the fresh full independent audit, then return an exact-candidate acceptance and landing request.",
+      "next": "Receive the bounded retained-evidence report, assess established findings and remaining audit obligations, then determine a permissible complete continuation; do not infer acceptance from the CI pass.",
       "dependencies": [
         "S-18"
       ],
@@ -1050,7 +1050,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "A fresh GitHub readback again maps all16 open milestone issues to33 stories. Axiom checking is landed; simulator C1 retains next landing priority, followed by proposer assent and pledge work. Correspondence replacement is in preflight; the revised mutation assessment remains unaccepted. Statement-completeness execution is uncommissioned. The published coordinator/browser/CLI journey remains the completion boundary.",
+      "summary": "All16 current open milestone issues map to33 stories. Axiom checking is landed. Simulator C1 retains next landing priority but its audit requires a retained-evidence disposition after provider refusal; correspondence requires corrected commissioning. The revised mutation assessment remains unaccepted and statement-completeness execution uncommissioned. The published coordinator/browser/CLI journey remains the milestone completion boundary.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],
