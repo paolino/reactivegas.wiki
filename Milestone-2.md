@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T16:48:49.779Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T20:35:33.520Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The operator has resumed the existing team. Axiom-gate audit report completion and kelgroups verification are released; simulator final validation, proposer-assent landing and design finalisation retain their dependency holds. Trace resolution and the exporter have landed. The new coordinator, browser and CLI journey remains unfinished. Budgets, frozen candidates and independent audit requirements carry forward unchanged. The 33 grouped stories distinguish user outcomes from their delivery tickets; the diagram is a dependency map, not a calendar forecast.
+The team was authorised to resume, but work has not continued through the next handoffs. The axiom audit has completed with one documentation advisory and awaits disposition; kelgroups final checks passed but its independent audit remains undispatched. No new merge has landed since the resume. Trace resolution and the exporter remain the two landed assurance slices; the new coordinator, browser and CLI journey is unfinished. The desk automatic goal loop still reports paused. The diagram shows delivery and dependency state, not live worker activity or a calendar forecast.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -24,7 +24,7 @@ gantt
     S-01 Run a buying group without source [blocked] :crit, S-01, 2025-01-10, 1d
     S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-08, 1d
     section B. Identity and reliable group state
-    S-02 Share membership and roles [in-progress] :active, S-02, 2025-01-01, 1d
+    S-02 Share membership and roles [review] :S-02, 2025-01-01, 1d
     S-03 Reject atomically across group and app [review] :S-03, 2025-01-01, 1d
     S-04 Recover the same state after restart [review] :S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
@@ -107,7 +107,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | in-progress | Kelgroups epic owner |
+| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | review | Kelgroups epic owner |
 | [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
 | [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
 
@@ -117,7 +117,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed; the cross-repository user story remains unfinished under #73 and kelgroups #29. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29).
 
-**Now — in-progress:** The single-membership Lean model landed. The authorised kelgroups team has a signed implementation candidate, but the upstream interface is not accepted or landed. Haskell integration still depends on it.
+**Now — review:** The single-membership Lean model landed. The authorised kelgroups team has a signed implementation candidate, but the upstream interface is not accepted or landed. Haskell integration still depends on it.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — review:** Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. The ticket owner reconciled the packet and completed final build, test and CI checks on the unchanged candidate; retained hashes and logs were checked by the desk. Fresh independent full audit remains. No push, PR or landing is claimed.
+**Now — review:** Signed candidate 84a2dae passed the owner gate and final ticket-owner build, test and CI checks. The packet is complete, but the authorised fresh independent audit has not been dispatched: no auditor root or START was found at this sweep, and the ticket owner stopped after staging it. This is an execution and supervision gap, not a new product dependency. No push, PR or landing is claimed.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Dispatch the already-authorised fresh full audit of the entire candidate against its accepted base, with the reconciled separate auditor budget.
+**Next:** The kelgroups owners must recover the stopped dispatch and start the already-authorised fresh full audit with its separate reconciled budget; acceptance must follow actual auditor evidence.
 
 **Evidence:** No completion evidence claimed.
 
@@ -400,13 +400,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** PR88 remains draft at 714cb2a. The same independent auditor acknowledged resume at 16:47:37Z and is finishing the report from nine substantive and twenty-nine targeted invocations already completed. Terminal input restoration was needed before delivery succeeded. No final verdict or acceptance has yet been admitted; resolved-path ownership retains explicit physical-layout limits.
+**Now — review:** The independent audit of draft PR88 at 714cb2a is complete: AUDIT-FINDINGS, 24 of 25 commissioned rows closed and one partly closed for an advisory documentation mismatch. No blocking functional defect was demonstrated in the commissioned current configuration. The direct driver defaults to the current directory when REACTIVEGAS_ROOT is absent, contradicting its header; the mandatory wrapper supplies that variable, so this is not a demonstrated bypass of the current CI path. Disposition and landing are pending. Existing shared-filter and physical-layout limits remain explicit.
 
 **Acceptance:** Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.
 
 **Dependencies:** [S-14: Export portable model examples](#s-14); [S-17: Make trace proof labels truthful](#s-17)
 
-**Next:** Finish the existing audit report and assess the complete packet before any ready or merge transition.
+**Next:** Dispose of the open documentation finding through the commissioning chain, reconcile the final packet, then make the exact-candidate acceptance and landing decision.
 
 **Evidence:** [PR 88](https://github.com/paolino/reactivegas/pull/88)
 
@@ -602,7 +602,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Upward reports are local files and journals; workers and watchers may not type into the human composer. Resume exposed stale acknowledgement projections and a terminal left in shell input mode after process and foreground restoration. The terminal was repaired and the auditor acknowledged release; that fixes this instance, not the general transport helper. These are protocol repairs, not product progress.
+**Now — standing:** Upward reports remain local files and journals. The auditor terminal was repaired and its release acknowledged, but stale owner projections and a stopped kelgroups dispatch still show incomplete supervision. The parent waited without receiving a START; a provider rate-limit error was also visible, which does not by itself establish why the ticket stopped. General transport and supervision repairs remain owned tooling gaps.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -650,7 +650,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. Kelgroups verification is released in parallel. Dependency holds remain effective; the diagram records dependency stages, not a committed calendar.
+**Now — standing:** The reserved order remains axiom-gate disposition and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. Kelgroups audit can proceed independently but has not started. The desk automatic goal loop remains paused; owner acknowledgement of a release is not sustained execution. This sweep corrects the earlier wiki projection that the axiom report was still being written.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `07abdc95fdf1fb61fc79da74129493b9fe0132facfe48d5e7164b35844643baf`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `32074c4437a6b0a3ae3658bea2e371668ca691732ff0f1f0791c717001510d2a`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
