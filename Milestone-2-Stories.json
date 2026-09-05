@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T23:42:18.724Z",
+  "updatedAt": "2026-09-05T23:49:21.475Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed. Kelgroups has completed owner validation and awaits a fresh full audit. Lean correspondence repair is authorized and prepared execution instruments await parent verification; mutation-assessment source identities have been reconciled against compiled output, with assessment corrections still pending. Simulator geometry awaits an operator choice. The released coordinator, browser and CLI journey remains unfinished.",
+  "summary": "Three enabling slices have landed. Kelgroups has completed owner validation and awaits a fresh full audit. Lean correspondence repair is authorized and parent verification found three instrument defects before execution; mutation-assessment source identities have been reconciled against compiled output, with assessment corrections still pending. Simulator geometry awaits an operator choice. The released coordinator, browser and CLI journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "blocked",
-      "summary": "The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. A corrected second-submission repair and one fresh full-candidate audit are now authorized under explicit budgets. Existing correspondence proofs stay unchanged; the existing production closure-permission theorem is reused rather than duplicated. The current candidate remains unaccepted. The implementation owner has acknowledged resumption. The owner has delivered a repair commit and prepared instrument hashes for parent verification. No repair validation has run yet; actual instrument binding is required first.",
+      "summary": "The full correspondence audit left two blocking findings despite 44 killed atoms and cold CI success. Submission2 repair is authorized. Parent binding review of its prepared instruments now found three defects before spending any repair build: a theorem check discards hypotheses, isolated negative tests use altered miniature dependencies without positive controls, and census checks compare historical counts instead of identity sets. The owner acknowledged corrections. Existing valid proofs stay unchanged; no candidate acceptance.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "The quality owner verifies the prepared instruments, then continues the authorized repair validation and fresh full audit. No automatic budget increase or landing is authorized.",
+      "next": "Correct the checker and bind faithful positive/negative instruments and identity reconciliation, returning any exact budget gap before execution; then complete the already-authorized full repair validation and fresh full audit.",
       "dependencies": [
         "S-18"
       ],
