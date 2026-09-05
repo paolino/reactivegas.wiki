@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T22:14:24.640Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T22:20:25.367Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. Correspondence commissioning is being repaired after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.
+Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. A final correspondence replacement has acknowledged the complete corrected packet and is in preflight after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -432,7 +432,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; a fresh replacement requires the complete corrected packet. No semantic verdict or acceptance yet.
+**Now — review:** The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; the final fresh replacement has now acknowledged the corrected packet and verified its sixteen admitted entries, with zero builds or targeted calls and full execution planning still pending. No semantic verdict or acceptance yet.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
@@ -474,7 +474,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — blocked:** C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. Its owner is reconciling the actual frozen-gate result and requesting an administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.
+**Now — blocked:** C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. The retained frozen-gate log confirms completion with GREEN and all six suite-log hashes verify. The auditor has acknowledged administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `72c8608dcea28333303b4ee39d1810058773713566e30b6d4c8ec123231658b3`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `14f283fea5940ad8b5f2025318ac99eef7a172271d08cfb85f04696d64df5190`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

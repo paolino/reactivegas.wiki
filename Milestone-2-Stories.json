@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T22:14:24.640Z",
+  "updatedAt": "2026-09-05T22:20:25.367Z",
   "operationalState": "running",
-  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. Correspondence commissioning is being repaired after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. A final correspondence replacement has acknowledged the complete corrected packet and is in preflight after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -714,7 +714,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; a fresh replacement requires the complete corrected packet. No semantic verdict or acceptance yet.",
+      "summary": "The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; the final fresh replacement has now acknowledged the corrected packet and verified its sixteen admitted entries, with zero builds or targeted calls and full execution planning still pending. No semantic verdict or acceptance yet.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
       "next": "Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.",
       "dependencies": [
@@ -770,7 +770,7 @@
       },
       "owner": "Simulator ticket owner",
       "state": "blocked",
-      "summary": "C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. Its owner is reconciling the actual frozen-gate result and requesting an administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.",
+      "summary": "C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. The retained frozen-gate log confirms completion with GREEN and all six suite-log hashes verify. The auditor has acknowledged administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
       "next": "Receive the bounded retained-evidence report, assess established findings and remaining audit obligations, then determine a permissible complete continuation; do not infer acceptance from the CI pass.",
       "dependencies": [
