@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T16:41:03.026Z",
+  "updatedAt": "2026-09-05T16:48:49.779Z",
   "operationalState": "running",
   "summary": "The operator has resumed the existing team. Axiom-gate audit report completion and kelgroups verification are released; simulator final validation, proposer-assent landing and design finalisation retain their dependency holds. Trace resolution and the exporter have landed. The new coordinator, browser and CLI journey remains unfinished. Budgets, frozen candidates and independent audit requirements carry forward unchanged. The 33 grouped stories distinguish user outcomes from their delivery tickets; the diagram is a dependency map, not a calendar forecast.",
   "groups": [
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "review",
-      "summary": "Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. After release, the ticket owner has reconciled the packet and corrected the gate-log pointer; final bounded verification and fresh independent audit remain. No push, PR or landing is claimed.",
+      "summary": "Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. The ticket owner reconciled the packet and completed final build, test and CI checks on the unchanged candidate; retained hashes and logs were checked by the desk. Fresh independent full audit remains. No push, PR or landing is claimed.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Complete the remaining ticket-owner verification on the frozen candidate, then commission the already-authorised fresh full audit.",
+      "next": "Dispatch the already-authorised fresh full audit of the entire candidate against its accepted base, with the reconciled separate auditor budget.",
       "dependencies": [],
       "evidence": []
     },
@@ -647,7 +647,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "PR88 remains draft at 714cb2a. The fresh auditor completed nine substantive and twenty-nine targeted invocations before the pause, including corrected comparison controls. The same auditor is now released to finish its report; no final verdict or acceptance has yet been admitted. Resolved-path ownership retains explicit physical-layout limits.",
+      "summary": "PR88 remains draft at 714cb2a. The same independent auditor acknowledged resume at 16:47:37Z and is finishing the report from nine substantive and twenty-nine targeted invocations already completed. Terminal input restoration was needed before delivery succeeded. No final verdict or acceptance has yet been admitted; resolved-path ownership retains explicit physical-layout limits.",
       "acceptance": "Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.",
       "next": "Finish the existing audit report and assess the complete packet before any ready or merge transition.",
       "dependencies": [
@@ -979,11 +979,11 @@
       "tracking": {
         "kind": "standing",
         "tickets": [],
-        "note": "Standing supervision obligation. No implementation ticket has been filed for the newly measured waiter defects; the milestone owner owns their disposition."
+        "note": "Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed."
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Upward reports are local files and journals; workers and watchers may not type into the human composer. The pause exposed acknowledgement waits started after their receipts already existed, plus a journal-tag mismatch. These are preserved protocol defects, not product progress.",
+      "summary": "Upward reports are local files and journals; workers and watchers may not type into the human composer. Resume exposed stale acknowledgement projections and a terminal left in shell input mode after process and foreground restoration. The terminal was repaired and the auditor acknowledged release; that fixes this instance, not the general transport helper. These are protocol repairs, not product progress.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Keep the local-only reporting boundary and read actual acknowledgements before waiting; retain the measured tooling defects for separately scoped repair.",
       "dependencies": [],

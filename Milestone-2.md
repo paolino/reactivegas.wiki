@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T16:41:03.026Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T16:48:49.779Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 The operator has resumed the existing team. Axiom-gate audit report completion and kelgroups verification are released; simulator final validation, proposer-assent landing and design finalisation retain their dependency holds. Trace resolution and the exporter have landed. The new coordinator, browser and CLI journey remains unfinished. Budgets, frozen candidates and independent audit requirements carry forward unchanged. The 33 grouped stories distinguish user outcomes from their delivery tickets; the diagram is a dependency map, not a calendar forecast.
 
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — review:** Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. After release, the ticket owner has reconciled the packet and corrected the gate-log pointer; final bounded verification and fresh independent audit remain. No push, PR or landing is claimed.
+**Now — review:** Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. The ticket owner reconciled the packet and completed final build, test and CI checks on the unchanged candidate; retained hashes and logs were checked by the desk. Fresh independent full audit remains. No push, PR or landing is claimed.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the remaining ticket-owner verification on the frozen candidate, then commission the already-authorised fresh full audit.
+**Next:** Dispatch the already-authorised fresh full audit of the entire candidate against its accepted base, with the reconciled separate auditor budget.
 
 **Evidence:** No completion evidence claimed.
 
@@ -400,7 +400,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** PR88 remains draft at 714cb2a. The fresh auditor completed nine substantive and twenty-nine targeted invocations before the pause, including corrected comparison controls. The same auditor is now released to finish its report; no final verdict or acceptance has yet been admitted. Resolved-path ownership retains explicit physical-layout limits.
+**Now — review:** PR88 remains draft at 714cb2a. The same independent auditor acknowledged resume at 16:47:37Z and is finishing the report from nine substantive and twenty-nine targeted invocations already completed. Terminal input restoration was needed before delivery succeeded. No final verdict or acceptance has yet been admitted; resolved-path ownership retains explicit physical-layout limits.
 
 **Acceptance:** Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.
 
@@ -600,9 +600,9 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **As the supervising operator, I want worker reports to reach the desk through durable records, so that I do not become the message transport or accidentally approve machine text.**
 
-**Tracking:** Standing obligation. Standing supervision obligation. No implementation ticket has been filed for the newly measured waiter defects; the milestone owner owns their disposition.
+**Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Upward reports are local files and journals; workers and watchers may not type into the human composer. The pause exposed acknowledgement waits started after their receipts already existed, plus a journal-tag mismatch. These are preserved protocol defects, not product progress.
+**Now — standing:** Upward reports are local files and journals; workers and watchers may not type into the human composer. Resume exposed stale acknowledgement projections and a terminal left in shell input mode after process and foreground restoration. The terminal was repaired and the auditor acknowledged release; that fixes this instance, not the general transport helper. These are protocol repairs, not product progress.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a907151ec255dd1d637782b7a6585ec6faaf9e99daded17b17d3d7d5b761a3ba`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `07abdc95fdf1fb61fc79da74129493b9fe0132facfe48d5e7164b35844643baf`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
