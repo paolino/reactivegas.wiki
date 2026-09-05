@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T20:52:25.447Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T21:02:51.581Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Delivery work is running. Trace resolution and the exporter are landed; the new coordinator, browser and CLI journey remains unfinished. The corrected axiom checker passed local CI and entered a fresh independent review; remote CI is still running. The kelgroups auditor reached preflight and stopped on an execution-fence conflict before spending any builds. Its owners have the boundary correction. Neither candidate is accepted or landed.
+Delivery work is running. Trace resolution and the exporter are landed; the coordinator/browser/CLI outcome remains unfinished. The corrected axiom checker passed both owner CI and fresh auditor cold CI; its review verdict and remote CI remain pending. Kelgroups resumed preflight after its execution-envelope answer, then exposed an unbound campaign-cap exception. The desk has explicitly bound the already-funded audit to the retained three-raise history; admission remains pending. No new landing.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** Signed candidate 84a2dae passed owner and ticket-owner validation. The fresh Codex auditor has read its brief but is blocked at preflight: the frozen gate changes directory to its own location and mutates tracked sources, while the supplied location is the author checkout and the brief forbids those edits. No audit builds have run. The desk correction requires an exact gate copy in the disposable auditor checkout, auditor-owned evidence output and explicit permission for isolated test mutations; owner delivery and auditor acknowledgement remain pending. This is an audit contract blocker, not a demonstrated product defect.
+**Now — blocked:** Candidate84a2dae passed owner/ticket validation. The fresh auditor accepted the disposable execution envelope and resumed preflight without running builds. It then identified that the generic two-raise limit conflicts with the explicitly funded owner history8→16→25→34. The desk has ruled the existing full audit admissible as a specific exception, retaining all three raises and unchanged12/24 auditor caps. The commissioning owners must deliver that precedence before execution; no independent acceptance or product defect is claimed.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Resolve the recorded execution-fence question through the commissioning owners, verify auditor acknowledgement, then execute the already-authorised full independent audit.
+**Next:** Complete the explicit campaign-authority binding and obtain auditor admission, then run the full audit in the isolated gate-copy envelope.
 
 **Evidence:** No completion evidence claimed.
 
@@ -400,7 +400,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The initial independent audit at 714cb2a closed 24 of 25 commissioned rows, with one documentation mismatch and no demonstrated blocking functional defect in the commissioned configuration. Comment-only correction ab617d8 has passed full local CI and is now the draft PR88 head. A fresh Codex auditor recorded START on the full candidate, with a new cold CI run and explicit verification of retained unchanged-input campaign evidence; this is not a claim to replay the prior 38 invocations. Remote CI remains in progress. Shared-filter and physical-layout limits remain explicit; no acceptance or landing yet.
+**Now — review:** The initial audit at714cb2a closed24 of25 commissioned rows, with one documentation mismatch and no demonstrated blocking functional defect in its configuration. Comment-only correctionab617d8 passed owner CI; the fresh auditor now independently completed project-output-cold full CI and the actual generated-driver missing-root probe, both exit0. It recorded a controlled comparison supporting the temporary-directory override. Full-candidate verdict and exact-SHA remote CI remain pending. Prior execution evidence is explicitly distinguished from new checks; the38 earlier invocations were not replayed. Shared-filter and physical-layout limits remain.
 
 **Acceptance:** Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.
 
@@ -602,7 +602,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Upward reports remain local files and journals. Recovery exposed stale owner projections and a stopped kelgroups audit dispatch. The replacement auditor now has a durable preflight blocker; its execution-boundary correction is already routed through the owners. General transport and supervision repairs remain owned tooling gaps, not a completed repair claim.
+**Now — standing:** Upward reports remain local files and journals. Kelgroups commissioning recovery exposed a read-only START wait that could not react to an auditor BLOCKED question. The execution-envelope answer reached the auditor; a further generic-cap versus specific-authority conflict is being resolved explicitly. General transport/supervision defects remain owned gaps, not completed repairs.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -634,7 +634,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The latest fetched off-host checkpoint was verified across 583 selected files, including the completed initial axiom audit packet. It is a selected recovery snapshot, not a full host backup; subsequent repair and dispatch evidence remains local until the next sweep. The recovery branch is in the public repository and must not be described as confidential.
+**Now — standing:** A fetched remote root checkpoint verifies609 selected files, including current desk/quality resume projections, the corrected candidate receipt and fresh audit CI evidence. The older stacked desk instructions were preserved as historical artifacts and replaced by one current projection. Later commissioning events await the next sweep. This public recovery branch is a selected snapshot, not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -650,7 +650,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** Delivery work is running. The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. The kelgroups audit proceeds in parallel but currently waits at a recorded preflight execution-fence blocker. No acknowledgement or launched process substitutes for an accepted audit result.
+**Now — standing:** All16 open milestone issues were freshly reconciled to the33-story register; none is unmapped. Two stale epic dependency statements were corrected and remotely read back. The reserved order remains axiom gate → simulatorC1 → proposer assent → pledge work. Kelgroups proceeds alongside this chain once its commissioning preflight is admitted. Whole-milestone coordinator/browser/CLI acceptance remains required.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7959425b8f3e1c47261e94a0a5005354eaac367dc349332568cc5f23437eadca`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `0432d8ab1b7541dafa2a12fcd0692b74a4d5690dc411555934e9fc5044078f63`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
