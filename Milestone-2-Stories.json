@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:31:54.756Z",
+  "updatedAt": "2026-09-05T21:33:56.686Z",
   "operationalState": "running",
-  "summary": "Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. The kelgroups auditor has acknowledged the combined contract answer and resumed preflight; semantic execution is not yet established. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. The kelgroups full independent audit has started and is executing its cold build on the frozen candidate. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -186,7 +186,7 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "review",
-      "summary": "The implementation candidate has owner validation but no independent semantic verdict. The fresh auditor has acknowledged the combined contract answer and resumed preflight after the temporary-file boundary was resolved. Candidate, frozen gate, complete scope and budget are unchanged. Actual semantic audit execution and its terminal verdict remain to be established.",
+      "summary": "The implementation candidate has owner validation and its fresh full independent audit is now executing. The auditor acknowledged the combined contract answer, recorded the complete candidate/gate/scope/model bindings and started the cold build within the agreed budget. No independent terminal verdict or landing exists yet.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
       "next": "Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.",
       "dependencies": [],
