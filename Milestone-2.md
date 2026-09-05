@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T21:02:51.581Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T21:06:59.653Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Delivery work is running. Trace resolution and the exporter are landed; the coordinator/browser/CLI outcome remains unfinished. The corrected axiom checker passed both owner CI and fresh auditor cold CI; its review verdict and remote CI remain pending. Kelgroups resumed preflight after its execution-envelope answer, then exposed an unbound campaign-cap exception. The desk has explicitly bound the already-funded audit to the retained three-raise history; admission remains pending. No new landing.
+The corrected axiom checker has a terminal independent PASS and desk acceptance of the local candidate; exact-SHA remote CI is still running, so no landing yet. Kelgroups preflight terminalized on a missing campaign-authority exception without inspecting the candidate or running builds; its record is preserved and one fresh full-audit replacement is commissioned with complete authority. Trace resolution and the exporter are landed. Coordinator, browser and CLI outcome remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -42,7 +42,7 @@ gantt
     S-15 Exercise signed votes through production [planned] :S-15, 2025-01-06, 1d
     S-16 Replay without resolving Lean symbols [planned] :S-16, 2025-01-07, 1d
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
-    S-18 Check every owned compiled module [review] :S-18, 2025-01-02, 1d
+    S-18 Check every owned compiled module [ready] :S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
     S-20 Align executable checks and propositions [blocked] :crit, S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [planned] :S-21, 2025-01-03, 1d
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** Candidate84a2dae passed owner/ticket validation. The fresh auditor accepted the disposable execution envelope and resumed preflight without running builds. It then identified that the generic two-raise limit conflicts with the explicitly funded owner history8→16→25→34. The desk has ruled the existing full audit admissible as a specific exception, retaining all three raises and unchanged12/24 auditor caps. The commissioning owners must deliver that precedence before execution; no independent acceptance or product defect is claimed.
+**Now — blocked:** Candidate84a2dae has owner/ticket GREEN evidence but no independent semantic verdict. The first auditor completed CONTRACT-BLOCKED at zero build/probe spend because campaign authority did not explicitly override the generic raise limit. Its terminal report is preserved. One fresh full-candidate Codex replacement is commissioned with the isolated gate/evidence envelope and explicit full-history exception covering owner8→16→25→34 and auditor5/20→12/24. All historical spend and unchanged12/24 audit caps remain. Replacement START is not yet verified.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the explicit campaign-authority binding and obtain auditor admission, then run the full audit in the isolated gate-copy envelope.
+**Next:** Verify the replacement complete brief, live argv and own START, then supervise the full independent audit through report or concrete blocker.
 
 **Evidence:** No completion evidence claimed.
 
@@ -325,7 +325,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-15 Exercise signed votes through production](#s-15) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | planned | Milestone owner until commissioning |
 | [S-16 Replay without resolving Lean symbols](#s-16) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | planned | Future vote-corpus ticket owner |
 | [S-17 Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
-| [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
+| [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | ready | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
 | [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
@@ -400,13 +400,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The initial audit at714cb2a closed24 of25 commissioned rows, with one documentation mismatch and no demonstrated blocking functional defect in its configuration. Comment-only correctionab617d8 passed owner CI; the fresh auditor now independently completed project-output-cold full CI and the actual generated-driver missing-root probe, both exit0. It recorded a controlled comparison supporting the temporary-directory override. Full-candidate verdict and exact-SHA remote CI remain pending. Prior execution evidence is explicitly distinguished from new checks; the38 earlier invocations were not replayed. Shared-filter and physical-layout limits remain.
+**Now — ready:** At exact candidate ab617d8 the fresh auditor returned terminal AUDIT-PASS:32 commissioned rows closed, no in-scope open finding. Desk verified the53-entry final manifest and accepted the local full-candidate result. New cold CI and captured-driver missing-root probe both exit0; retained campaign evidence is explicitly byte-bound and not represented as newly executed. Remote CI33991111434 remains in progress. PR88 stays draft until closeout, and no merge is authorised. Physical-layout/shared-filter and auxiliary-branch limits remain; #66 S3–S5 stay open.
 
 **Acceptance:** Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.
 
 **Dependencies:** [S-14: Export portable model examples](#s-14); [S-17: Make trace proof labels truthful](#s-17)
 
-**Next:** Complete the fresh independent review, reconcile its verdict and exact-candidate remote CI, then seek desk acceptance and guarded landing.
+**Next:** When exact-candidate remote CI succeeds, finish ready metadata and return the exact-SHA/base/tree merge packet; land only after the separate desk grant.
 
 **Evidence:** [PR 88](https://github.com/paolino/reactivegas/pull/88)
 
@@ -602,7 +602,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Upward reports remain local files and journals. Kelgroups commissioning recovery exposed a read-only START wait that could not react to an auditor BLOCKED question. The execution-envelope answer reached the auditor; a further generic-cap versus specific-authority conflict is being resolved explicitly. General transport/supervision defects remain owned gaps, not completed repairs.
+**Now — standing:** Local inbox and own journal reporting remains mandatory. The kelgroups START-only wait missed a BLOCKED question; terminal preflight is now preserved and replacement waits must observe BLOCKED/COMPLETE too. Desk and quality current recovery fragments were rewritten after stale stacked projections were found; historical copies remain. General supervision/tooling defects remain owned gaps.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `0432d8ab1b7541dafa2a12fcd0692b74a4d5690dc411555934e9fc5044078f63`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `92ee761266f7c22e7ad4a880370d76318de97f23c8079669422e09a1dff9b723`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

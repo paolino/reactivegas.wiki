@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:02:51.581Z",
+  "updatedAt": "2026-09-05T21:06:59.653Z",
   "operationalState": "running",
-  "summary": "Delivery work is running. Trace resolution and the exporter are landed; the coordinator/browser/CLI outcome remains unfinished. The corrected axiom checker passed both owner CI and fresh auditor cold CI; its review verdict and remote CI remain pending. Kelgroups resumed preflight after its execution-envelope answer, then exposed an unbound campaign-cap exception. The desk has explicitly bound the already-funded audit to the retained three-raise history; admission remains pending. No new landing.",
+  "summary": "The corrected axiom checker has a terminal independent PASS and desk acceptance of the local candidate; exact-SHA remote CI is still running, so no landing yet. Kelgroups preflight terminalized on a missing campaign-authority exception without inspecting the candidate or running builds; its record is preserved and one fresh full-audit replacement is commissioned with complete authority. Trace resolution and the exporter are landed. Coordinator, browser and CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "blocked",
-      "summary": "Candidate84a2dae passed owner/ticket validation. The fresh auditor accepted the disposable execution envelope and resumed preflight without running builds. It then identified that the generic two-raise limit conflicts with the explicitly funded owner history8→16→25→34. The desk has ruled the existing full audit admissible as a specific exception, retaining all three raises and unchanged12/24 auditor caps. The commissioning owners must deliver that precedence before execution; no independent acceptance or product defect is claimed.",
+      "summary": "Candidate84a2dae has owner/ticket GREEN evidence but no independent semantic verdict. The first auditor completed CONTRACT-BLOCKED at zero build/probe spend because campaign authority did not explicitly override the generic raise limit. Its terminal report is preserved. One fresh full-candidate Codex replacement is commissioned with the isolated gate/evidence envelope and explicit full-history exception covering owner8→16→25→34 and auditor5/20→12/24. All historical spend and unchanged12/24 audit caps remain. Replacement START is not yet verified.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Complete the explicit campaign-authority binding and obtain auditor admission, then run the full audit in the isolated gate-copy envelope.",
+      "next": "Verify the replacement complete brief, live argv and own START, then supervise the full independent audit through report or concrete blocker.",
       "dependencies": [],
       "evidence": []
     },
@@ -646,10 +646,10 @@
         "note": "S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance."
       },
       "owner": "Lean quality owner",
-      "state": "review",
-      "summary": "The initial audit at714cb2a closed24 of25 commissioned rows, with one documentation mismatch and no demonstrated blocking functional defect in its configuration. Comment-only correctionab617d8 passed owner CI; the fresh auditor now independently completed project-output-cold full CI and the actual generated-driver missing-root probe, both exit0. It recorded a controlled comparison supporting the temporary-directory override. Full-candidate verdict and exact-SHA remote CI remain pending. Prior execution evidence is explicitly distinguished from new checks; the38 earlier invocations were not replayed. Shared-filter and physical-layout limits remain.",
+      "state": "ready",
+      "summary": "At exact candidate ab617d8 the fresh auditor returned terminal AUDIT-PASS:32 commissioned rows closed, no in-scope open finding. Desk verified the53-entry final manifest and accepted the local full-candidate result. New cold CI and captured-driver missing-root probe both exit0; retained campaign evidence is explicitly byte-bound and not represented as newly executed. Remote CI33991111434 remains in progress. PR88 stays draft until closeout, and no merge is authorised. Physical-layout/shared-filter and auxiliary-branch limits remain; #66 S3–S5 stay open.",
       "acceptance": "Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.",
-      "next": "Complete the fresh independent review, reconcile its verdict and exact-candidate remote CI, then seek desk acceptance and guarded landing.",
+      "next": "When exact-candidate remote CI succeeds, finish ready metadata and return the exact-SHA/base/tree merge packet; land only after the separate desk grant.",
       "dependencies": [
         "S-14",
         "S-17"
@@ -983,7 +983,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Upward reports remain local files and journals. Kelgroups commissioning recovery exposed a read-only START wait that could not react to an auditor BLOCKED question. The execution-envelope answer reached the auditor; a further generic-cap versus specific-authority conflict is being resolved explicitly. General transport/supervision defects remain owned gaps, not completed repairs.",
+      "summary": "Local inbox and own journal reporting remains mandatory. The kelgroups START-only wait missed a BLOCKED question; terminal preflight is now preserved and replacement waits must observe BLOCKED/COMPLETE too. Desk and quality current recovery fragments were rewritten after stale stacked projections were found; historical copies remain. General supervision/tooling defects remain owned gaps.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Keep the local-only reporting boundary and read actual acknowledgements before waiting; retain the measured tooling defects for separately scoped repair.",
       "dependencies": [],
