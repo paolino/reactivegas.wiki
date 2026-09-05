@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T16:34:57.857Z",
+  "updatedAt": "2026-09-05T16:41:03.026Z",
   "operationalState": "running",
   "summary": "The operator has resumed the existing team. Axiom-gate audit report completion and kelgroups verification are released; simulator final validation, proposer-assent landing and design finalisation retain their dependency holds. Trace resolution and the exporter have landed. The new coordinator, browser and CLI journey remains unfinished. Budgets, frozen candidates and independent audit requirements carry forward unchanged. The 33 grouped stories distinguish user outcomes from their delivery tickets; the diagram is a dependency map, not a calendar forecast.",
   "groups": [
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "review",
-      "summary": "Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The actual final owner gate v8 is green; final ticket-owner checks and fresh independent audit have not run. No push, PR or landing is claimed.",
+      "summary": "Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. After release, the ticket owner has reconciled the packet and corrected the gate-log pointer; final bounded verification and fresh independent audit remain. No push, PR or landing is claimed.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Correct the measured gate-log pointer in the packet, perform the remaining ticket-owner checks, then commission the already-authorised fresh full audit.",
+      "next": "Complete the remaining ticket-owner verification on the frozen candidate, then commission the already-authorised fresh full audit.",
       "dependencies": [],
       "evidence": []
     },
@@ -766,9 +766,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "review",
-      "summary": "The local rebind candidate ef773ec has an owner gate result but awaits accepted S2R integration, final CI and a fresh full audit. Key-bearing controls are discovered from the page and displayed proof claims are tied to evidence. Random reachable scenarios and later semantic updates remain.",
+      "summary": "The local rebind candidate ef773ec has an owner gate result but awaits accepted S2R integration, final CI and a fresh full audit. Key-bearing controls are discovered from the page and displayed proof claims are tied to evidence. Random reachable scenarios and later semantic updates remain. The desk has now authorised the measured four-run validation gap; cumulative owner spend remains 23 with a ceiling of 28, leaving the five required final runs. This does not release execution before S2R lands.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Prepare retained nested-suite logs; after S2R landing, re-freeze, resolve the declared validation-budget gap, then validate and audit.",
+      "next": "Prepare and check retained nested-suite logs; after S2R acceptance and landing, re-freeze and perform the funded final validation, then the fresh full audit.",
       "dependencies": [
         "S-18"
       ],

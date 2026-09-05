@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T16:34:57.857Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T16:41:03.026Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 The operator has resumed the existing team. Axiom-gate audit report completion and kelgroups verification are released; simulator final validation, proposer-assent landing and design finalisation retain their dependency holds. Trace resolution and the exporter have landed. The new coordinator, browser and CLI journey remains unfinished. Budgets, frozen candidates and independent audit requirements carry forward unchanged. The 33 grouped stories distinguish user outcomes from their delivery tickets; the diagram is a dependency map, not a calendar forecast.
 
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — review:** Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The actual final owner gate v8 is green; final ticket-owner checks and fresh independent audit have not run. No push, PR or landing is claimed.
+**Now — review:** Signed candidate 84a2dae contains the rejecting fold, shared view, integrated events and sealed hook. The owner gate v8 is green. After release, the ticket owner has reconciled the packet and corrected the gate-log pointer; final bounded verification and fresh independent audit remain. No push, PR or landing is claimed.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Correct the measured gate-log pointer in the packet, perform the remaining ticket-owner checks, then commission the already-authorised fresh full audit.
+**Next:** Complete the remaining ticket-owner verification on the frozen candidate, then commission the already-authorised fresh full audit.
 
 **Evidence:** No completion evidence claimed.
 
@@ -474,13 +474,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — review:** The local rebind candidate ef773ec has an owner gate result but awaits accepted S2R integration, final CI and a fresh full audit. Key-bearing controls are discovered from the page and displayed proof claims are tied to evidence. Random reachable scenarios and later semantic updates remain.
+**Now — review:** The local rebind candidate ef773ec has an owner gate result but awaits accepted S2R integration, final CI and a fresh full audit. Key-bearing controls are discovered from the page and displayed proof claims are tied to evidence. Random reachable scenarios and later semantic updates remain. The desk has now authorised the measured four-run validation gap; cumulative owner spend remains 23 with a ceiling of 28, leaving the five required final runs. This does not release execution before S2R lands.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Prepare retained nested-suite logs; after S2R landing, re-freeze, resolve the declared validation-budget gap, then validate and audit.
+**Next:** Prepare and check retained nested-suite logs; after S2R acceptance and landing, re-freeze and perform the funded final validation, then the fresh full audit.
 
 **Evidence:** No completion evidence claimed.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `08ebdf4e19223fa00a9325ea78263499bf3fc90a24a9853af2f9f3498b84741e`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a907151ec255dd1d637782b7a6585ec6faaf9e99daded17b17d3d7d5b761a3ba`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
