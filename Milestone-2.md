@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T21:57:59.745Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T22:07:14.631Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, exporter and axiom checking have landed. Simulator C1 has begun fresh independent verification after a commissioning omission was repaired; correspondence review is in authority preflight. The revised mutation assessment remains unaccepted with required receipt mapping and costing incomplete and a recorded budget overrun. Kelgroups audit has a concrete test-sensitivity finding after a passing gate; its terminal verdict remains pending. The released coordinator/browser/CLI outcome remains unfinished.
+Trace resolution, exporter and axiom checking have landed. Simulator C1 has passed independent cold CI and its full audit continues. Correspondence review required a replacement after a zero-build commissioning block; the replacement is in preflight. The mutation assessment remains unaccepted. Kelgroups audit stopped at a provider refusal after a passing gate and additional property findings; retained evidence is being handed back without bypassing the refusal. The released coordinator/browser/CLI outcome remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -133,7 +133,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — review:** The fresh full independent audit passed its frozen gate, six negative controls and full CI. An additional probe then found a deliberately broken effect that the shipped property accepts while an independent probe rejects it. This is a recorded test-sensitivity finding; the full audit and its severity disposition remain pending. No acceptance or landing is claimed.
+**Now — review:** The full independent audit passed its frozen gate, six negative controls and full CI. Additional probing found a deliberately broken effect that the shipped property accepts while an independent probe rejects it. A provider refusal then stopped the audit before its terminal verdict. The owner is preserving and reconciling retained evidence; no new tests or bypass are authorized by that handback. No acceptance or landing is claimed.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
@@ -432,7 +432,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The correspondence owner returned candidate189e1ed with final cold CI success and all26 controls reported executed, using eight substantive and42 targeted calls. A fresh full Codex auditor is in authority preflight. The commissioning owner corrected stale instrument bindings and the mutation-write fence before dependent execution. No independent verdict or acceptance yet.
+**Now — review:** The correspondence owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. The first fresh auditor returned a zero-build contract block: dispatch/campaign bindings were missing. Its terminal report is preserved. A fresh replacement has acknowledged the packet and is in preflight; current audit-ledger ownership and campaign-history wording are being clarified. No independent semantic verdict or acceptance yet.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
@@ -474,7 +474,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — review:** Simulator C1 owner validation completed at9717405 with frozen gatev16 and full final CI passing. The first fresh auditor stopped before candidate execution because its brief omitted the current campaign ledger. That commissioning omission was repaired, the terminal report preserved, and a fresh replacement has its own START and cold-CI verification underway. Full original scope remains open; no acceptance or landing yet. Later simulator requirements remain.
+**Now — review:** Simulator C1 owner validation completed at9717405 with frozen gatev16 and full final CI passing. After a zero-build commissioning block, the current ledger was bound and a fresh replacement started the entire original audit scope. Its independent cold full CI has passed and the frozen gate plus targeted probes continue. No terminal verdict, acceptance or landing yet; C2/C3/C4 remain required.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
@@ -650,7 +650,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The maintained inventory maps16 open milestone issues to33 stories. Axiom checking is landed; simulator C1 is in independent execution and retains next landing priority, followed by proposer assent and pledge work. Correspondence is in audit preflight; the revised mutation assessment is unaccepted. Statement-completeness execution remains uncommissioned. The published coordinator/browser/CLI journey remains the completion boundary.
+**Now — standing:** A fresh GitHub readback again maps all16 open milestone issues to33 stories. Axiom checking is landed; simulator C1 retains next landing priority, followed by proposer assent and pledge work. Correspondence replacement is in preflight; the revised mutation assessment remains unaccepted. Statement-completeness execution is uncommissioned. The published coordinator/browser/CLI journey remains the completion boundary.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `c588ba55a6b7b096fe3648ba8fa4e5ebec379412c37e5becde368096f9bd7828`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7fd841553ac4590d223f611f85d1b2482961d9bbbee4a4c1ddba92670767533e`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

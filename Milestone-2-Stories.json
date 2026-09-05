@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:57:59.745Z",
+  "updatedAt": "2026-09-05T22:07:14.631Z",
   "operationalState": "running",
-  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 has begun fresh independent verification after a commissioning omission was repaired; correspondence review is in authority preflight. The revised mutation assessment remains unaccepted with required receipt mapping and costing incomplete and a recorded budget overrun. Kelgroups audit has a concrete test-sensitivity finding after a passing gate; its terminal verdict remains pending. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 has passed independent cold CI and its full audit continues. Correspondence review required a replacement after a zero-build commissioning block; the replacement is in preflight. The mutation assessment remains unaccepted. Kelgroups audit stopped at a provider refusal after a passing gate and additional property findings; retained evidence is being handed back without bypassing the refusal. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -186,7 +186,7 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "review",
-      "summary": "The fresh full independent audit passed its frozen gate, six negative controls and full CI. An additional probe then found a deliberately broken effect that the shipped property accepts while an independent probe rejects it. This is a recorded test-sensitivity finding; the full audit and its severity disposition remain pending. No acceptance or landing is claimed.",
+      "summary": "The full independent audit passed its frozen gate, six negative controls and full CI. Additional probing found a deliberately broken effect that the shipped property accepts while an independent probe rejects it. A provider refusal then stopped the audit before its terminal verdict. The owner is preserving and reconciling retained evidence; no new tests or bypass are authorized by that handback. No acceptance or landing is claimed.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
       "next": "Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.",
       "dependencies": [],
@@ -714,7 +714,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The correspondence owner returned candidate189e1ed with final cold CI success and all26 controls reported executed, using eight substantive and42 targeted calls. A fresh full Codex auditor is in authority preflight. The commissioning owner corrected stale instrument bindings and the mutation-write fence before dependent execution. No independent verdict or acceptance yet.",
+      "summary": "The correspondence owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. The first fresh auditor returned a zero-build contract block: dispatch/campaign bindings were missing. Its terminal report is preserved. A fresh replacement has acknowledged the packet and is in preflight; current audit-ledger ownership and campaign-history wording are being clarified. No independent semantic verdict or acceptance yet.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
       "next": "Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.",
       "dependencies": [
@@ -770,7 +770,7 @@
       },
       "owner": "Simulator ticket owner",
       "state": "review",
-      "summary": "Simulator C1 owner validation completed at9717405 with frozen gatev16 and full final CI passing. The first fresh auditor stopped before candidate execution because its brief omitted the current campaign ledger. That commissioning omission was repaired, the terminal report preserved, and a fresh replacement has its own START and cold-CI verification underway. Full original scope remains open; no acceptance or landing yet. Later simulator requirements remain.",
+      "summary": "Simulator C1 owner validation completed at9717405 with frozen gatev16 and full final CI passing. After a zero-build commissioning block, the current ledger was bound and a fresh replacement started the entire original audit scope. Its independent cold full CI has passed and the frozen gate plus targeted probes continue. No terminal verdict, acceptance or landing yet; C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
       "next": "Finish final packet preflight and the fresh full independent audit, then return an exact-candidate acceptance and landing request.",
       "dependencies": [
@@ -1050,7 +1050,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The maintained inventory maps16 open milestone issues to33 stories. Axiom checking is landed; simulator C1 is in independent execution and retains next landing priority, followed by proposer assent and pledge work. Correspondence is in audit preflight; the revised mutation assessment is unaccepted. Statement-completeness execution remains uncommissioned. The published coordinator/browser/CLI journey remains the completion boundary.",
+      "summary": "A fresh GitHub readback again maps all16 open milestone issues to33 stories. Axiom checking is landed; simulator C1 retains next landing priority, followed by proposer assent and pledge work. Correspondence replacement is in preflight; the revised mutation assessment remains unaccepted. Statement-completeness execution is uncommissioned. The published coordinator/browser/CLI journey remains the completion boundary.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],
