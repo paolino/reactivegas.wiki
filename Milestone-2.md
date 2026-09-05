@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T23:18:36.914Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T23:20:07.869Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.
 
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** Repair candidate 3af3d06 passed its ticket-owner binding review and the authorized full validation campaign is running. The desk verified a live gate process and its child test process. The earlier concurrent lost-update and vacuous-effect findings remain unclosed until the repaired full candidate is independently assessed; no acceptance or landing.
+**Now — blocked:** Repair candidate 3af3d06 completed its owner full gate with OVERALL_FAIL=0, seven mutation-control receipts and local just ci exit 0. The desk read the gate completion and CI receipt and independently hashed their logs. This is owner evidence; ticket review, remaining planned validation and a fresh full-candidate audit are still required. No acceptance or landing.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** The existing ticket owner consumes the handback, binds the gate to the repair, executes the authorized validation campaign and commissions a fresh full audit; uncovered original rows cannot become accepted residuals.
+**Next:** The ticket owner reviews the completed gate evidence, finishes the commissioned validation sequence and freezes the full audit contract. Earlier open requirement rows remain mandatory.
 
 **Evidence:** No completion evidence claimed.
 
@@ -652,13 +652,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The latest verified remote recovery checkpoint contains 1,639 selected files, including terminal audit evidence, the revised assessment and a patch for the unvalidated kelgroups repair. Newer live validation and the latest consumer-theorem correction await the next snapshot. Omitted compiled outputs and temporary material are explicit; this is not a full-host backup.
+**Now — standing:** Verified remote recovery snapshots retain selected source patches, terminal audit reports, raw evidence, authority and resume records. Snapshot manifests and fresh readback receipts state the exact coverage of each publication. Compiled outputs and selected temporary material are explicitly omitted; this is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Continue authorised recovery sweeps after reconciling current evidence; do not claim unverified backup completeness.
+**Next:** Continue authorized recovery sweeps after material transitions, preserve the exact published scope and verify each remote snapshot by fresh readback.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `d82fa830c514608d5266f14435b070bbba066434e79b069fd503426115d1b59b`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a3a8c62f073aba3ec24f8ce87d144885ae1b0555a20256505db66daa95ce021b`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

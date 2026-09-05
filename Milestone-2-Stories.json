@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T23:18:36.914Z",
+  "updatedAt": "2026-09-05T23:20:07.869Z",
   "operationalState": "running",
   "summary": "Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.",
   "groups": [
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "blocked",
-      "summary": "Repair candidate 3af3d06 passed its ticket-owner binding review and the authorized full validation campaign is running. The desk verified a live gate process and its child test process. The earlier concurrent lost-update and vacuous-effect findings remain unclosed until the repaired full candidate is independently assessed; no acceptance or landing.",
+      "summary": "Repair candidate 3af3d06 completed its owner full gate with OVERALL_FAIL=0, seven mutation-control receipts and local just ci exit 0. The desk read the gate completion and CI receipt and independently hashed their logs. This is owner evidence; ticket review, remaining planned validation and a fresh full-candidate audit are still required. No acceptance or landing.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "The existing ticket owner consumes the handback, binds the gate to the repair, executes the authorized validation campaign and commissions a fresh full audit; uncovered original rows cannot become accepted residuals.",
+      "next": "The ticket owner reviews the completed gate evidence, finishes the commissioned validation sequence and freezes the full audit contract. Earlier open requirement rows remain mandatory.",
       "dependencies": [],
       "evidence": []
     },
@@ -1030,9 +1030,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The latest verified remote recovery checkpoint contains 1,639 selected files, including terminal audit evidence, the revised assessment and a patch for the unvalidated kelgroups repair. Newer live validation and the latest consumer-theorem correction await the next snapshot. Omitted compiled outputs and temporary material are explicit; this is not a full-host backup.",
+      "summary": "Verified remote recovery snapshots retain selected source patches, terminal audit reports, raw evidence, authority and resume records. Snapshot manifests and fresh readback receipts state the exact coverage of each publication. Compiled outputs and selected temporary material are explicitly omitted; this is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Continue authorised recovery sweeps after reconciling current evidence; do not claim unverified backup completeness.",
+      "next": "Continue authorized recovery sweeps after material transitions, preserve the exact published scope and verify each remote snapshot by fresh readback.",
       "dependencies": [],
       "evidence": []
     },
