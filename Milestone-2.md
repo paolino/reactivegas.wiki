@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T20:35:33.520Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T20:43:47.979Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The team was authorised to resume, but work has not continued through the next handoffs. The axiom audit has completed with one documentation advisory and awaits disposition; kelgroups final checks passed but its independent audit remains undispatched. No new merge has landed since the resume. Trace resolution and the exporter remain the two landed assurance slices; the new coordinator, browser and CLI journey is unfinished. The desk automatic goal loop still reports paused. The diagram shows delivery and dependency state, not live worker activity or a calendar forecast.
+Automatic desk continuation is active again. The axiom audit completed with one documentation advisory; a comment-only correction and fresh independent review are commissioned. Kelgroups passed its final checks, and its owners are recovering the already-authorised independent audit dispatch. Neither candidate has landed. Trace resolution and the exporter remain landed; the new coordinator, browser and CLI journey is unfinished. Dependency holds and cumulative evidence remain in force.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -139,7 +139,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** The kelgroups owners must recover the stopped dispatch and start the already-authorised fresh full audit with its separate reconciled budget; acceptance must follow actual auditor evidence.
+**Next:** Complete the recovered dispatch and supervise the already-authorised fresh full audit; acceptance must follow actual auditor evidence.
 
 **Evidence:** No completion evidence claimed.
 
@@ -400,13 +400,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The independent audit of draft PR88 at 714cb2a is complete: AUDIT-FINDINGS, 24 of 25 commissioned rows closed and one partly closed for an advisory documentation mismatch. No blocking functional defect was demonstrated in the commissioned current configuration. The direct driver defaults to the current directory when REACTIVEGAS_ROOT is absent, contradicting its header; the mandatory wrapper supplies that variable, so this is not a demonstrated bypass of the current CI path. Disposition and landing are pending. Existing shared-filter and physical-layout limits remain explicit.
+**Now — review:** The independent audit of draft PR88 at 714cb2a is complete: AUDIT-FINDINGS, 24 of 25 commissioned rows closed and one partly closed for an advisory documentation mismatch. No blocking functional defect was demonstrated in the commissioned current configuration. The direct driver defaults to the current directory when REACTIVEGAS_ROOT is absent, contradicting its header; the mandatory wrapper supplies that variable, so this is not a demonstrated bypass of the current CI path. Disposition and landing are pending. Existing shared-filter and physical-layout limits remain explicit. The desk has commissioned that correction as a bounded second submission; no implementation change or merge is authorised by that repair grant.
 
 **Acceptance:** Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.
 
 **Dependencies:** [S-14: Export portable model examples](#s-14); [S-17: Make trace proof labels truthful](#s-17)
 
-**Next:** Dispose of the open documentation finding through the commissioning chain, reconcile the final packet, then make the exact-candidate acceptance and landing decision.
+**Next:** Complete the authorised comment-only correction, freeze the final candidate, obtain fresh independent review with explicit unchanged-input evidence and new checks, then return the exact-candidate acceptance packet.
 
 **Evidence:** [PR 88](https://github.com/paolino/reactivegas/pull/88)
 
@@ -650,7 +650,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The reserved order remains axiom-gate disposition and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. Kelgroups audit can proceed independently but has not started. The desk automatic goal loop remains paused; owner acknowledgement of a release is not sustained execution. This sweep corrects the earlier wiki projection that the axiom report was still being written.
+**Now — standing:** Automatic desk continuation is active again. The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. The kelgroups audit is independently authorised and its stopped dispatch is being recovered through the existing owners. No audit START or new landing is inferred from a recovery acknowledgement.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `32074c4437a6b0a3ae3658bea2e371668ca691732ff0f1f0791c717001510d2a`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `eae46e5eb5fe5e8b14783c92ddb4b883d411d1a5c27c0d65715f455824db35b9`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

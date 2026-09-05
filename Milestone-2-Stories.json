@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T20:35:33.520Z",
+  "updatedAt": "2026-09-05T20:43:47.979Z",
   "operationalState": "running",
-  "summary": "The team was authorised to resume, but work has not continued through the next handoffs. The axiom audit has completed with one documentation advisory and awaits disposition; kelgroups final checks passed but its independent audit remains undispatched. No new merge has landed since the resume. Trace resolution and the exporter remain the two landed assurance slices; the new coordinator, browser and CLI journey is unfinished. The desk automatic goal loop still reports paused. The diagram shows delivery and dependency state, not live worker activity or a calendar forecast.",
+  "summary": "Automatic desk continuation is active again. The axiom audit completed with one documentation advisory; a comment-only correction and fresh independent review are commissioned. Kelgroups passed its final checks, and its owners are recovering the already-authorised independent audit dispatch. Neither candidate has landed. Trace resolution and the exporter remain landed; the new coordinator, browser and CLI journey is unfinished. Dependency holds and cumulative evidence remain in force.",
   "groups": [
     {
       "id": "outcome",
@@ -188,7 +188,7 @@
       "state": "review",
       "summary": "Signed candidate 84a2dae passed the owner gate and final ticket-owner build, test and CI checks. The packet is complete, but the authorised fresh independent audit has not been dispatched: no auditor root or START was found at this sweep, and the ticket owner stopped after staging it. This is an execution and supervision gap, not a new product dependency. No push, PR or landing is claimed.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "The kelgroups owners must recover the stopped dispatch and start the already-authorised fresh full audit with its separate reconciled budget; acceptance must follow actual auditor evidence.",
+      "next": "Complete the recovered dispatch and supervise the already-authorised fresh full audit; acceptance must follow actual auditor evidence.",
       "dependencies": [],
       "evidence": []
     },
@@ -647,9 +647,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The independent audit of draft PR88 at 714cb2a is complete: AUDIT-FINDINGS, 24 of 25 commissioned rows closed and one partly closed for an advisory documentation mismatch. No blocking functional defect was demonstrated in the commissioned current configuration. The direct driver defaults to the current directory when REACTIVEGAS_ROOT is absent, contradicting its header; the mandatory wrapper supplies that variable, so this is not a demonstrated bypass of the current CI path. Disposition and landing are pending. Existing shared-filter and physical-layout limits remain explicit.",
+      "summary": "The independent audit of draft PR88 at 714cb2a is complete: AUDIT-FINDINGS, 24 of 25 commissioned rows closed and one partly closed for an advisory documentation mismatch. No blocking functional defect was demonstrated in the commissioned current configuration. The direct driver defaults to the current directory when REACTIVEGAS_ROOT is absent, contradicting its header; the mandatory wrapper supplies that variable, so this is not a demonstrated bypass of the current CI path. Disposition and landing are pending. Existing shared-filter and physical-layout limits remain explicit. The desk has commissioned that correction as a bounded second submission; no implementation change or merge is authorised by that repair grant.",
       "acceptance": "Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.",
-      "next": "Dispose of the open documentation finding through the commissioning chain, reconcile the final packet, then make the exact-candidate acceptance and landing decision.",
+      "next": "Complete the authorised comment-only correction, freeze the final candidate, obtain fresh independent review with explicit unchanged-input evidence and new checks, then return the exact-candidate acceptance packet.",
       "dependencies": [
         "S-14",
         "S-17"
@@ -1046,7 +1046,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The reserved order remains axiom-gate disposition and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. Kelgroups audit can proceed independently but has not started. The desk automatic goal loop remains paused; owner acknowledgement of a release is not sustained execution. This sweep corrects the earlier wiki projection that the axiom report was still being written.",
+      "summary": "Automatic desk continuation is active again. The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. The kelgroups audit is independently authorised and its stopped dispatch is being recovered through the existing owners. No audit START or new landing is inferred from a recovery acknowledgement.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],
