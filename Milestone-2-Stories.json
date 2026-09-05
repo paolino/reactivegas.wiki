@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T23:49:21.475Z",
+  "updatedAt": "2026-09-05T23:53:47.232Z",
   "operationalState": "running",
   "summary": "Three enabling slices have landed. Kelgroups has completed owner validation and awaits a fresh full audit. Lean correspondence repair is authorized and parent verification found three instrument defects before execution; mutation-assessment source identities have been reconciled against compiled output, with assessment corrections still pending. Simulator geometry awaits an operator choice. The released coordinator, browser and CLI journey remains unfinished.",
   "groups": [
@@ -742,7 +742,7 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The authorized inventory operation completed on the accepted base. The desk independently matched all 239 authored source identities to the compiled inventory of 1213 distinct identities, using exact public names and structured private-name mappings. This is inventory evidence, not mutation adequacy. The overall assessment is unaccepted: semantic dependency, changed-definition loading and statement-to-production claims still require correction. Historical budget overrun remains recorded.",
+      "summary": "The authorized inventory operation completed. The desk independently matched all239 authored source identities to the1213 compiled identities, using exact public names and structured private-name mappings. Final static corrections withdraw the false runtime-absence claim and duplicate alias mutation accounting. One concrete cost error remains: a Validate mutation requires rebuilding its Integration dependent before Invariants, contradicting the blanket two-invocation estimate. The overall assessment and remaining compiled-identity classification are unaccepted; no Phase2 mutation campaign is commissioned. Historical overrun remains recorded.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Finish the static assessment and parent review without repeating the spent inventory operation; no Phase 2 mutation campaign is commissioned.",
       "dependencies": [
