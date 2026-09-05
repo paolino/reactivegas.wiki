@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T22:20:25.367Z",
+  "updatedAt": "2026-09-05T22:31:49.448Z",
   "operationalState": "running",
-  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. A final correspondence replacement has acknowledged the complete corrected packet and is in preflight after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, portable corpus export and compiled axiom checking have landed. The simulator audit returned three blocking findings and the kelgroups audit two; both reports explicitly leave coverage incomplete, so neither candidate is accepted. The fresh full correspondence audit is executing, and the mutation assessment is undergoing static repair. The released Haskell coordinator, browser and CLI journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -146,10 +146,10 @@
         "note": "The model ticket is closed; the cross-repository user story remains unfinished under #73 and kelgroups #29."
       },
       "owner": "Kelgroups epic owner",
-      "state": "review",
-      "summary": "The single-membership Lean model landed. The authorised kelgroups team has a signed implementation candidate, but the upstream interface is not accepted or landed. Haskell integration still depends on it.",
+      "state": "blocked",
+      "summary": "The single-membership Lean model landed. The authorised kelgroups implementation remains unaccepted after two blocking audit findings, including concurrent lost updates. Haskell integration still depends on an accepted substrate.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Finish the resumed kelgroups candidate verification and independent audit.",
+      "next": "Resolve the full substrate audit requirements through a costed repair proposal and explicit commissioning.",
       "dependencies": [],
       "evidence": [
         {
@@ -185,10 +185,10 @@
         "note": "Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic."
       },
       "owner": "Kelgroups ticket owner",
-      "state": "review",
-      "summary": "The full independent audit passed its frozen gate, six negative controls and full CI. Additional probing found a deliberately broken effect that the shipped property accepts while an independent probe rejects it. A provider refusal then stopped the audit before its terminal verdict. The owner is preserving and reconciling retained evidence; no new tests or bypass are authorized by that handback. No acceptance or landing is claimed.",
+      "state": "blocked",
+      "summary": "The independent audit returned two blocking findings despite its frozen gate and CI passing: concurrent accepted appends lose live-state updates, and the voted non-insertion property passes a deliberately broken effect. The partial report leaves three requirement rows open and three blocked. No acceptance or landing.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.",
+      "next": "Assess the complete successor proposal, preserving all unfinished original requirements; the present grant covers proposal and evidence handling only.",
       "dependencies": [],
       "evidence": []
     },
@@ -215,10 +215,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Kelgroups ticket owner",
-      "state": "review",
-      "summary": "The candidate persists founding state, refuses a different founding state on reopen, and tests live-versus-replayed state. Its integrated test path has explicit production-envelope limits. Owner evidence is not yet independent acceptance.",
+      "state": "blocked",
+      "summary": "A compiled controlled-concurrency witness returned success for both appends and retained both SQL rows, but lost one live-state update; replay and live state disagreed. Sequential and database-rejection controls also ran. Broader crash and recovery assurance remains unjudged.",
       "acceptance": "Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.",
-      "next": "Carry persistence and production-path limits into the complete independent candidate audit.",
+      "next": "Repair concurrency conservation and reassess persistence within the full candidate scope after explicit commissioning.",
       "dependencies": [],
       "evidence": []
     },
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; the final fresh replacement has now acknowledged the corrected packet and verified its sixteen admitted entries, with zero builds or targeted calls and full execution planning still pending. No semantic verdict or acceptance yet.",
+      "summary": "Candidate189e1ed passed owner cold CI. Two fresh audit contexts stopped with zero executions because commissioning fields were incomplete. Their terminal reports are retained. The fully bound fresh replacement started on the exact candidate and is executing its cold mandatory checks and targeted controls. No terminal semantic verdict or acceptance yet.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.",
+      "next": "Receive and assess the full independent report, including discovered correspondence extent, mutation evidence and remaining limits.",
       "dependencies": [
         "S-18"
       ],
@@ -744,7 +744,7 @@
       "state": "in-progress",
       "summary": "The revised S3 assessment fixes short-name collisions and explicitly records four build invocations against a ceiling of three. It remains unaccepted: receipt-by-receipt mapping is still deferred and the proposed next campaign does not yet have complete identity and command accounting. Original and revised reports are preserved; no further build or larger campaign has been authorised.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Repair the required Phase1 inventory, receipt accounting, ownership relation and costing record; return a concrete execution gap if needed without spending beyond authority.",
+      "next": "Complete the required static receipt-to-property mapping and exact cost plan; any unavoidable execution needs a separately specified grant. The revised assessment remains unaccepted.",
       "dependencies": [
         "S-18"
       ],
@@ -770,9 +770,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "blocked",
-      "summary": "C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. The retained frozen-gate log confirms completion with GREEN and all six suite-log hashes verify. The auditor has acknowledged administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.",
+      "summary": "The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Receive the bounded retained-evidence report, assess established findings and remaining audit obligations, then determine a permissible complete continuation; do not infer acceptance from the CI pass.",
+      "next": "Assess the costed full-scope repair proposal and reconcile dispatch authority before new dependent work. Every unfinished original row remains in scope; historical passes do not confer acceptance.",
       "dependencies": [
         "S-18"
       ],
@@ -987,9 +987,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Local inbox and own journal reporting remains mandatory; worker input to the human composer is forbidden. Recent commissioning omissions and an observation loop that delayed parent response are recorded as supervision defects. Simulator replacement has started after a zero-build contract block; correspondence preflight amendments were acknowledged before execution. General transport and acknowledgement tooling defects remain owned gaps.",
+      "summary": "Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. Incomplete audit commissions, delayed supervision and a simulator repair-dispatch timing discrepancy are retained as desk-owned operational gaps. Their correction is separate from product acceptance.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Keep the local-only reporting boundary and read actual acknowledgements before waiting; retain the measured tooling defects for separately scoped repair.",
+      "next": "Maintain local-only reporting and reconcile the simulator proposal-only instruction against the actual dispatch timing before further dependent work.",
       "dependencies": [],
       "evidence": []
     },
@@ -1029,7 +1029,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The latest verified remote recovery checkpoint contains667 selected files, including final simulator owner validation, correspondence submission and preserved original/revised mutation assessments. Newer audit-preflight and execution events await the next recovery sweep. This public recovery branch is a selected snapshot, not a full-host backup.",
+      "summary": "The latest verified remote recovery checkpoint contains940 selected files. The subsequent terminal simulator and kelgroups reports and latest correspondence execution are retained locally but are not yet included in that checkpoint. This is a selected recovery snapshot, not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Continue authorised recovery sweeps after reconciling current evidence; do not claim unverified backup completeness.",
       "dependencies": [],
@@ -1050,7 +1050,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All16 current open milestone issues map to33 stories. Axiom checking is landed. Simulator C1 retains next landing priority but its audit requires a retained-evidence disposition after provider refusal; correspondence requires corrected commissioning. The revised mutation assessment remains unaccepted and statement-completeness execution uncommissioned. The published coordinator/browser/CLI journey remains the milestone completion boundary.",
+      "summary": "All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 has next landing priority but three blocking findings; kelgroups has two. Correspondence audit is executing; mutation assessment static repairs are active; statement-completeness execution remains uncommissioned. The coordinator/browser/CLI journey remains the completion boundary.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],

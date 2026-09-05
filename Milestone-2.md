@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T22:20:25.367Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T22:31:49.448Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, exporter and axiom checking have landed. Simulator C1 passed independent cold CI, then its audit stopped at a provider refusal; safe retained-evidence handback is requested. Kelgroups is likewise finalising retained audit evidence without new tests or bypass. A final correspondence replacement has acknowledged the complete corrected packet and is in preflight after two zero-build contract blocks. The mutation assessment remains unaccepted. The released coordinator/browser/CLI outcome remains unfinished.
+Trace resolution, portable corpus export and compiled axiom checking have landed. The simulator audit returned three blocking findings and the kelgroups audit two; both reports explicitly leave coverage incomplete, so neither candidate is accepted. The fresh full correspondence audit is executing, and the mutation assessment is undergoing static repair. The released Haskell coordinator, browser and CLI journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -24,9 +24,9 @@ gantt
     S-01 Run a buying group without source [blocked] :crit, S-01, 2025-01-10, 1d
     S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-08, 1d
     section B. Identity and reliable group state
-    S-02 Share membership and roles [review] :S-02, 2025-01-01, 1d
-    S-03 Reject atomically across group and app [review] :S-03, 2025-01-01, 1d
-    S-04 Recover the same state after restart [review] :S-04, 2025-01-01, 1d
+    S-02 Share membership and roles [blocked] :crit, S-02, 2025-01-01, 1d
+    S-03 Reject atomically across group and app [blocked] :crit, S-03, 2025-01-01, 1d
+    S-04 Recover the same state after restart [blocked] :crit, S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
     S-05 Separate proposing from assent [ready] :S-05, 2025-01-04, 1d
     S-06 Control a pending pledge [planned] :S-06, 2025-01-05, 1d
@@ -107,9 +107,9 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | review | Kelgroups epic owner |
-| [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
-| [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
+| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | blocked | Kelgroups epic owner |
+| [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | blocked | Kelgroups ticket owner |
+| [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | blocked | Kelgroups ticket owner |
 
 ### S-02
 
@@ -117,13 +117,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed; the cross-repository user story remains unfinished under #73 and kelgroups #29. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29).
 
-**Now — review:** The single-membership Lean model landed. The authorised kelgroups team has a signed implementation candidate, but the upstream interface is not accepted or landed. Haskell integration still depends on it.
+**Now — blocked:** The single-membership Lean model landed. The authorised kelgroups implementation remains unaccepted after two blocking audit findings, including concurrent lost updates. Haskell integration still depends on an accepted substrate.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish the resumed kelgroups candidate verification and independent audit.
+**Next:** Resolve the full substrate audit requirements through a costed repair proposal and explicit commissioning.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62)
 
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — review:** The full independent audit passed its frozen gate, six negative controls and full CI. Additional probing found a deliberately broken effect that the shipped property accepts while an independent probe rejects it. A provider refusal then stopped the audit before its terminal verdict. The owner is preserving and reconciling retained evidence; no new tests or bypass are authorized by that handback. No acceptance or landing is claimed.
+**Now — blocked:** The independent audit returned two blocking findings despite its frozen gate and CI passing: concurrent accepted appends lose live-state updates, and the voted non-insertion property passes a deliberately broken effect. The partial report leaves three requirement rows open and three blocked. No acceptance or landing.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.
+**Next:** Assess the complete successor proposal, preserving all unfinished original requirements; the present grant covers proposal and evidence handling only.
 
 **Evidence:** No completion evidence claimed.
 
@@ -149,13 +149,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — review:** The candidate persists founding state, refuses a different founding state on reopen, and tests live-versus-replayed state. Its integrated test path has explicit production-envelope limits. Owner evidence is not yet independent acceptance.
+**Now — blocked:** A compiled controlled-concurrency witness returned success for both appends and retained both SQL rows, but lost one live-state update; replay and live state disagreed. Sequential and database-rejection controls also ran. Broader crash and recovery assurance remains unjudged.
 
 **Acceptance:** Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Carry persistence and production-path limits into the complete independent candidate audit.
+**Next:** Repair concurrency conservation and reassess persistence within the full candidate scope after explicit commissioning.
 
 **Evidence:** No completion evidence claimed.
 
@@ -432,13 +432,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The owner completed candidate189e1ed with cold final CI success, eight substantive and42 targeted calls. Two fresh audit contexts stopped before candidate execution because commissioning fields were incomplete. Both terminal contract reports are preserved. The desk has now explicitly bound onward-findings ownership and the campaign-scoped budget exception; the final fresh replacement has now acknowledged the corrected packet and verified its sixteen admitted entries, with zero builds or targeted calls and full execution planning still pending. No semantic verdict or acceptance yet.
+**Now — review:** Candidate189e1ed passed owner cold CI. Two fresh audit contexts stopped with zero executions because commissioning fields were incomplete. Their terminal reports are retained. The fully bound fresh replacement started on the exact candidate and is executing its cold mandatory checks and targeted controls. No terminal semantic verdict or acceptance yet.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.
+**Next:** Receive and assess the full independent report, including discovered correspondence extent, mutation evidence and remaining limits.
 
 **Evidence:** No completion evidence claimed.
 
@@ -454,7 +454,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Repair the required Phase1 inventory, receipt accounting, ownership relation and costing record; return a concrete execution gap if needed without spending beyond authority.
+**Next:** Complete the required static receipt-to-property mapping and exact cost plan; any unavoidable execution needs a separately specified grant. The revised assessment remains unaccepted.
 
 **Evidence:** No completion evidence claimed.
 
@@ -474,13 +474,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — blocked:** C1 owner validation at9717405 passed gatev16 and full CI. A fresh independent auditor also passed cold full CI and recorded targeted probes, then displayed a provider refusal before terminal reporting. The retained frozen-gate log confirms completion with GREEN and all six suite-log hashes verify. The auditor has acknowledged administrative handback from retained evidence only. No rerun, provider bypass, acceptance or landing is authorized by that request. All unassessed rows remain open; C2/C3/C4 remain required.
+**Now — blocked:** The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Receive the bounded retained-evidence report, assess established findings and remaining audit obligations, then determine a permissible complete continuation; do not infer acceptance from the CI pass.
+**Next:** Assess the costed full-scope repair proposal and reconcile dispatch authority before new dependent work. Every unfinished original row remains in scope; historical passes do not confer acceptance.
 
 **Evidence:** No completion evidence claimed.
 
@@ -602,13 +602,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Local inbox and own journal reporting remains mandatory; worker input to the human composer is forbidden. Recent commissioning omissions and an observation loop that delayed parent response are recorded as supervision defects. Simulator replacement has started after a zero-build contract block; correspondence preflight amendments were acknowledged before execution. General transport and acknowledgement tooling defects remain owned gaps.
+**Now — standing:** Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. Incomplete audit commissions, delayed supervision and a simulator repair-dispatch timing discrepancy are retained as desk-owned operational gaps. Their correction is separate from product acceptance.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Keep the local-only reporting boundary and read actual acknowledgements before waiting; retain the measured tooling defects for separately scoped repair.
+**Next:** Maintain local-only reporting and reconcile the simulator proposal-only instruction against the actual dispatch timing before further dependent work.
 
 **Evidence:** No completion evidence claimed.
 
@@ -634,7 +634,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The latest verified remote recovery checkpoint contains667 selected files, including final simulator owner validation, correspondence submission and preserved original/revised mutation assessments. Newer audit-preflight and execution events await the next recovery sweep. This public recovery branch is a selected snapshot, not a full-host backup.
+**Now — standing:** The latest verified remote recovery checkpoint contains940 selected files. The subsequent terminal simulator and kelgroups reports and latest correspondence execution are retained locally but are not yet included in that checkpoint. This is a selected recovery snapshot, not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -650,7 +650,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All16 current open milestone issues map to33 stories. Axiom checking is landed. Simulator C1 retains next landing priority but its audit requires a retained-evidence disposition after provider refusal; correspondence requires corrected commissioning. The revised mutation assessment remains unaccepted and statement-completeness execution uncommissioned. The published coordinator/browser/CLI journey remains the milestone completion boundary.
+**Now — standing:** All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 has next landing priority but three blocking findings; kelgroups has two. Correspondence audit is executing; mutation assessment static repairs are active; statement-completeness execution remains uncommissioned. The coordinator/browser/CLI journey remains the completion boundary.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `14f283fea5940ad8b5f2025318ac99eef7a172271d08cfb85f04696d64df5190`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `e9d98a535135ff13e2289686977337f4d5bd75f5c7ff4b7cf85cd42ea99de7a9`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
