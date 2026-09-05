@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T22:40:22.071Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T22:49:24.433Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, portable corpus export and compiled axiom checking have landed. Simulator and kelgroups audits returned blocking findings with incomplete coverage. A full-scope kelgroups repair campaign is conditionally commissioned; simulator repair work is parked pending corrected scope and accounting. Correspondence auditing is executing and the mutation assessment remains unaccepted. The released Haskell coordinator, browser and CLI journey remains unfinished.
+Three enabling slices have landed. The simulator and kelgroups candidates remain unaccepted after blocking audit findings. Bounded defensive repair is authorized for both; simulator geometry awaits an operator layout choice while identity and discovery work can continue. The correspondence auditor has completed final cold CI and is preparing its assessment. The released coordinator, browser and CLI journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -52,6 +52,7 @@ gantt
     S-24 Use the shared economic core in a browser [planned] :S-24, 2025-01-09, 1d
     S-25 Define client transition authority [planned] :S-25, 2025-01-05, 1d
     S-26 Operate through a released CLI [planned] :S-26, 2025-01-09, 1d
+    S-34 Keep crowded purchase views usable [decision] :crit, S-34, 2025-01-01, 1d
     section F. Design truth and product scope
     S-28 Read the current model truthfully [review] :S-28, 2025-01-06, 1d
     S-29 Decide legacy feature inclusion explicitly [decision] :crit, S-29, 2025-01-01, 1d
@@ -432,7 +433,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** Candidate189e1ed passed owner cold CI. Two fresh audit contexts stopped with zero executions because commissioning fields were incomplete. Their terminal reports are retained. The fully bound fresh replacement started on the exact candidate and is executing its cold mandatory checks and targeted controls. No terminal semantic verdict or acceptance yet.
+**Now — review:** Candidate189e1ed passed owner cold CI. After two preserved zero-execution commissioning blocks, the fresh full auditor executed cold mandatory checks, definition mutations and final cold CI (exit0). Its live journal records an opaque-predicate omission and surviving executable-body mutations; terminal severity and complete verdict are still pending. No acceptance or landing.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
@@ -467,6 +468,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-24 Use the shared economic core in a browser](#s-24) | product | Ticketed — [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82), [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84) | planned | Milestone owner until commissioning |
 | [S-25 Define client transition authority](#s-25) | enabler | Ticketed — [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84), [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82) | planned | Future browser ticket owner |
 | [S-26 Operate through a released CLI](#s-26) | product | Ticketed — [Reactivegas #83](https://github.com/paolino/reactivegas/issues/83) | planned | Milestone owner until commissioning |
+| [S-34 Keep crowded purchase views usable](#s-34) | product | Decision — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | decision | Operator |
 
 ### S-22
 
@@ -478,9 +480,9 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
-**Dependencies:** [S-18: Check every owned compiled module](#s-18)
+**Dependencies:** [S-18: Check every owned compiled module](#s-18); [S-34: Keep crowded purchase views usable](#s-34)
 
-**Next:** Reconcile preserved repair commits, the targeted-execution overrun and the proposed layout change before further implementation. Shrinking glyphs and stopping the check at103 do not establish the original geometry requirement. Full17-row acceptance remains required.
+**Next:** Continue authorized identity and discovery repair; hold geometry changes for the operator choice between expanding the rings with pan/scroll or keeping fixed rings with paged purchases. Final acceptance still covers all17 original rows and the explicitly revised layout contract once ruled.
 
 **Evidence:** No completion evidence claimed.
 
@@ -545,6 +547,22 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 **Dependencies:** [S-27: Install the new coordinator release](#s-27)
 
 **Next:** Define the API in coordinator delivery, then implement and independently exercise the CLI.
+
+**Evidence:** No completion evidence claimed.
+
+### S-34
+
+**As a member of a large buying group, I want purchase controls to remain readable and reachable as their number grows, so that a crowded scene does not hide money or make actions unusable.**
+
+**Tracking:** Decision. Operator layout ruling within the existing simulator ticket; no new delivery ticket or automatic domain limit. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
+
+**Now — decision:** The original combination of fixed member positions, an inner purchase ring, separation and readable controls has finite capacity. The operator has been asked to choose expanding rings with pan/scroll and stable member angles, or fixed rings with paged purchases. Neither is approved yet.
+
+**Acceptance:** Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.
+
+**Dependencies:** No prerequisite story recorded; this is not dispatch authority.
+
+**Next:** Await the operator choice; continue independent identity and discovery repairs.
 
 **Evidence:** No completion evidence claimed.
 
@@ -634,7 +652,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The latest verified remote recovery checkpoint contains940 selected files. The subsequent terminal simulator and kelgroups reports and latest correspondence execution are retained locally but are not yet included in that checkpoint. This is a selected recovery snapshot, not a full-host backup.
+**Now — standing:** The latest verified remote recovery checkpoint contains1041 selected files, including both terminal simulator/kelgroups reports and selected underlying evidence, revised mutation assessment and bounded repair grants. Later findings and operator-layout discussion await the next snapshot. Some temporary databases and an environment envelope were deliberately omitted and listed; this is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -650,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 remains first in landing order but has unresolved findings. The kelgroups repair campaign is conditionally commissioned; correspondence audit is executing; mutation assessment needs static corrections; statement-completeness work remains required. The released coordinator/browser/CLI journey is still the completion boundary.
+**Now — standing:** All16 open milestone issues in the latest inventory remain mapped. Simulator C1 keeps first landing priority, with a pending layout decision and other repairs authorized. Kelgroups is preparing its bounded repair; correspondence final CI completed but its verdict is pending; mutation-assessment corrections and statement completeness remain required. The released user journey remains the completion boundary.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `b8d9a3a91e2395dee3ce6c5e20af52c9454e9f2aaa044a963d2b46f10952a426`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `456d2e676af3daa6080641cdc8bc69aea14caad157b80bda6b027f55d78e2c27`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
