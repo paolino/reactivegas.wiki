@@ -1,3 +1,7 @@
+h2. Current milestone
+
+"Milestone 2 — grouped user stories and live Gantt":https://github.com/paolino/reactivegas/wiki/Milestone-2
+
 @GAS, G.A.S., gestione prepagato, gruppo di acquisto solidale, gruppo d'acquisto solidale, web,  software, open source, server, gestionale, denaro, soldi@
 
 h3. Server
