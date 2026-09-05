@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T21:41:58.453Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T21:49:18.823Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, exporter and compiled axiom checker are landed; post-merge CI for the axiom checker has passed. Simulator C1 passed its frozen owner gate and is running final CI before the independent audit. Correspondence validation has the bounded two-run extension and its checker-disable control now fails as required. The mutation assessment needs inventory, receipt and costing corrections before acceptance. Kelgroups independent audit continues after its frozen gate passed. The released coordinator/browser/CLI outcome remains unfinished.
+Trace resolution, exporter and axiom checking have landed. Simulator C1 and correspondence candidates have completed owner validation and are being prepared for fresh full independent audits. The mutation assessment remains unaccepted after a revised report: required receipt mapping and costing still need work, and a build-budget overrun is recorded. Kelgroups full audit continues after a passing gate and additional property probes. The released coordinator/browser/CLI outcome remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -44,10 +44,10 @@ gantt
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     S-18 Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
-    S-20 Align executable checks and propositions [in-progress] :active, S-20, 2025-01-03, 1d
+    S-20 Align executable checks and propositions [review] :S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [in-progress] :active, S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
-    S-22 Simulate the accepted group model [in-progress] :active, S-22, 2025-01-03, 1d
+    S-22 Simulate the accepted group model [review] :S-22, 2025-01-03, 1d
     S-23 See pending versus accepted before acting [planned] :S-23, 2025-01-06, 1d
     S-24 Use the shared economic core in a browser [planned] :S-24, 2025-01-09, 1d
     S-25 Define client transition authority [planned] :S-25, 2025-01-05, 1d
@@ -327,7 +327,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-17 Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
-| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
 
 ### S-14
@@ -432,13 +432,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** Correspondence validation is running at candidate189e1ed. The two avoidable failed runs remain spent; a specific extension from six to eight substantive calls funds the checker-disable control and final CI. Missing-counterpart, missing-theorem and effective-disable controls have recorded intended failures. Final full CI and independent acceptance remain outstanding.
+**Now — review:** The correspondence owner returned candidate189e1ed with final cold CI success and all26 controls reported executed, using the granted eight substantive calls and42 targeted calls. The checker-disable test observed missing execution evidence; semantic-sensitivity claims remain separately bound to their controls. Parent packet verification and fresh full independent audit remain before acceptance.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Finish exact-candidate CI and remaining targeted final checks within the granted cap, then obtain a fresh full independent audit.
+**Next:** Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.
 
 **Evidence:** No completion evidence claimed.
 
@@ -448,7 +448,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** S3 Phase1 returned a partial report, not accepted. The required inventory collapses distinct qualified theorems by short spelling, receipt-level accounting is deferred, and the proposed command budget lacks a complete justified allocation. Cost evidence and an excluded failed build invocation also require reconciliation. The quality owner has been given concrete corrections; no larger campaign is authorised.
+**Now — in-progress:** The revised S3 assessment fixes short-name collisions and explicitly records four build invocations against a ceiling of three. It remains unaccepted: receipt-by-receipt mapping is still deferred and the proposed next campaign does not yet have complete identity and command accounting. Original and revised reports are preserved; no further build or larger campaign has been authorised.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
@@ -462,7 +462,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-22 Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | in-progress | Simulator ticket owner |
+| [S-22 Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | review | Simulator ticket owner |
 | [S-23 See pending versus accepted before acting](#s-23) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | planned | Simulator ticket owner |
 | [S-24 Use the shared economic core in a browser](#s-24) | product | Ticketed — [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82), [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84) | planned | Milestone owner until commissioning |
 | [S-25 Define client transition authority](#s-25) | enabler | Ticketed — [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84), [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82) | planned | Future browser ticket owner |
@@ -474,13 +474,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — in-progress:** SimulatorC1 at9717405 has integrated accepted S2R. Its parent falsified and froze gatev16 on that exact tree; the owner gate returned GREEN and final full CI is running. The complete inherited subject still needs a fresh independent audit. C2 reachable scenarios, later semantic rebinds and UI work remain required.
+**Now — review:** Simulator C1 owner validation completed at9717405: frozen gatev16 and full final CI passed, with28 substantive and37 targeted calls retained. The parent is correcting stale final packet bindings and commissioning the fresh full Codex audit over the entire unaccepted change. The complete budget history is explicit. No acceptance or landing yet; later simulator requirements remain.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Finish final CI and freeze the submission packet, then commission the fresh full independent audit before the reserved C1 landing.
+**Next:** Finish final packet preflight and the fresh full independent audit, then return an exact-candidate acceptance and landing request.
 
 **Evidence:** No completion evidence claimed.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `bf3b26d5d37ea293e9bbd8d093feab37bfd8a9eb4dac7470e166e34c717c2abd`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6fa24f03c03db8d57ae59634c469fa36d023ffe55fc652b8def1bf1dd618b858`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

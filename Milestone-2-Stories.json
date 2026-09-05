@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:41:58.453Z",
+  "updatedAt": "2026-09-05T21:49:18.823Z",
   "operationalState": "running",
-  "summary": "Trace resolution, exporter and compiled axiom checker are landed; post-merge CI for the axiom checker has passed. Simulator C1 passed its frozen owner gate and is running final CI before the independent audit. Correspondence validation has the bounded two-run extension and its checker-disable control now fails as required. The mutation assessment needs inventory, receipt and costing corrections before acceptance. Kelgroups independent audit continues after its frozen gate passed. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, exporter and axiom checking have landed. Simulator C1 and correspondence candidates have completed owner validation and are being prepared for fresh full independent audits. The mutation assessment remains unaccepted after a revised report: required receipt mapping and costing still need work, and a build-budget overrun is recorded. Kelgroups full audit continues after a passing gate and additional property probes. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -713,10 +713,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "in-progress",
-      "summary": "Correspondence validation is running at candidate189e1ed. The two avoidable failed runs remain spent; a specific extension from six to eight substantive calls funds the checker-disable control and final CI. Missing-counterpart, missing-theorem and effective-disable controls have recorded intended failures. Final full CI and independent acceptance remain outstanding.",
+      "state": "review",
+      "summary": "The correspondence owner returned candidate189e1ed with final cold CI success and all26 controls reported executed, using the granted eight substantive calls and42 targeted calls. The checker-disable test observed missing execution evidence; semantic-sensitivity claims remain separately bound to their controls. Parent packet verification and fresh full independent audit remain before acceptance.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Finish exact-candidate CI and remaining targeted final checks within the granted cap, then obtain a fresh full independent audit.",
+      "next": "Verify and preserve the complete exact-candidate evidence, then commission the fresh full audit within its agreed budget.",
       "dependencies": [
         "S-18"
       ],
@@ -742,7 +742,7 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "S3 Phase1 returned a partial report, not accepted. The required inventory collapses distinct qualified theorems by short spelling, receipt-level accounting is deferred, and the proposed command budget lacks a complete justified allocation. Cost evidence and an excluded failed build invocation also require reconciliation. The quality owner has been given concrete corrections; no larger campaign is authorised.",
+      "summary": "The revised S3 assessment fixes short-name collisions and explicitly records four build invocations against a ceiling of three. It remains unaccepted: receipt-by-receipt mapping is still deferred and the proposed next campaign does not yet have complete identity and command accounting. Original and revised reports are preserved; no further build or larger campaign has been authorised.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Repair the required Phase1 inventory, receipt accounting, ownership relation and costing record; return a concrete execution gap if needed without spending beyond authority.",
       "dependencies": [
@@ -769,10 +769,10 @@
         "note": "Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice."
       },
       "owner": "Simulator ticket owner",
-      "state": "in-progress",
-      "summary": "SimulatorC1 at9717405 has integrated accepted S2R. Its parent falsified and froze gatev16 on that exact tree; the owner gate returned GREEN and final full CI is running. The complete inherited subject still needs a fresh independent audit. C2 reachable scenarios, later semantic rebinds and UI work remain required.",
+      "state": "review",
+      "summary": "Simulator C1 owner validation completed at9717405: frozen gatev16 and full final CI passed, with28 substantive and37 targeted calls retained. The parent is correcting stale final packet bindings and commissioning the fresh full Codex audit over the entire unaccepted change. The complete budget history is explicit. No acceptance or landing yet; later simulator requirements remain.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Finish final CI and freeze the submission packet, then commission the fresh full independent audit before the reserved C1 landing.",
+      "next": "Finish final packet preflight and the fresh full independent audit, then return an exact-candidate acceptance and landing request.",
       "dependencies": [
         "S-18"
       ],
