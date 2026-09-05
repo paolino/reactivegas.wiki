@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T20:43:47.979Z",
+  "updatedAt": "2026-09-05T20:52:25.447Z",
   "operationalState": "running",
-  "summary": "Automatic desk continuation is active again. The axiom audit completed with one documentation advisory; a comment-only correction and fresh independent review are commissioned. Kelgroups passed its final checks, and its owners are recovering the already-authorised independent audit dispatch. Neither candidate has landed. Trace resolution and the exporter remain landed; the new coordinator, browser and CLI journey is unfinished. Dependency holds and cumulative evidence remain in force.",
+  "summary": "Delivery work is running. Trace resolution and the exporter are landed; the new coordinator, browser and CLI journey remains unfinished. The corrected axiom checker passed local CI and entered a fresh independent review; remote CI is still running. The kelgroups auditor reached preflight and stopped on an execution-fence conflict before spending any builds. Its owners have the boundary correction. Neither candidate is accepted or landed.",
   "groups": [
     {
       "id": "outcome",
@@ -185,10 +185,10 @@
         "note": "Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic."
       },
       "owner": "Kelgroups ticket owner",
-      "state": "review",
-      "summary": "Signed candidate 84a2dae passed the owner gate and final ticket-owner build, test and CI checks. The packet is complete, but the authorised fresh independent audit has not been dispatched: no auditor root or START was found at this sweep, and the ticket owner stopped after staging it. This is an execution and supervision gap, not a new product dependency. No push, PR or landing is claimed.",
+      "state": "blocked",
+      "summary": "Signed candidate 84a2dae passed owner and ticket-owner validation. The fresh Codex auditor has read its brief but is blocked at preflight: the frozen gate changes directory to its own location and mutates tracked sources, while the supplied location is the author checkout and the brief forbids those edits. No audit builds have run. The desk correction requires an exact gate copy in the disposable auditor checkout, auditor-owned evidence output and explicit permission for isolated test mutations; owner delivery and auditor acknowledgement remain pending. This is an audit contract blocker, not a demonstrated product defect.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Complete the recovered dispatch and supervise the already-authorised fresh full audit; acceptance must follow actual auditor evidence.",
+      "next": "Resolve the recorded execution-fence question through the commissioning owners, verify auditor acknowledgement, then execute the already-authorised full independent audit.",
       "dependencies": [],
       "evidence": []
     },
@@ -647,9 +647,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The independent audit of draft PR88 at 714cb2a is complete: AUDIT-FINDINGS, 24 of 25 commissioned rows closed and one partly closed for an advisory documentation mismatch. No blocking functional defect was demonstrated in the commissioned current configuration. The direct driver defaults to the current directory when REACTIVEGAS_ROOT is absent, contradicting its header; the mandatory wrapper supplies that variable, so this is not a demonstrated bypass of the current CI path. Disposition and landing are pending. Existing shared-filter and physical-layout limits remain explicit. The desk has commissioned that correction as a bounded second submission; no implementation change or merge is authorised by that repair grant.",
+      "summary": "The initial independent audit at 714cb2a closed 24 of 25 commissioned rows, with one documentation mismatch and no demonstrated blocking functional defect in the commissioned configuration. Comment-only correction ab617d8 has passed full local CI and is now the draft PR88 head. A fresh Codex auditor recorded START on the full candidate, with a new cold CI run and explicit verification of retained unchanged-input campaign evidence; this is not a claim to replay the prior 38 invocations. Remote CI remains in progress. Shared-filter and physical-layout limits remain explicit; no acceptance or landing yet.",
       "acceptance": "Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.",
-      "next": "Complete the authorised comment-only correction, freeze the final candidate, obtain fresh independent review with explicit unchanged-input evidence and new checks, then return the exact-candidate acceptance packet.",
+      "next": "Complete the fresh independent review, reconcile its verdict and exact-candidate remote CI, then seek desk acceptance and guarded landing.",
       "dependencies": [
         "S-14",
         "S-17"
@@ -983,7 +983,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Upward reports remain local files and journals. The auditor terminal was repaired and its release acknowledged, but stale owner projections and a stopped kelgroups dispatch still show incomplete supervision. The parent waited without receiving a START; a provider rate-limit error was also visible, which does not by itself establish why the ticket stopped. General transport and supervision repairs remain owned tooling gaps.",
+      "summary": "Upward reports remain local files and journals. Recovery exposed stale owner projections and a stopped kelgroups audit dispatch. The replacement auditor now has a durable preflight blocker; its execution-boundary correction is already routed through the owners. General transport and supervision repairs remain owned tooling gaps, not a completed repair claim.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Keep the local-only reporting boundary and read actual acknowledgements before waiting; retain the measured tooling defects for separately scoped repair.",
       "dependencies": [],
@@ -1021,11 +1021,11 @@
       "tracking": {
         "kind": "standing",
         "tickets": [],
-        "note": "Standing recovery obligation. The public wiki does not replace the private resurrection ledger."
+        "note": "Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public."
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "A verified off-host checkpoint contains 489 selected files; additional recent evidence remains local. Preserved contexts, candidate identities and suspended processes were reconciled before this resume. The public wiki is a product projection and does not replace private runtime control records.",
+      "summary": "The latest fetched off-host checkpoint was verified across 583 selected files, including the completed initial axiom audit packet. It is a selected recovery snapshot, not a full host backup; subsequent repair and dispatch evidence remains local until the next sweep. The recovery branch is in the public repository and must not be described as confidential.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Continue authorised recovery sweeps after reconciling current evidence; do not claim unverified backup completeness.",
       "dependencies": [],
@@ -1046,7 +1046,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Automatic desk continuation is active again. The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. The kelgroups audit is independently authorised and its stopped dispatch is being recovered through the existing owners. No audit START or new landing is inferred from a recovery acknowledgement.",
+      "summary": "Delivery work is running. The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. The kelgroups audit proceeds in parallel but currently waits at a recorded preflight execution-fence blocker. No acknowledgement or launched process substitutes for an accepted audit result.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],
