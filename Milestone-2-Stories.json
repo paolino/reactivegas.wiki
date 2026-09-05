@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T22:49:24.433Z",
+  "updatedAt": "2026-09-05T22:56:51.850Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed. The simulator and kelgroups candidates remain unaccepted after blocking audit findings. Bounded defensive repair is authorized for both; simulator geometry awaits an operator layout choice while identity and discovery work can continue. The correspondence auditor has completed final cold CI and is preparing its assessment. The released coordinator, browser and CLI journey remains unfinished.",
+  "summary": "Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -713,10 +713,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "review",
-      "summary": "Candidate189e1ed passed owner cold CI. After two preserved zero-execution commissioning blocks, the fresh full auditor executed cold mandatory checks, definition mutations and final cold CI (exit0). Its live journal records an opaque-predicate omission and surviving executable-body mutations; terminal severity and complete verdict are still pending. No acceptance or landing.",
+      "state": "blocked",
+      "summary": "The full independent audit returned two blocking assurance findings: owned opaque predicates can disappear from mandatory discovery, and two correspondence proofs survive mutations to the executable bodies they are intended to constrain. Current proofs remain valid. The audit credits44 single-definition kills and final cold CI success, but leaves11 of89 obligation rows partly satisfied. The candidate is not accepted.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Receive and assess the full independent report, including discovered correspondence extent, mutation evidence and remaining limits.",
+      "next": "Complete a costed full-scope second-submission repair proposal. Preserve the original discovery and executable-body sensitivity requirements; do not close them by relabelling the limits.",
       "dependencies": [
         "S-18"
       ],
@@ -1051,7 +1051,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All16 open milestone issues in the latest inventory remain mapped. Simulator C1 keeps first landing priority, with a pending layout decision and other repairs authorized. Kelgroups is preparing its bounded repair; correspondence final CI completed but its verdict is pending; mutation-assessment corrections and statement completeness remain required. The released user journey remains the completion boundary.",
+      "summary": "All16 open milestone issues in the latest inventory remain mapped to34 stories. Simulator C1 keeps first landing priority, with a pending layout decision and other repairs authorized. Kelgroups repair is commissioned. Correspondence returned blocking findings; mutation-assessment corrections and statement completeness remain required. The released user journey remains the completion boundary.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],

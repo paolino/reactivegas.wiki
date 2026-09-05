@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T22:49:24.433Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T22:56:51.850Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed. The simulator and kelgroups candidates remain unaccepted after blocking audit findings. Bounded defensive repair is authorized for both; simulator geometry awaits an operator layout choice while identity and discovery work can continue. The correspondence auditor has completed final cold CI and is preparing its assessment. The released coordinator, browser and CLI journey remains unfinished.
+Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -44,7 +44,7 @@ gantt
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     S-18 Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
-    S-20 Align executable checks and propositions [review] :S-20, 2025-01-03, 1d
+    S-20 Align executable checks and propositions [blocked] :crit, S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [in-progress] :active, S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
     S-22 Simulate the accepted group model [blocked] :crit, S-22, 2025-01-03, 1d
@@ -328,7 +328,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-17 Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
-| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
+| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
 
 ### S-14
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** Candidate189e1ed passed owner cold CI. After two preserved zero-execution commissioning blocks, the fresh full auditor executed cold mandatory checks, definition mutations and final cold CI (exit0). Its live journal records an opaque-predicate omission and surviving executable-body mutations; terminal severity and complete verdict are still pending. No acceptance or landing.
+**Now — blocked:** The full independent audit returned two blocking assurance findings: owned opaque predicates can disappear from mandatory discovery, and two correspondence proofs survive mutations to the executable bodies they are intended to constrain. Current proofs remain valid. The audit credits44 single-definition kills and final cold CI success, but leaves11 of89 obligation rows partly satisfied. The candidate is not accepted.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Receive and assess the full independent report, including discovered correspondence extent, mutation evidence and remaining limits.
+**Next:** Complete a costed full-scope second-submission repair proposal. Preserve the original discovery and executable-body sensitivity requirements; do not close them by relabelling the limits.
 
 **Evidence:** No completion evidence claimed.
 
@@ -668,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All16 open milestone issues in the latest inventory remain mapped. Simulator C1 keeps first landing priority, with a pending layout decision and other repairs authorized. Kelgroups is preparing its bounded repair; correspondence final CI completed but its verdict is pending; mutation-assessment corrections and statement completeness remain required. The released user journey remains the completion boundary.
+**Now — standing:** All16 open milestone issues in the latest inventory remain mapped to34 stories. Simulator C1 keeps first landing priority, with a pending layout decision and other repairs authorized. Kelgroups repair is commissioned. Correspondence returned blocking findings; mutation-assessment corrections and statement completeness remain required. The released user journey remains the completion boundary.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `456d2e676af3daa6080641cdc8bc69aea14caad157b80bda6b027f55d78e2c27`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `4ee8a91f63c3b77f37c0aff3e84b154235abf63193fc8809a2ddefae0c6a0c97`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
