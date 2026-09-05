@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T15:44:39.278Z**. Team: **PAUSED**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T16:34:57.857Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The new end-to-end product is unfinished. Trace resolution and the exporter have landed; proposer assent has an audited unmerged candidate; axiom-gate audit execution is complete without a final verdict; simulator, design and kelgroups candidates remain unaccepted. Coordinator, browser and CLI delivery still require substantial work. The operator paused implementation; this story/wiki maintenance does not release it. No due date is set. The 33 stable story IDs retain the earlier debrief mapping; their grouping and explicit tracking now distinguish user needs from delivery tickets.
+The operator has resumed the existing team. Axiom-gate audit report completion and kelgroups verification are released; simulator final validation, proposer-assent landing and design finalisation retain their dependency holds. Trace resolution and the exporter have landed. The new coordinator, browser and CLI journey remains unfinished. Budgets, frozen candidates and independent audit requirements carry forward unchanged. The 33 grouped stories distinguish user outcomes from their delivery tickets; the diagram is a dependency map, not a calendar forecast.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -10,7 +10,7 @@ The new end-to-end product is unfinished. Trace resolution and the exporter have
 
 **Dependency-stage Gantt — not a calendar forecast.** Each equal-width bar occupies one dependency stage; positions are calculated from the prerequisites below. Synthetic dates are rendering coordinates only. Widths are not effort, duration or completion percentages. Standing obligations are checkpoints. Same-stage rows may be independent, but this chart grants no dispatch authority.
 
-**PAUSED:** labels retain the last delivery state; no bar denotes currently authorised execution.
+Labels report delivery state; only in-progress rows use active colouring.
 
 ```mermaid
 %%{init: {"gantt": {"leftPadding": 380, "sectionFontSize": 12, "fontSize": 12}}}%%
@@ -24,7 +24,7 @@ gantt
     S-01 Run a buying group without source [blocked] :crit, S-01, 2025-01-10, 1d
     S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-08, 1d
     section B. Identity and reliable group state
-    S-02 Share membership and roles [in-progress] :S-02, 2025-01-01, 1d
+    S-02 Share membership and roles [in-progress] :active, S-02, 2025-01-01, 1d
     S-03 Reject atomically across group and app [review] :S-03, 2025-01-01, 1d
     S-04 Recover the same state after restart [review] :S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
@@ -44,7 +44,7 @@ gantt
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     S-18 Check every owned compiled module [review] :S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
-    S-20 Align executable checks and propositions [in-progress] :S-20, 2025-01-03, 1d
+    S-20 Align executable checks and propositions [blocked] :crit, S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [planned] :S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
     S-22 Simulate the accepted group model [review] :S-22, 2025-01-03, 1d
@@ -83,7 +83,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-27: Install the new coordinator release](#s-27); [S-24: Use the shared economic core in a browser](#s-24); [S-26: Operate through a released CLI](#s-26); [S-28: Read the current model truthfully](#s-28); [S-29: Decide legacy feature inclusion explicitly](#s-29)
 
-**Next:** After explicit release, follow the accepted dependency sequence; close the milestone only on the released user journey.
+**Next:** Follow the accepted dependency sequence; close the milestone only on the released user journey.
 
 **Evidence:** No completion evidence claimed.
 
@@ -123,7 +123,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish the bounded kelgroups candidate verification and independent audit after release.
+**Next:** Finish the resumed kelgroups candidate verification and independent audit.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62)
 
@@ -139,7 +139,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** On explicit release, reconcile the final packet, perform the remaining ticket-owner checks, then commission the fresh full audit.
+**Next:** Correct the measured gate-log pointer in the packet, perform the remaining ticket-owner checks, then commission the already-authorised fresh full audit.
 
 **Evidence:** No completion evidence claimed.
 
@@ -185,7 +185,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-22: Simulate the accepted group model](#s-22)
 
-**Next:** Hold through the pause and the reserved simulator landing, then recheck the exact candidate before any merge.
+**Next:** Hold for the reserved simulator C1 landing, then recheck the exact candidate before any merge.
 
 **Evidence:** [PR 80](https://github.com/paolino/reactivegas/pull/80)
 
@@ -201,7 +201,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-05: Separate proposing from assent](#s-05)
 
-**Next:** Commission on the accepted proposer-assent base after release.
+**Next:** Commission on the accepted proposer-assent base.
 
 **Evidence:** No completion evidence claimed.
 
@@ -327,7 +327,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-17 Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
-| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
 
 ### S-14
@@ -342,7 +342,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Re-emit only when an accepted dependency changes the corpus, under an explicit post-pause work instruction.
+**Next:** Re-emit only when an accepted dependency changes the corpus and its owner releases that specific work.
 
 **Evidence:** [PR 87](https://github.com/paolino/reactivegas/pull/87)
 
@@ -400,13 +400,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** PR88 is draft at 714cb2a. The fresh auditor completed nine substantive and twenty-nine targeted invocations, including corrected comparison controls. It paused before its final report: no verdict or acceptance exists. Resolved-path ownership has explicit physical-layout limits.
+**Now — review:** PR88 remains draft at 714cb2a. The fresh auditor completed nine substantive and twenty-nine targeted invocations before the pause, including corrected comparison controls. The same auditor is now released to finish its report; no final verdict or acceptance has yet been admitted. Resolved-path ownership retains explicit physical-layout limits.
 
 **Acceptance:** Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.
 
 **Dependencies:** [S-14: Export portable model examples](#s-14); [S-17: Make trace proof labels truthful](#s-17)
 
-**Next:** After explicit release, finish the existing audit report and assess it before any ready/merge transition.
+**Next:** Finish the existing audit report and assess the complete packet before any ready or merge transition.
 
 **Evidence:** [PR 88](https://github.com/paolino/reactivegas/pull/88)
 
@@ -432,13 +432,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The finite correspondence candidate has targeted evidence. Mandatory validation waits for the axiom-gate replacement to remove the old fixed declaration quota. No blanket Boolean mirror requirement is imposed on arbitrary reachability properties.
+**Now — blocked:** The finite correspondence candidate has targeted evidence. Mandatory validation waits for the axiom-gate replacement to remove the old fixed declaration quota. No blanket Boolean mirror requirement is imposed on arbitrary reachability properties.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Integrate the accepted axiom-gate base and perform the remaining bounded validation after release.
+**Next:** Integrate the accepted landed axiom-gate base and perform the remaining bounded validation.
 
 **Evidence:** No completion evidence claimed.
 
@@ -480,7 +480,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** After release and S2R landing, re-freeze with retained nested-suite logs, resolve the declared validation-budget gap, then validate and audit.
+**Next:** Prepare retained nested-suite logs; after S2R landing, re-freeze, resolve the declared validation-budget gap, then validate and audit.
 
 **Evidence:** No completion evidence claimed.
 
@@ -567,7 +567,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-05: Separate proposing from assent](#s-05); [S-06: Control a pending pledge](#s-06); [S-08: Make assenso an actual group decision](#s-08); [S-10: Close cancellation and return held funds](#s-10); [S-18: Check every owned compiled module](#s-18); [S-19: Distinguish binding from completeness](#s-19); [S-20: Align executable checks and propositions](#s-20); [S-21: Make checks fail for their own reason](#s-21)
 
-**Next:** Refresh final pins and perform the final full validation/audit only after the relevant accepted base and explicit release.
+**Next:** Refresh final pins and perform final full validation and audit only after the relevant accepted model and quality base.
 
 **Evidence:** [PR 77](https://github.com/paolino/reactivegas/pull/77)
 
@@ -608,7 +608,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Keep the local-only boundary; repair the measured acknowledgement-wait defects under a separate post-pause tooling scope.
+**Next:** Keep the local-only reporting boundary and read actual acknowledgements before waiting; retain the measured tooling defects for separately scoped repair.
 
 **Evidence:** No completion evidence claimed.
 
@@ -634,13 +634,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The public wiki does not replace the private resurrection ledger.
 
-**Now — standing:** A verified off-host checkpoint contains 489 selected files; additional recent evidence remains local. All paused contexts and worktrees were preserved. This wiki is a public product projection and intentionally excludes private runtime control records.
+**Now — standing:** A verified off-host checkpoint contains 489 selected files; additional recent evidence remains local. Preserved contexts, candidate identities and suspended processes were reconciled before this resume. The public wiki is a product projection and does not replace private runtime control records.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** After a future explicit release, reconcile suspended processes and current evidence before work; continue authorised recovery sweeps without claiming unverified backup completeness.
+**Next:** Continue authorised recovery sweeps after reconciling current evidence; do not claim unverified backup completeness.
 
 **Evidence:** No completion evidence claimed.
 
@@ -650,13 +650,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The reserved order is axiom-gate acceptance/landing, simulator final integration/audit/landing, then proposer assent and pledge work. Kelgroups verification can proceed independently after release. The diagram records dependency stages, not a committed calendar.
+**Now — standing:** The reserved order remains axiom-gate acceptance and landing, simulator C1 integration and audit and landing, then proposer assent and pledge work. Kelgroups verification is released in parallel. Dependency holds remain effective; the diagram records dependency stages, not a committed calendar.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Implementation remains paused. This authorised reporting update publishes the grouped 33-story map; later state changes must update the same register and page.
+**Next:** Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.
 
 **Evidence:** No completion evidence claimed.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `cdb836919f35b7ee22dad646c19dec1d32321fba5a0977d9a470bdd51d78fe9e`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `08ebdf4e19223fa00a9325ea78263499bf3fc90a24a9853af2f9f3498b84741e`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
