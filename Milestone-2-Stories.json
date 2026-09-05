@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:06:59.653Z",
+  "updatedAt": "2026-09-05T21:17:13.738Z",
   "operationalState": "running",
-  "summary": "The corrected axiom checker has a terminal independent PASS and desk acceptance of the local candidate; exact-SHA remote CI is still running, so no landing yet. Kelgroups preflight terminalized on a missing campaign-authority exception without inspecting the candidate or running builds; its record is preserved and one fresh full-audit replacement is commissioned with complete authority. Trace resolution and the exporter are landed. Coordinator, browser and CLI outcome remains unfinished.",
+  "summary": "The axiom checker is LANDED via PR88 at3590c001, with the tree independently verified equal to the accepted audited candidate. This releases simulatorC1 final integration/validation and the already-authorised next quality phases. Trace resolution and exporter are also landed. Kelgroups remains in audit commissioning preflight; its finite temporary-file footprint is being bound without changing the frozen gate. The full coordinator/browser/CLI milestone outcome is still unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -186,7 +186,7 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "blocked",
-      "summary": "Candidate84a2dae has owner/ticket GREEN evidence but no independent semantic verdict. The first auditor completed CONTRACT-BLOCKED at zero build/probe spend because campaign authority did not explicitly override the generic raise limit. Its terminal report is preserved. One fresh full-candidate Codex replacement is commissioned with the isolated gate/evidence envelope and explicit full-history exception covering owner8→16→25→34 and auditor5/20→12/24. All historical spend and unchanged12/24 audit caps remain. Replacement START is not yet verified.",
+      "summary": "Owner/ticket candidate84a2dae is green; no independent semantic verdict yet. The prior zero-build contract-blocked seat is preserved. Fresh Codex replacement557 accepted the explicit full-history budget exception and verified identity, then returned a concrete pre-execution question: frozen gate temporary paths fall outside the stated write fence. Desk authorised exactly the three temporary source paths with collision checks/reservation plus auditor-local mktemp outputs. Owner delivery and actualRESUMED/START remain pending; no gate change or extra budget.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
       "next": "Verify the replacement complete brief, live argv and own START, then supervise the full independent audit through report or concrete blocker.",
       "dependencies": [],
@@ -646,18 +646,22 @@
         "note": "S2R slice of #66, replacing rejected earlier campaigns; their receipts are evidence inputs, never inherited acceptance."
       },
       "owner": "Lean quality owner",
-      "state": "ready",
-      "summary": "At exact candidate ab617d8 the fresh auditor returned terminal AUDIT-PASS:32 commissioned rows closed, no in-scope open finding. Desk verified the53-entry final manifest and accepted the local full-candidate result. New cold CI and captured-driver missing-root probe both exit0; retained campaign evidence is explicitly byte-bound and not represented as newly executed. Remote CI33991111434 remains in progress. PR88 stays draft until closeout, and no merge is authorised. Physical-layout/shared-filter and auxiliary-branch limits remain; #66 S3–S5 stay open.",
+      "state": "landed",
+      "summary": "PR88 merged21:12:18Z as3590c0015b84fd58004bf6fb44dd18b107304c48, singleparentd670323 and tree44a1f0bce4796c63203070e23b96172a7774956e equal to auditedab617d8, signature verified. Desk independently verified the actual merge_guard invocation and allsix passed guards. Candidate remoteCI and independent32-row audit passed; all53 final manifest entries verified. The new execution supplement is distinguished from retained38-call evidence. Physical-layout/shared-filter/auxiliary-branch limits remain, and #66 stays OPEN for S3–S5.",
       "acceptance": "Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.",
-      "next": "When exact-candidate remote CI succeeds, finish ready metadata and return the exact-SHA/base/tree merge packet; land only after the separate desk grant.",
+      "next": "Integrate this accepted base into simulatorC1 and the authorised S3 Phase1/S4-B work; retain the recorded limits and monitor postmergeCI.",
       "dependencies": [
         "S-14",
         "S-17"
       ],
       "evidence": [
         {
-          "label": "PR 88",
+          "label": "Landed PR88",
           "url": "https://github.com/paolino/reactivegas/pull/88"
+        },
+        {
+          "label": "Accepted source3590c001",
+          "url": "https://github.com/paolino/reactivegas/commit/3590c0015b84fd58004bf6fb44dd18b107304c48"
         }
       ]
     },
@@ -709,8 +713,8 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "blocked",
-      "summary": "The finite correspondence candidate has targeted evidence. Mandatory validation waits for the axiom-gate replacement to remove the old fixed declaration quota. No blanket Boolean mirror requirement is imposed on arbitrary reachability properties.",
+      "state": "review",
+      "summary": "The finite correspondence candidate has targeted evidence. Its dependency on the axiom-gate landing is now satisfied; the quality owner is authorised to restore the held seat and perform remaining bounded validation on3590c001. Execution acknowledgement remains to be verified. No blanket Boolean mirror requirement is imposed on arbitrary reachability properties.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
       "next": "Integrate the accepted landed axiom-gate base and perform the remaining bounded validation.",
       "dependencies": [
@@ -738,7 +742,7 @@
       },
       "owner": "Lean quality owner",
       "state": "planned",
-      "summary": "Completed campaigns exposed controls whose mutation missed the real input or whose failure was unconditional. S3 Phase 1 remains prepared but undispatched; it must discover semantic ownership and cost isolated experiments honestly, with blocked rows retained.",
+      "summary": "S3 Phase1 remains a bounded assessment, now released by accepted landed S2R. It must discover semantic ownership and cost isolated experiments honestly, with all required identities retained. Owner dispatch/START remains to be verified; subsequent campaigns need measured numeric authorization. Tables of blocked rows do not complete the required coverage.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Run the bounded Phase 1 assessment on the accepted base, then commission only justified campaigns.",
       "dependencies": [
@@ -765,10 +769,10 @@
         "note": "Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice."
       },
       "owner": "Simulator ticket owner",
-      "state": "review",
-      "summary": "The local rebind candidate ef773ec has an owner gate result but awaits accepted S2R integration, final CI and a fresh full audit. Key-bearing controls are discovered from the page and displayed proof claims are tied to evidence. Random reachable scenarios and later semantic updates remain. The desk has now authorised the measured four-run validation gap; cumulative owner spend remains 23 with a ceiling of 28, leaving the five required final runs. This does not release execution before S2R lands.",
+      "state": "in-progress",
+      "summary": "The desk released C1 on independently verified landed3590c001. Its owner is live and consuming the release, measuring incoming source/citation changes before the existing ef773ec candidate is integrated. The complete inherited prefix remains the audit subject. Owner spend23/28 substantive34/40 targeted is retained, with five final calls reserved. Final validation and fresh full audit have not yet completed; random reachable scenarios, later semantic rebinds and interface work remain.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Prepare and check retained nested-suite logs; after S2R acceptance and landing, re-freeze and perform the funded final validation, then the fresh full audit.",
+      "next": "Integrate landed S2R, freeze and falsify the actual final gate, complete funded validation, then obtain the fresh full independent audit. C1 retains next landing priority before68/69.",
       "dependencies": [
         "S-18"
       ],
@@ -1004,7 +1008,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Two infrastructure slices landed. Several real candidates remain unaccepted. Invalid contracts, defective controls and supervision errors consumed substantial work; useful discoveries do not turn those costs into product features.",
+      "summary": "Three infrastructure/assurance slices have landed: trace resolution, exporter and axiom checker. Product candidates and the end-to-end coordinator remain unfinished. Invalid contracts, defective controls and supervision errors consumed substantial work; useful discoveries do not turn those costs into product features.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Use this grouped register at every material transition; never infer completion from issue counts or a persuasive summary.",
       "dependencies": [],
@@ -1046,7 +1050,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All16 open milestone issues were freshly reconciled to the33-story register; none is unmapped. Two stale epic dependency statements were corrected and remotely read back. The reserved order remains axiom gate → simulatorC1 → proposer assent → pledge work. Kelgroups proceeds alongside this chain once its commissioning preflight is admitted. Whole-milestone coordinator/browser/CLI acceptance remains required.",
+      "summary": "All16 open milestone issues map to33 stories, and the epic dependency corrections were remotely verified. S2R is landed; C1 is the next landing reservation, then proposer assent and pledge work. S3Phase1/S4-B are released within existing caps; S5 remains prepared without an execution grant. The published coordinator/browser/CLI outcome remains the milestone completion boundary.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],
