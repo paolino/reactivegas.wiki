@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T21:27:07.709Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T21:31:54.756Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. Kelgroups still awaits delivery of an audit-contract answer. The released coordinator/browser/CLI outcome remains unfinished.
+Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. The kelgroups auditor has acknowledged the combined contract answer and resumed preflight; semantic execution is not yet established. The released coordinator/browser/CLI outcome remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -25,7 +25,7 @@ gantt
     S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-08, 1d
     section B. Identity and reliable group state
     S-02 Share membership and roles [review] :S-02, 2025-01-01, 1d
-    S-03 Reject atomically across group and app [blocked] :crit, S-03, 2025-01-01, 1d
+    S-03 Reject atomically across group and app [review] :S-03, 2025-01-01, 1d
     S-04 Recover the same state after restart [review] :S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
     S-05 Separate proposing from assent [ready] :S-05, 2025-01-04, 1d
@@ -108,7 +108,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
 | [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | review | Kelgroups epic owner |
-| [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | blocked | Kelgroups ticket owner |
+| [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
 | [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
 
 ### S-02
@@ -133,13 +133,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** The implementation candidate has owner validation but no independent semantic verdict. The fresh auditor is blocked on the frozen gate temporary-file write boundary. An explicit finite permission and coherent-brief corrections are authorised; delivery of the combined answer and the auditor acknowledgement remain pending. A START-only supervisory wait that missed the existing question was terminated; no candidate or gate change was authorised.
+**Now — review:** The implementation candidate has owner validation but no independent semantic verdict. The fresh auditor has acknowledged the combined contract answer and resumed preflight after the temporary-file boundary was resolved. Candidate, frozen gate, complete scope and budget are unchanged. Actual semantic audit execution and its terminal verdict remain to be established.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Verify the replacement complete brief, live argv and own START, then supervise the full independent audit through report or concrete blocker.
+**Next:** Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.
 
 **Evidence:** No completion evidence claimed.
 
@@ -634,7 +634,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** A fetched remote root checkpoint verifies609 selected files, including current desk/quality resume projections, the corrected candidate receipt and fresh audit CI evidence. The older stacked desk instructions were preserved as historical artifacts and replaced by one current projection. Later commissioning events await the next sweep. This public recovery branch is a selected snapshot, not a full-host backup.
+**Now — standing:** A fetched remote root checkpoint verifies 634 selected files, including the terminal axiom audit and landing receipt, simulator integration and resumed quality evidence. Later events are explicitly pending the next sweep. This public recovery branch is a selected snapshot, not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `c83cbcc70bd7f7d3d52a0816960aef487958d308b09b39ca61dd8f16a06e9027`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `3e7c013f2e61f5a51878a72e46c2881fad5ee5891c85b1b2e6a27f16ae44aa68`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

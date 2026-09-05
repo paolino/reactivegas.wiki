@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:27:07.709Z",
+  "updatedAt": "2026-09-05T21:31:54.756Z",
   "operationalState": "running",
-  "summary": "Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. Kelgroups still awaits delivery of an audit-contract answer. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. The kelgroups auditor has acknowledged the combined contract answer and resumed preflight; semantic execution is not yet established. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -185,10 +185,10 @@
         "note": "Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic."
       },
       "owner": "Kelgroups ticket owner",
-      "state": "blocked",
-      "summary": "The implementation candidate has owner validation but no independent semantic verdict. The fresh auditor is blocked on the frozen gate temporary-file write boundary. An explicit finite permission and coherent-brief corrections are authorised; delivery of the combined answer and the auditor acknowledgement remain pending. A START-only supervisory wait that missed the existing question was terminated; no candidate or gate change was authorised.",
+      "state": "review",
+      "summary": "The implementation candidate has owner validation but no independent semantic verdict. The fresh auditor has acknowledged the combined contract answer and resumed preflight after the temporary-file boundary was resolved. Candidate, frozen gate, complete scope and budget are unchanged. Actual semantic audit execution and its terminal verdict remain to be established.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Verify the replacement complete brief, live argv and own START, then supervise the full independent audit through report or concrete blocker.",
+      "next": "Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.",
       "dependencies": [],
       "evidence": []
     },
@@ -1029,7 +1029,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "A fetched remote root checkpoint verifies609 selected files, including current desk/quality resume projections, the corrected candidate receipt and fresh audit CI evidence. The older stacked desk instructions were preserved as historical artifacts and replaced by one current projection. Later commissioning events await the next sweep. This public recovery branch is a selected snapshot, not a full-host backup.",
+      "summary": "A fetched remote root checkpoint verifies 634 selected files, including the terminal axiom audit and landing receipt, simulator integration and resumed quality evidence. Later events are explicitly pending the next sweep. This public recovery branch is a selected snapshot, not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Continue authorised recovery sweeps after reconciling current evidence; do not claim unverified backup completeness.",
       "dependencies": [],
