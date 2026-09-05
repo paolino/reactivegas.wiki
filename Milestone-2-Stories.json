@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T22:31:49.448Z",
+  "updatedAt": "2026-09-05T22:40:22.071Z",
   "operationalState": "running",
-  "summary": "Trace resolution, portable corpus export and compiled axiom checking have landed. The simulator audit returned three blocking findings and the kelgroups audit two; both reports explicitly leave coverage incomplete, so neither candidate is accepted. The fresh full correspondence audit is executing, and the mutation assessment is undergoing static repair. The released Haskell coordinator, browser and CLI journey remains unfinished.",
+  "summary": "Trace resolution, portable corpus export and compiled axiom checking have landed. Simulator and kelgroups audits returned blocking findings with incomplete coverage. A full-scope kelgroups repair campaign is conditionally commissioned; simulator repair work is parked pending corrected scope and accounting. Correspondence auditing is executing and the mutation assessment remains unaccepted. The released Haskell coordinator, browser and CLI journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -149,7 +149,7 @@
       "state": "blocked",
       "summary": "The single-membership Lean model landed. The authorised kelgroups implementation remains unaccepted after two blocking audit findings, including concurrent lost updates. Haskell integration still depends on an accepted substrate.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Resolve the full substrate audit requirements through a costed repair proposal and explicit commissioning.",
+      "next": "Complete the conditionally commissioned substrate repair and full independent acceptance before Haskell integration.",
       "dependencies": [],
       "evidence": [
         {
@@ -188,7 +188,7 @@
       "state": "blocked",
       "summary": "The independent audit returned two blocking findings despite its frozen gate and CI passing: concurrent accepted appends lose live-state updates, and the voted non-insertion property passes a deliberately broken effect. The partial report leaves three requirement rows open and three blocked. No acceptance or landing.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Assess the complete successor proposal, preserving all unfinished original requirements; the present grant covers proposal and evidence handling only.",
+      "next": "Proceed through the new bounded repair campaign only after a complete command plan fits its explicit limits; reassess the whole unaccepted candidate, including all unfinished original requirements.",
       "dependencies": [],
       "evidence": []
     },
@@ -218,7 +218,7 @@
       "state": "blocked",
       "summary": "A compiled controlled-concurrency witness returned success for both appends and retained both SQL rows, but lost one live-state update; replay and live state disagreed. Sequential and database-rejection controls also ran. Broader crash and recovery assurance remains unjudged.",
       "acceptance": "Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.",
-      "next": "Repair concurrency conservation and reassess persistence within the full candidate scope after explicit commissioning.",
+      "next": "Repair concurrency conservation within the commissioned campaign, retaining meaningful refusal, persistence and replay checks.",
       "dependencies": [],
       "evidence": []
     },
@@ -742,9 +742,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The revised S3 assessment fixes short-name collisions and explicitly records four build invocations against a ceiling of three. It remains unaccepted: receipt-by-receipt mapping is still deferred and the proposed next campaign does not yet have complete identity and command accounting. Original and revised reports are preserved; no further build or larger campaign has been authorised.",
+      "summary": "The revised assessment retains the historical overrun and improves the source inventory, but its helper roster and classification disagree (84 names versus81). Per-receipt dependency evidence and the complete operation-to-requirement cost plan remain incomplete. No further execution or Phase2 grant is inferred from the report.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Complete the required static receipt-to-property mapping and exact cost plan; any unavoidable execution needs a separately specified grant. The revised assessment remains unaccepted.",
+      "next": "Reconcile the current static assessment and costed full-scope phase plan through the quality owner.",
       "dependencies": [
         "S-18"
       ],
@@ -772,7 +772,7 @@
       "state": "blocked",
       "summary": "The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Assess the costed full-scope repair proposal and reconcile dispatch authority before new dependent work. Every unfinished original row remains in scope; historical passes do not confer acceptance.",
+      "next": "Reconcile preserved repair commits, the targeted-execution overrun and the proposed layout change before further implementation. Shrinking glyphs and stopping the check at103 do not establish the original geometry requirement. Full17-row acceptance remains required.",
       "dependencies": [
         "S-18"
       ],
@@ -987,7 +987,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. Incomplete audit commissions, delayed supervision and a simulator repair-dispatch timing discrepancy are retained as desk-owned operational gaps. Their correction is separate from product acceptance.",
+      "summary": "Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. The simulator parent delayed a proposal-only withdrawal, allowing three repair commits before the owner stopped. That parent supervision failure is distinct from the owner spending four targeted executions against three available. Both are retained; neither grants acceptance.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Maintain local-only reporting and reconcile the simulator proposal-only instruction against the actual dispatch timing before further dependent work.",
       "dependencies": [],
@@ -1050,7 +1050,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 has next landing priority but three blocking findings; kelgroups has two. Correspondence audit is executing; mutation assessment static repairs are active; statement-completeness execution remains uncommissioned. The coordinator/browser/CLI journey remains the completion boundary.",
+      "summary": "All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 remains first in landing order but has unresolved findings. The kelgroups repair campaign is conditionally commissioned; correspondence audit is executing; mutation assessment needs static corrections; statement-completeness work remains required. The released coordinator/browser/CLI journey is still the completion boundary.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],

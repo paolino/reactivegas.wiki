@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T22:31:49.448Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T22:40:22.071Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Trace resolution, portable corpus export and compiled axiom checking have landed. The simulator audit returned three blocking findings and the kelgroups audit two; both reports explicitly leave coverage incomplete, so neither candidate is accepted. The fresh full correspondence audit is executing, and the mutation assessment is undergoing static repair. The released Haskell coordinator, browser and CLI journey remains unfinished.
+Trace resolution, portable corpus export and compiled axiom checking have landed. Simulator and kelgroups audits returned blocking findings with incomplete coverage. A full-scope kelgroups repair campaign is conditionally commissioned; simulator repair work is parked pending corrected scope and accounting. Correspondence auditing is executing and the mutation assessment remains unaccepted. The released Haskell coordinator, browser and CLI journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -123,7 +123,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Resolve the full substrate audit requirements through a costed repair proposal and explicit commissioning.
+**Next:** Complete the conditionally commissioned substrate repair and full independent acceptance before Haskell integration.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62)
 
@@ -139,7 +139,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Assess the complete successor proposal, preserving all unfinished original requirements; the present grant covers proposal and evidence handling only.
+**Next:** Proceed through the new bounded repair campaign only after a complete command plan fits its explicit limits; reassess the whole unaccepted candidate, including all unfinished original requirements.
 
 **Evidence:** No completion evidence claimed.
 
@@ -155,7 +155,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Repair concurrency conservation and reassess persistence within the full candidate scope after explicit commissioning.
+**Next:** Repair concurrency conservation within the commissioned campaign, retaining meaningful refusal, persistence and replay checks.
 
 **Evidence:** No completion evidence claimed.
 
@@ -448,13 +448,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The revised S3 assessment fixes short-name collisions and explicitly records four build invocations against a ceiling of three. It remains unaccepted: receipt-by-receipt mapping is still deferred and the proposed next campaign does not yet have complete identity and command accounting. Original and revised reports are preserved; no further build or larger campaign has been authorised.
+**Now — in-progress:** The revised assessment retains the historical overrun and improves the source inventory, but its helper roster and classification disagree (84 names versus81). Per-receipt dependency evidence and the complete operation-to-requirement cost plan remain incomplete. No further execution or Phase2 grant is inferred from the report.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete the required static receipt-to-property mapping and exact cost plan; any unavoidable execution needs a separately specified grant. The revised assessment remains unaccepted.
+**Next:** Reconcile the current static assessment and costed full-scope phase plan through the quality owner.
 
 **Evidence:** No completion evidence claimed.
 
@@ -480,7 +480,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Assess the costed full-scope repair proposal and reconcile dispatch authority before new dependent work. Every unfinished original row remains in scope; historical passes do not confer acceptance.
+**Next:** Reconcile preserved repair commits, the targeted-execution overrun and the proposed layout change before further implementation. Shrinking glyphs and stopping the check at103 do not establish the original geometry requirement. Full17-row acceptance remains required.
 
 **Evidence:** No completion evidence claimed.
 
@@ -602,7 +602,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. Incomplete audit commissions, delayed supervision and a simulator repair-dispatch timing discrepancy are retained as desk-owned operational gaps. Their correction is separate from product acceptance.
+**Now — standing:** Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. The simulator parent delayed a proposal-only withdrawal, allowing three repair commits before the owner stopped. That parent supervision failure is distinct from the owner spending four targeted executions against three available. Both are retained; neither grants acceptance.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -650,7 +650,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 has next landing priority but three blocking findings; kelgroups has two. Correspondence audit is executing; mutation assessment static repairs are active; statement-completeness execution remains uncommissioned. The coordinator/browser/CLI journey remains the completion boundary.
+**Now — standing:** All16 open milestone issues in the latest inventory map to33 stories. Axiom checking is landed. Simulator C1 remains first in landing order but has unresolved findings. The kelgroups repair campaign is conditionally commissioned; correspondence audit is executing; mutation assessment needs static corrections; statement-completeness work remains required. The released coordinator/browser/CLI journey is still the completion boundary.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -664,6 +664,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `e9d98a535135ff13e2289686977337f4d5bd75f5c7ff4b7cf85cd42ea99de7a9`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `b8d9a3a91e2395dee3ce6c5e20af52c9454e9f2aaa044a963d2b46f10952a426`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
