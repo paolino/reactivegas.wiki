@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T23:20:07.869Z",
+  "updatedAt": "2026-09-05T23:42:18.724Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.",
+  "summary": "Three enabling slices have landed. Kelgroups has completed owner validation and awaits a fresh full audit. Lean correspondence repair is authorized and prepared execution instruments await parent verification; mutation-assessment source identities have been reconciled against compiled output, with assessment corrections still pending. Simulator geometry awaits an operator choice. The released coordinator, browser and CLI journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "blocked",
-      "summary": "Repair candidate 3af3d06 completed its owner full gate with OVERALL_FAIL=0, seven mutation-control receipts and local just ci exit 0. The desk read the gate completion and CI receipt and independently hashed their logs. This is owner evidence; ticket review, remaining planned validation and a fresh full-candidate audit are still required. No acceptance or landing.",
+      "summary": "Repair candidate 3af3d06 completed the owner full gate, seven mutation controls and local CI. The ticket owner has additionally reviewed the remaining build/test/CI validation, reporting 131 tests with zero failures and an unchanged candidate, and frozen the candidate. These are owner and ticket-review results; fresh full independent audit remains required. No acceptance or landing.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "The ticket owner reviews the completed gate evidence, finishes the commissioned validation sequence and freezes the full audit contract. Earlier open requirement rows remain mandatory.",
+      "next": "Complete the full-scope audit preflight and commission the authorized fresh audit, retaining every earlier open requirement row.",
       "dependencies": [],
       "evidence": []
     },
@@ -218,7 +218,7 @@
       "state": "blocked",
       "summary": "A compiled controlled-concurrency witness returned success for both appends and retained both SQL rows, but lost one live-state update; replay and live state disagreed. Sequential and database-rejection controls also ran. Broader crash and recovery assurance remains unjudged.",
       "acceptance": "Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.",
-      "next": "Repair concurrency conservation within the commissioned campaign, retaining meaningful refusal, persistence and replay checks.",
+      "next": "Independently audit the repaired concurrency and replay behaviour at the frozen candidate, including all broader recovery obligations.",
       "dependencies": [],
       "evidence": []
     },
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "blocked",
-      "summary": "The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. A corrected second-submission repair and one fresh full-candidate audit are now authorized under explicit budgets. Existing correspondence proofs stay unchanged; the existing production closure-permission theorem is reused rather than duplicated. The current candidate remains unaccepted.",
+      "summary": "The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. A corrected second-submission repair and one fresh full-candidate audit are now authorized under explicit budgets. Existing correspondence proofs stay unchanged; the existing production closure-permission theorem is reused rather than duplicated. The current candidate remains unaccepted. The implementation owner has acknowledged resumption. The owner has delivered a repair commit and prepared instrument hashes for parent verification. No repair validation has run yet; actual instrument binding is required first.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Freeze the coherent amended contract and executable controls, complete the authorized repair and final local CI, then perform a fresh full audit of the complete unaccepted candidate. No automatic budget increase or landing is authorized.",
+      "next": "The quality owner verifies the prepared instruments, then continues the authorized repair validation and fresh full audit. No automatic budget increase or landing is authorized.",
       "dependencies": [
         "S-18"
       ],
@@ -742,9 +742,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "A fourth static assessment has been delivered. Its correction removes three phantom helper identities while retaining 81 helpers and 158 authored source identities. Per-receipt dependency claims and the full operation-to-obligation plan still require parent review and correction. The report is not accepted; the historical budget overrun remains recorded.",
+      "summary": "The authorized inventory operation completed on the accepted base. The desk independently matched all 239 authored source identities to the compiled inventory of 1213 distinct identities, using exact public names and structured private-name mappings. This is inventory evidence, not mutation adequacy. The overall assessment is unaccepted: semantic dependency, changed-definition loading and statement-to-production claims still require correction. Historical budget overrun remains recorded.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Complete the required static assessment and verify exact irreducible execution gaps through the quality owner before any further execution or Phase 2 grant.",
+      "next": "Finish the static assessment and parent review without repeating the spent inventory operation; no Phase 2 mutation campaign is commissioned.",
       "dependencies": [
         "S-18"
       ],
@@ -772,7 +772,7 @@
       "state": "blocked",
       "summary": "The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. Geometry remains held for the operator layout ruling and a costed control allowance. Final acceptance still requires all 17 original rows under the explicitly amended layout contract.",
+      "next": "Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. Geometry remains held for the operator layout ruling and a costed control allowance. Final acceptance still requires all 17 original rows under the explicitly amended layout contract. C2 generator preparation has been revised to include actual workflow invocation, all original event domains and an independent witness denominator; implementation and proposed budgets remain uncommissioned.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -988,9 +988,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. The simulator parent delayed a proposal-only withdrawal, allowing three repair commits before the owner stopped. That parent supervision failure is distinct from the owner spending four targeted executions against three available. Both are retained; neither grants acceptance.",
+      "summary": "Local inbox and own-journal reporting remain mandatory; worker input to the human composer is forbidden. A kelgroups completion wait missed the real event because its timestamp pattern omitted colons. The ticket owner reports a repaired pattern tested against the real completion and a negative example. Delayed supervision and premature validation execution remain recorded; neither is erased by a green result.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Maintain local-only reporting and reconcile the simulator proposal-only instruction against the actual dispatch timing before further dependent work.",
+      "next": "Require completion waits to match real own-journal events and consume handbacks through immediate owners; retain local-only upward reporting.",
       "dependencies": [],
       "evidence": []
     },
@@ -1051,7 +1051,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "A fresh GitHub inventory still has 16 open milestone issues, all mapped to 34 stories. C1 retains next-landing priority pending layout and final acceptance. Kelgroups has a committed unvalidated repair; correspondence contract repair and mutation-assessment review continue. Statement completeness and the released coordinator/browser/CLI journey remain required.",
+      "summary": "A fresh GitHub inventory has 16 open milestone issues, all mapped to 34 stories. Simulator C1 retains next-landing priority pending layout and full acceptance. Kelgroups owner validation is complete and independent audit is pending; correspondence repair preparation and mutation-assessment corrections continue. Statement completeness and the released coordinator/browser/CLI journey remain required.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],

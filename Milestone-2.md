@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T23:20:07.869Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T23:42:18.724Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.
+Three enabling slices have landed. Kelgroups has completed owner validation and awaits a fresh full audit. Lean correspondence repair is authorized and prepared execution instruments await parent verification; mutation-assessment source identities have been reconciled against compiled output, with assessment corrections still pending. Simulator geometry awaits an operator choice. The released coordinator, browser and CLI journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** Repair candidate 3af3d06 completed its owner full gate with OVERALL_FAIL=0, seven mutation-control receipts and local just ci exit 0. The desk read the gate completion and CI receipt and independently hashed their logs. This is owner evidence; ticket review, remaining planned validation and a fresh full-candidate audit are still required. No acceptance or landing.
+**Now — blocked:** Repair candidate 3af3d06 completed the owner full gate, seven mutation controls and local CI. The ticket owner has additionally reviewed the remaining build/test/CI validation, reporting 131 tests with zero failures and an unchanged candidate, and frozen the candidate. These are owner and ticket-review results; fresh full independent audit remains required. No acceptance or landing.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** The ticket owner reviews the completed gate evidence, finishes the commissioned validation sequence and freezes the full audit contract. Earlier open requirement rows remain mandatory.
+**Next:** Complete the full-scope audit preflight and commission the authorized fresh audit, retaining every earlier open requirement row.
 
 **Evidence:** No completion evidence claimed.
 
@@ -156,7 +156,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Repair concurrency conservation within the commissioned campaign, retaining meaningful refusal, persistence and replay checks.
+**Next:** Independently audit the repaired concurrency and replay behaviour at the frozen candidate, including all broader recovery obligations.
 
 **Evidence:** No completion evidence claimed.
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — blocked:** The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. A corrected second-submission repair and one fresh full-candidate audit are now authorized under explicit budgets. Existing correspondence proofs stay unchanged; the existing production closure-permission theorem is reused rather than duplicated. The current candidate remains unaccepted.
+**Now — blocked:** The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. A corrected second-submission repair and one fresh full-candidate audit are now authorized under explicit budgets. Existing correspondence proofs stay unchanged; the existing production closure-permission theorem is reused rather than duplicated. The current candidate remains unaccepted. The implementation owner has acknowledged resumption. The owner has delivered a repair commit and prepared instrument hashes for parent verification. No repair validation has run yet; actual instrument binding is required first.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Freeze the coherent amended contract and executable controls, complete the authorized repair and final local CI, then perform a fresh full audit of the complete unaccepted candidate. No automatic budget increase or landing is authorized.
+**Next:** The quality owner verifies the prepared instruments, then continues the authorized repair validation and fresh full audit. No automatic budget increase or landing is authorized.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** A fourth static assessment has been delivered. Its correction removes three phantom helper identities while retaining 81 helpers and 158 authored source identities. Per-receipt dependency claims and the full operation-to-obligation plan still require parent review and correction. The report is not accepted; the historical budget overrun remains recorded.
+**Now — in-progress:** The authorized inventory operation completed on the accepted base. The desk independently matched all 239 authored source identities to the compiled inventory of 1213 distinct identities, using exact public names and structured private-name mappings. This is inventory evidence, not mutation adequacy. The overall assessment is unaccepted: semantic dependency, changed-definition loading and statement-to-production claims still require correction. Historical budget overrun remains recorded.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete the required static assessment and verify exact irreducible execution gaps through the quality owner before any further execution or Phase 2 grant.
+**Next:** Finish the static assessment and parent review without repeating the spent inventory operation; no Phase 2 mutation campaign is commissioned.
 
 **Evidence:** No completion evidence claimed.
 
@@ -482,7 +482,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18); [S-34: Keep crowded purchase views usable](#s-34)
 
-**Next:** Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. Geometry remains held for the operator layout ruling and a costed control allowance. Final acceptance still requires all 17 original rows under the explicitly amended layout contract.
+**Next:** Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. Geometry remains held for the operator layout ruling and a costed control allowance. Final acceptance still requires all 17 original rows under the explicitly amended layout contract. C2 generator preparation has been revised to include actual workflow invocation, all original event domains and an independent witness denominator; implementation and proposed budgets remain uncommissioned.
 
 **Evidence:** No completion evidence claimed.
 
@@ -620,13 +620,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Local inbox and own-journal reporting remains mandatory; worker input to the human composer is forbidden. The simulator parent delayed a proposal-only withdrawal, allowing three repair commits before the owner stopped. That parent supervision failure is distinct from the owner spending four targeted executions against three available. Both are retained; neither grants acceptance.
+**Now — standing:** Local inbox and own-journal reporting remain mandatory; worker input to the human composer is forbidden. A kelgroups completion wait missed the real event because its timestamp pattern omitted colons. The ticket owner reports a repaired pattern tested against the real completion and a negative example. Delayed supervision and premature validation execution remain recorded; neither is erased by a green result.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Maintain local-only reporting and reconcile the simulator proposal-only instruction against the actual dispatch timing before further dependent work.
+**Next:** Require completion waits to match real own-journal events and consume handbacks through immediate owners; retain local-only upward reporting.
 
 **Evidence:** No completion evidence claimed.
 
@@ -668,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** A fresh GitHub inventory still has 16 open milestone issues, all mapped to 34 stories. C1 retains next-landing priority pending layout and final acceptance. Kelgroups has a committed unvalidated repair; correspondence contract repair and mutation-assessment review continue. Statement completeness and the released coordinator/browser/CLI journey remain required.
+**Now — standing:** A fresh GitHub inventory has 16 open milestone issues, all mapped to 34 stories. Simulator C1 retains next-landing priority pending layout and full acceptance. Kelgroups owner validation is complete and independent audit is pending; correspondence repair preparation and mutation-assessment corrections continue. Statement completeness and the released coordinator/browser/CLI journey remain required.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a3a8c62f073aba3ec24f8ce87d144885ae1b0555a20256505db66daa95ce021b`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `e3ad41af02ab5244693dd30b49384eee573901d8204aa1e0c7fd560ba356529e`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
