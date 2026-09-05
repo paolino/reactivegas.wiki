@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T21:33:56.686Z",
+  "updatedAt": "2026-09-05T21:41:58.453Z",
   "operationalState": "running",
-  "summary": "Trace resolution, corpus exporter and compiled axiom checker have landed. Simulator C1 has integrated the accepted axiom-checker base and is completing acceptance-instrument validation before its final runs and independent audit. The bounded mutation assessment has started, and correspondence validation resumed but exposed two setup failures and a budget gap. The kelgroups full independent audit has started and is executing its cold build on the frozen candidate. The released coordinator/browser/CLI outcome remains unfinished.",
+  "summary": "Trace resolution, exporter and compiled axiom checker are landed; post-merge CI for the axiom checker has passed. Simulator C1 passed its frozen owner gate and is running final CI before the independent audit. Correspondence validation has the bounded two-run extension and its checker-disable control now fails as required. The mutation assessment needs inventory, receipt and costing corrections before acceptance. Kelgroups independent audit continues after its frozen gate passed. The released coordinator/browser/CLI outcome remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -186,7 +186,7 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "review",
-      "summary": "The implementation candidate has owner validation and its fresh full independent audit is now executing. The auditor acknowledged the combined contract answer, recorded the complete candidate/gate/scope/model bindings and started the cold build within the agreed budget. No independent terminal verdict or landing exists yet.",
+      "summary": "The fresh full independent audit completed its frozen gate successfully, including six negative controls, restoration checks and full CI. It is continuing bounded additional property probes. This is gate evidence, not a terminal audit verdict or acceptance; the upstream interface remains unlanded.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
       "next": "Supervise the resumed full independent audit through an evidenced terminal report or concrete blocker.",
       "dependencies": [],
@@ -647,7 +647,7 @@
       },
       "owner": "Lean quality owner",
       "state": "landed",
-      "summary": "PR88 merged21:12:18Z as3590c0015b84fd58004bf6fb44dd18b107304c48, singleparentd670323 and tree44a1f0bce4796c63203070e23b96172a7774956e equal to auditedab617d8, signature verified. Desk independently verified the actual merge_guard invocation and allsix passed guards. Candidate remoteCI and independent32-row audit passed; all53 final manifest entries verified. The new execution supplement is distinguished from retained38-call evidence. Physical-layout/shared-filter/auxiliary-branch limits remain, and #66 stays OPEN for S3–S5.",
+      "summary": "PR88 merged21:12:18Z as3590c0015b84fd58004bf6fb44dd18b107304c48, singleparentd670323 and tree44a1f0bce4796c63203070e23b96172a7774956e equal to auditedab617d8, signature verified. Desk independently verified the actual merge_guard invocation and allsix passed guards. Candidate remoteCI and independent32-row audit passed; all53 final manifest entries verified. The new execution supplement is distinguished from retained38-call evidence. Physical-layout/shared-filter/auxiliary-branch limits remain, and #66 stays OPEN for S3–S5. Post-merge CI has now completed successfully.",
       "acceptance": "Fresh full audit assesses all mandatory rows, omission controls and declared limits on the exact final candidate; only accepted bytes may land.",
       "next": "Integrate this accepted base into simulatorC1 and the authorised S3 Phase1/S4-B work; retain the recorded limits and monitor postmergeCI.",
       "dependencies": [
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "Correspondence validation resumed on the accepted axiom-checker base. Two real failed invocations exposed source-registration and recipe-working-directory setup defects; both remain spent. The owner repaired those defects and filed the resulting two-invocation budget gap. Remaining validation and independent acceptance are not complete.",
+      "summary": "Correspondence validation is running at candidate189e1ed. The two avoidable failed runs remain spent; a specific extension from six to eight substantive calls funds the checker-disable control and final CI. Missing-counterpart, missing-theorem and effective-disable controls have recorded intended failures. Final full CI and independent acceptance remain outstanding.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Resolve the measured command gap through the quality owner, finish every required validation row on the final candidate, then obtain independent acceptance.",
+      "next": "Finish exact-candidate CI and remaining targeted final checks within the granted cap, then obtain a fresh full independent audit.",
       "dependencies": [
         "S-18"
       ],
@@ -742,9 +742,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The bounded S3 Phase 1 assessment has started in a fresh detached checkout on the accepted axiom-checker base. It discovers semantic ownership, inventories existing evidence and measures isolated experiment costs under a three-build ceiling. It does not establish mutation coverage; subsequent campaigns still require measured numeric authorization.",
+      "summary": "S3 Phase1 returned a partial report, not accepted. The required inventory collapses distinct qualified theorems by short spelling, receipt-level accounting is deferred, and the proposed command budget lacks a complete justified allocation. Cost evidence and an excluded failed build invocation also require reconciliation. The quality owner has been given concrete corrections; no larger campaign is authorised.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Run the bounded Phase 1 assessment on the accepted base, then commission only justified campaigns.",
+      "next": "Repair the required Phase1 inventory, receipt accounting, ownership relation and costing record; return a concrete execution gap if needed without spending beyond authority.",
       "dependencies": [
         "S-18"
       ],
@@ -770,9 +770,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Simulator C1 is committed at 9717405 after integrating accepted landed axiom-checker changes and refreshing two source bindings. Its owner has stopped for the parent to freeze the final acceptance gate; the parent is executing instrument controls on that candidate. Final owner validation and fresh full independent audit remain outstanding. Random reachable scenarios, later semantic rebinds and interface work remain required.",
+      "summary": "SimulatorC1 at9717405 has integrated accepted S2R. Its parent falsified and froze gatev16 on that exact tree; the owner gate returned GREEN and final full CI is running. The complete inherited subject still needs a fresh independent audit. C2 reachable scenarios, later semantic rebinds and UI work remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Integrate landed S2R, freeze and falsify the actual final gate, complete funded validation, then obtain the fresh full independent audit. C1 retains next landing priority before68/69.",
+      "next": "Finish final CI and freeze the submission packet, then commission the fresh full independent audit before the reserved C1 landing.",
       "dependencies": [
         "S-18"
       ],
