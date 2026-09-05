@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-05T23:15:36.299Z",
+  "updatedAt": "2026-09-05T23:18:36.914Z",
   "operationalState": "running",
   "summary": "Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.",
   "groups": [
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "blocked",
-      "summary": "The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. The old correspondence proofs remain valid. The desk has ruled a versioned repair contract: preserve those proofs and separately require semantically relevant production-body/consumer obligations that fail under the audited defects. No implementation or audit budget for that repair has yet been granted.",
+      "summary": "The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. A corrected second-submission repair and one fresh full-candidate audit are now authorized under explicit budgets. Existing correspondence proofs stay unchanged; the existing production closure-permission theorem is reused rather than duplicated. The current candidate remains unaccepted.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Complete the exact revised obligations, file fence, representable controls and separate owner/full-audit cost plans; preserve original findings and require new final-candidate acceptance.",
+      "next": "Freeze the coherent amended contract and executable controls, complete the authorized repair and final local CI, then perform a fresh full audit of the complete unaccepted candidate. No automatic budget increase or landing is authorized.",
       "dependencies": [
         "S-18"
       ],
