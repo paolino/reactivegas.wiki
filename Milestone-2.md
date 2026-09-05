@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-05T22:56:51.850Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-05T23:09:45.659Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 Three enabling slices have landed. Simulator, kelgroups and correspondence audits have now returned blocking findings, so their candidates remain unaccepted. Bounded simulator and kelgroups repairs are commissioned; simulator geometry awaits an operator layout choice. Correspondence needs a costed repair proposal and the mutation assessment remains incomplete. The released coordinator, browser and CLI journey remains unfinished.
 
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** The independent audit returned two blocking findings despite its frozen gate and CI passing: concurrent accepted appends lose live-state updates, and the voted non-insertion property passes a deliberately broken effect. The partial report leaves three requirement rows open and three blocked. No acceptance or landing.
+**Now — blocked:** The first independent audit found concurrent lost live-state updates and a voted membership-effect test that passed a deliberately broken effect. Repair candidate 3af3d06 is now committed locally; its owner reports zero planned build/probe executions so far. It is unvalidated and unaccepted. The complete original requirements remain in the next audit scope.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Proceed through the new bounded repair campaign only after a complete command plan fits its explicit limits; reassess the whole unaccepted candidate, including all unfinished original requirements.
+**Next:** The existing ticket owner consumes the handback, binds the gate to the repair, executes the authorized validation campaign and commissions a fresh full audit; uncovered original rows cannot become accepted residuals.
 
 **Evidence:** No completion evidence claimed.
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — blocked:** The full independent audit returned two blocking assurance findings: owned opaque predicates can disappear from mandatory discovery, and two correspondence proofs survive mutations to the executable bodies they are intended to constrain. Current proofs remain valid. The audit credits44 single-definition kills and final cold CI success, but leaves11 of89 obligation rows partly satisfied. The candidate is not accepted.
+**Now — blocked:** The full audit found opaque-predicate discovery omission and unmet executable-body sensitivity despite 44 killed atoms and cold CI success. The old correspondence proofs remain valid. The desk has ruled a versioned repair contract: preserve those proofs and separately require semantically relevant production-body/consumer obligations that fail under the audited defects. No implementation or audit budget for that repair has yet been granted.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete a costed full-scope second-submission repair proposal. Preserve the original discovery and executable-body sensitivity requirements; do not close them by relabelling the limits.
+**Next:** Complete the exact revised obligations, file fence, representable controls and separate owner/full-audit cost plans; preserve original findings and require new final-candidate acceptance.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The revised assessment retains the historical overrun and improves the source inventory, but its helper roster and classification disagree (84 names versus81). Per-receipt dependency evidence and the complete operation-to-requirement cost plan remain incomplete. No further execution or Phase2 grant is inferred from the report.
+**Now — in-progress:** A fourth static assessment has been delivered. Its correction removes three phantom helper identities while retaining 81 helpers and 158 authored source identities. Per-receipt dependency claims and the full operation-to-obligation plan still require parent review and correction. The report is not accepted; the historical budget overrun remains recorded.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Reconcile the current static assessment and costed full-scope phase plan through the quality owner.
+**Next:** Complete the required static assessment and verify exact irreducible execution gaps through the quality owner before any further execution or Phase 2 grant.
 
 **Evidence:** No completion evidence claimed.
 
@@ -482,7 +482,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18); [S-34: Keep crowded purchase views usable](#s-34)
 
-**Next:** Continue authorized identity and discovery repair; hold geometry changes for the operator choice between expanding the rings with pan/scroll or keeping fixed rings with paged purchases. Final acceptance still covers all17 original rows and the explicitly revised layout contract once ruled.
+**Next:** Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. Geometry remains held for the operator layout ruling and a costed control allowance. Final acceptance still requires all 17 original rows under the explicitly amended layout contract.
 
 **Evidence:** No completion evidence claimed.
 
@@ -652,7 +652,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The latest verified remote recovery checkpoint contains1041 selected files, including both terminal simulator/kelgroups reports and selected underlying evidence, revised mutation assessment and bounded repair grants. Later findings and operator-layout discussion await the next snapshot. Some temporary databases and an environment envelope were deliberately omitted and listed; this is not a full-host backup.
+**Now — standing:** The latest verified remote recovery checkpoint contains 1,628 selected files, including terminal simulator, kelgroups and correspondence audit evidence. Compiled outputs and selected temporary material are explicitly omitted. The newest repair proposal, S3 R4 handback and desk dispositions await the next snapshot; this is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -668,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All16 open milestone issues in the latest inventory remain mapped to34 stories. Simulator C1 keeps first landing priority, with a pending layout decision and other repairs authorized. Kelgroups repair is commissioned. Correspondence returned blocking findings; mutation-assessment corrections and statement completeness remain required. The released user journey remains the completion boundary.
+**Now — standing:** A fresh GitHub inventory still has 16 open milestone issues, all mapped to 34 stories. C1 retains next-landing priority pending layout and final acceptance. Kelgroups has a committed unvalidated repair; correspondence contract repair and mutation-assessment review continue. Statement completeness and the released coordinator/browser/CLI journey remain required.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `4ee8a91f63c3b77f37c0aff3e84b154235abf63193fc8809a2ddefae0c6a0c97`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `54fadd5649526d51b690a3c5285cc183368a0e433eaa90269c0e06e271cbf64e`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
