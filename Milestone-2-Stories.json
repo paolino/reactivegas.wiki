@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:19:30.886Z",
+  "updatedAt": "2026-09-06T08:43:45.754Z",
   "operationalState": "running",
-  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. S4 draft PR89 is open at the accepted candidate, with remote CI still pending. The vote-substrate candidate awaits inspection after a zero-inspection dispatch failure. Expanding-ring simulator code is committed but unaccepted; a control setup defect is being repaired. S3 instruments remain rejected. The released coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "S4 correspondence work landed in PR89, alongside the trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API. Vote-substrate implementation has audit findings awaiting one repair decision. Simulator implementation is entering final validation on the landed S4 base. S3 instrument recovery is commissioned; S5 remains open. The production Reactivegas Haskell core and coordinator have not started; browser and CLI remain planned.",
   "groups": [
     {
       "id": "outcome",
@@ -158,10 +158,10 @@
         "note": "The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims."
       },
       "owner": "Kelgroups epic owner",
-      "state": "in-progress",
-      "summary": "The vote-substrate implementation has a committed candidate. Its first auditor stopped on a dispatch-contract defect before inspecting code. That terminal seat is retired; the owner is applying the new audit process while retaining the complete original substrate requirements.",
+      "state": "review",
+      "summary": "Kelgroups #28 is landed. The #30 voting substrate has implemented candidate 2a900a8; three blind inspectors returned findings, including a blocking semantics finding. Ticket owner adjudicates one repair batch.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Commission the uninspected candidate through complementary blind inspectors, consolidate findings once, and complete the authorized acceptance sequence. No vote-substrate acceptance or release is claimed.",
+      "next": "Repair the adjudicated findings and obtain acceptance before releasing the downstream core implementation.",
       "dependencies": [],
       "evidence": [
         {
@@ -739,16 +739,20 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "review",
-      "summary": "The correspondence candidate has completed its bounded documentation repair and administrative evidence closeout. A replacement local CI run binds the same candidate before and after execution and exits 0. Draft PR89 is open at the exact accepted candidate. Remote Build and check remains pending; merge is not authorized. Earlier mutation evidence retains its original source identity; the final static audits retain their actual findings and scope. S3, S5 and the named correspondence limitations remain open.",
+      "state": "landed",
+      "summary": "The bounded S4 correspondence slice landed in PR89 at efef604d; master tree equals the accepted candidate. This does not settle S3 mutation adequacy or S5 statement completeness.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Obtain green remote CI at the exact candidate and return merge readiness for authorization.",
+      "next": "Use the accepted base in S3 and simulator validation; retain named S4 limitations.",
       "dependencies": [
         "S-18"
       ],
       "evidence": [
         {
           "label": "S4 draft PR89",
+          "url": "https://github.com/paolino/reactivegas/pull/89"
+        },
+        {
+          "label": "S4 landed PR89; accepted tree preserved",
           "url": "https://github.com/paolino/reactivegas/pull/89"
         }
       ]
@@ -772,10 +776,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "blocked",
-      "summary": "The fresh static review rejected the instrument packet. Mutation patches do not apply, some wrappers invert success and failure, and the measurement plan does not yet give a complete executable operation list. These are instrument defects; no semantic measurement campaign is accepted or newly authorized.",
+      "state": "in-progress",
+      "summary": "The previous S3 instrument packet was rejected. A successor recovery owner is preparing repaired instruments under one shared ten-execution campaign; actual S4 landing has been routed as its compiler-pilot wake.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Return one consolidated recovery proposal covering every review finding, with executable setup validation, complete invocation accounting and a bounded repair/review plan before costly measurements.",
+      "next": "Run the real compiler pilot, then blind inspection; original semantic measurements remain required.",
       "dependencies": [
         "S-18"
       ],
@@ -1108,9 +1112,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Expanding member and purchase rings are committed, retaining the selected pannable scene. The implementation is unaccepted: exploratory controls lack retained evidence and the silent-cap control failed during setup. Setup diagnosis is released; binding evidence must come from the complete final gate.",
+      "summary": "Expanding rings are implemented through candidate 996fe8f8. Retained geometry measurements cover the 103 boundary; the complete suite failed on a setup scope error subsequently repaired but not yet runtime-verified.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Diagnose and repair the cap-control setup, freeze the complete gate with retained output, then validate the actual accepted integration base and obtain independent acceptance.",
+      "next": "Integrate accepted S4 base and run the final v17 gate plus CI within the existing owner allocation, then full independent candidate audit.",
       "dependencies": [],
       "evidence": []
     }
