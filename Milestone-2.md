@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T14:50:00.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T15:05:16.241Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected quality-only successor is released on the new master with a three-family owner/auditor chain, exact two-artifact fence, and packet V2, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2C terminated at zero executions because its valid V1 seal was overtaken by a live V2 skill change and an over-broad optional-helper stop rule; a single V2 S30-2D evidence-only re-cut is authorized on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.
+#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected successor has produced quality-only commit 8df63cf on current master and passed native qualification plus the first import-reach RED control, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has frozen its V2 packet and started the sole fresh Codex/Astra evidence audit on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -120,13 +120,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C passed target-pane packet and tool preflight, then terminated at 0/4 before candidate inspection: the shared verifier changed from V1 to V2 after the valid seal, and an optional helper help probe hit an over-broad terminal rule. A fresh evidence-only S30-2D campaign is authorized with one V2 packet, one Codex/Astra auditor, four executions, zero product submissions and zero repairs.
+**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C terminated at 0/4 before candidate inspection. Its evidence-only S30-2D successor froze a complete V2 packet and launched the sole fresh Codex/Astra auditor at 15:02:56Z with four ordered executions, zero product submissions and zero repair authority.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Launch the fresh ticket-owner successor, freeze the complete V2 role-bound packet at exact clean factory revision 6aa0ad7c, then run the four ordered evidence commands once. A complete PASS goes to one adjudication; any candidate finding or real command failure returns with no repair authority.
+**Next:** Read the S30-2D terminal four-command verdict, adjudicate it once against the unchanged candidate, and land only if every required row passes. Any product finding returns without repair authority.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [Accepted S30-1 candidate — draft PR35](https://github.com/paolino/kelgroups/pull/35)
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #92 submission 1 at 580e3d5 remains rejected. Its inspectors exposed a missing commissioning receipt/ledger inventory, a combined C1-plus-quality landing subject, a surrogate A8 checker control and unreconstructible native qualification. Factory revision 6aa0ad7c now machine-binds the required packet roles. A corrected successor is released on current master 890a74f: exact four-path quality-only landing candidate, separately reconstructed C1 integration tree, Grok author, two blind Codex/Astra inspectors, 26 total execution ceiling and five launch attempts.
+**Now — in-progress:** #92 submission 1 at 580e3d5 remains rejected. The corrected successor runs from master 890a74f with an exact four-path quality fence and separately reconstructed C1 integration tree. Fresh Grok owner %633 committed quality-only 8df63cf, passed reconstructible native qualification N1 and killed A1 with the named MIRROR-IMPORT-REACH-GAP. Remaining author rows and both blind Codex/Astra inspections are still open; no candidate is accepted.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Compile exact commands and the V2 role-bound mandate, dispatch the fresh Grok owner, produce and inspect the quality-only candidate, and land it before rebasing C1. No hypothetical future model change blocks this sequence.
+**Next:** Finish the remaining bounded author controls and combined integration row, freeze the sequential V2 audit packets, obtain both fresh inspector verdicts, and land the exact quality-only candidate only after acceptance. Then rebase C1; future model changes are not a landing condition.
 
 **Evidence:** No completion evidence claimed.
 
@@ -656,13 +656,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Durable pointer delivery is the protocol. This sweep used send-pointer handshakes to deliver the factory reload and #92 continuation; supervisors acknowledged in their own STATUS journals and no human Enter was required. The dim-suggestion scanner correctly classified the visible launch-I1 suggestion as placeholder text and did not press it. Worker reports remain outside the operator composer.
+**Now — standing:** Upward reports remain local files and journals; no worker writes into the human composer. Live preflight found that the nudger could mistake a bordered empty composer or a background-running pane for stale input. Factory revision 9e970415 repaired those shapes plus non-breaking-space empties, passed 14 scanner cases and skill validation, and the reactivegas-only Haiku watchdog started with human pane %510 excluded and zero candidates across two scans.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Keep actionable instructions in durable inbox files and use send-pointer with post-cursor acknowledgement. Treat dim suggestions as placeholders, and use the nudger only for stable non-placeholder text in idle non-human panes.
+**Next:** Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and continue durable local-file reporting. Treat any new false candidate as a scanner defect before allowing another Enter.
 
 **Evidence:** [Dim-suggestion scanner repair and isolated tests](https://github.com/paolino/llm-settings/commit/e5017ee)
 
@@ -672,7 +672,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Factory revisions 3bd353c1, b26bd749 and 6aa0ad7c are published. Audit packets now bind bytes, strict counters, target-pane tools and exactly one dispatch receipt, current campaign ledger and current row ledger. S30-2C exposed why clean working-tree verification and immutable tool bytes also matter: a valid V1 packet became unreadable when the live verifier changed to uncommitted V2 after sealing. Required packet roles establish presence, uniqueness and immutability; auditors still judge content completeness and truth.
+**Now — standing:** Factory packet V2 content from 6aa0ad7c remains byte-identical and active frozen audits retain those exact tool bytes. Repository head 9e970415 changes only the pane-nudger safety logic. Audit packets bind bytes, strict counters, target-pane tools and one dispatch receipt, current campaign ledger and current row ledger; these roles establish presence, uniqueness and immutability while auditors still judge their truth and completeness.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -688,13 +688,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 12:01 UTC selected recovery publication captured 10266 selected files, including the live replacement-seat journals, current desk state and the previous wiki. Later #92 funding, #90 semantic RED, #76 elaboration result and Kelgroups terminal-seat rule postdate it. The last complete remote-archive verification remains 07:54 UTC; selected recovery is not a full-host backup.
+**Now — standing:** Selected recovery da8cd177, tree 4b0ccbd7, is published with 10,336 internally verified checksummed files. It captures #90 landing, factory 6aa0ad7c and the corrected #92 and S30-2D starts. #92 appended after capture and is explicitly point-in-time. The last complete remote-archive verification remains 07:54 UTC; selected recovery is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Publish this current story register and retain the post-checkpoint events for the next exact-lease selected recovery sweep.
+**Next:** Retain post-checkpoint #92, S30-2D and factory 9e970415 events for the next exact-lease sweep without claiming full-host coverage.
 
 **Evidence:** No completion evidence claimed.
 
@@ -704,7 +704,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, the corrected #92 successor release, #76 parked on #92, terminal S3 semantic gaps, the authorized Kelgroups S30-2D evidence re-cut, and factory revision 6aa0ad7c. C1 precedes #68/#69; Voci remains M3.
+**Now — standing:** The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, #92 successor commit 8df63cf with N1/A1 evidence, #76 parked on #92, terminal S3 semantic gaps, live Kelgroups S30-2D audit, selected recovery da8cd177 and factory head 9e970415. C1 precedes #68/#69; Voci remains M3.
 
 **Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7e3ca4152a5fb6b924ee4cfe55c5fda46f8d2bba0efc7902a8d3f75af92c7da5`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `530047d8da54ce498820cda85d60d0a4d967a56461f6e4b1e69b0fc89a3e1017`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

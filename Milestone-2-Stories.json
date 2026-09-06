@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T14:50:00.000Z",
+  "updatedAt": "2026-09-06T15:05:16.241Z",
   "operationalState": "running",
-  "summary": "#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected quality-only successor is released on the new master with a three-family owner/auditor chain, exact two-artifact fence, and packet V2, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2C terminated at zero executions because its valid V1 seal was overtaken by a live V2 skill change and an over-broad optional-helper stop rule; a single V2 S30-2D evidence-only re-cut is authorized on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.",
+  "summary": "#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected successor has produced quality-only commit 8df63cf on current master and passed native qualification plus the first import-reach RED control, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has frozen its V2 packet and started the sole fresh Codex/Astra evidence audit on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C passed target-pane packet and tool preflight, then terminated at 0/4 before candidate inspection: the shared verifier changed from V1 to V2 after the valid seal, and an optional helper help probe hit an over-broad terminal rule. A fresh evidence-only S30-2D campaign is authorized with one V2 packet, one Codex/Astra auditor, four executions, zero product submissions and zero repairs.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C terminated at 0/4 before candidate inspection. Its evidence-only S30-2D successor froze a complete V2 packet and launched the sole fresh Codex/Astra auditor at 15:02:56Z with four ordered executions, zero product submissions and zero repair authority.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Launch the fresh ticket-owner successor, freeze the complete V2 role-bound packet at exact clean factory revision 6aa0ad7c, then run the four ordered evidence commands once. A complete PASS goes to one adjudication; any candidate finding or real command failure returns with no repair authority.",
+      "next": "Read the S30-2D terminal four-command verdict, adjudicate it once against the unchanged candidate, and land only if every required row passes. Any product finding returns without repair authority.",
       "dependencies": [],
       "evidence": [
         {
@@ -1032,9 +1032,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable pointer delivery is the protocol. This sweep used send-pointer handshakes to deliver the factory reload and #92 continuation; supervisors acknowledged in their own STATUS journals and no human Enter was required. The dim-suggestion scanner correctly classified the visible launch-I1 suggestion as placeholder text and did not press it. Worker reports remain outside the operator composer.",
+      "summary": "Upward reports remain local files and journals; no worker writes into the human composer. Live preflight found that the nudger could mistake a bordered empty composer or a background-running pane for stale input. Factory revision 9e970415 repaired those shapes plus non-breaking-space empties, passed 14 scanner cases and skill validation, and the reactivegas-only Haiku watchdog started with human pane %510 excluded and zero candidates across two scans.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Keep actionable instructions in durable inbox files and use send-pointer with post-cursor acknowledgement. Treat dim suggestions as placeholders, and use the nudger only for stable non-placeholder text in idle non-human panes.",
+      "next": "Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and continue durable local-file reporting. Treat any new false candidate as a scanner defect before allowing another Enter.",
       "dependencies": [],
       "evidence": [
         {
@@ -1058,7 +1058,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory revisions 3bd353c1, b26bd749 and 6aa0ad7c are published. Audit packets now bind bytes, strict counters, target-pane tools and exactly one dispatch receipt, current campaign ledger and current row ledger. S30-2C exposed why clean working-tree verification and immutable tool bytes also matter: a valid V1 packet became unreadable when the live verifier changed to uncommitted V2 after sealing. Required packet roles establish presence, uniqueness and immutability; auditors still judge content completeness and truth.",
+      "summary": "Factory packet V2 content from 6aa0ad7c remains byte-identical and active frozen audits retain those exact tool bytes. Repository head 9e970415 changes only the pane-nudger safety logic. Audit packets bind bytes, strict counters, target-pane tools and one dispatch receipt, current campaign ledger and current row ledger; these roles establish presence, uniqueness and immutability while auditors still judge their truth and completeness.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Apply packet V2 prospectively from a clean exact skill revision, bind executed tool bytes and role profiles, keep launch receipts separate from sealed pre-launch receipts, and preserve every failed attempt and zero-execution block in campaign accounting.",
       "dependencies": [],
@@ -1088,9 +1088,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 12:01 UTC selected recovery publication captured 10266 selected files, including the live replacement-seat journals, current desk state and the previous wiki. Later #92 funding, #90 semantic RED, #76 elaboration result and Kelgroups terminal-seat rule postdate it. The last complete remote-archive verification remains 07:54 UTC; selected recovery is not a full-host backup.",
+      "summary": "Selected recovery da8cd177, tree 4b0ccbd7, is published with 10,336 internally verified checksummed files. It captures #90 landing, factory 6aa0ad7c and the corrected #92 and S30-2D starts. #92 appended after capture and is explicitly point-in-time. The last complete remote-archive verification remains 07:54 UTC; selected recovery is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Publish this current story register and retain the post-checkpoint events for the next exact-lease selected recovery sweep.",
+      "next": "Retain post-checkpoint #92, S30-2D and factory 9e970415 events for the next exact-lease sweep without claiming full-host coverage.",
       "dependencies": [],
       "evidence": []
     },
@@ -1109,7 +1109,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, the corrected #92 successor release, #76 parked on #92, terminal S3 semantic gaps, the authorized Kelgroups S30-2D evidence re-cut, and factory revision 6aa0ad7c. C1 precedes #68/#69; Voci remains M3.",
+      "summary": "The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, #92 successor commit 8df63cf with N1/A1 evidence, #76 parked on #92, terminal S3 semantic gaps, live Kelgroups S30-2D audit, selected recovery da8cd177 and factory head 9e970415. C1 precedes #68/#69; Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
       "next": "Run the #92 successor to acceptance and landing, then rebase C1, run combined mandatory CI and the fresh full simulator audit, and land PR94. Republish this register after each material transition.",
       "dependencies": [],
@@ -1202,9 +1202,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "#92 submission 1 at 580e3d5 remains rejected. Its inspectors exposed a missing commissioning receipt/ledger inventory, a combined C1-plus-quality landing subject, a surrogate A8 checker control and unreconstructible native qualification. Factory revision 6aa0ad7c now machine-binds the required packet roles. A corrected successor is released on current master 890a74f: exact four-path quality-only landing candidate, separately reconstructed C1 integration tree, Grok author, two blind Codex/Astra inspectors, 26 total execution ceiling and five launch attempts.",
+      "summary": "#92 submission 1 at 580e3d5 remains rejected. The corrected successor runs from master 890a74f with an exact four-path quality fence and separately reconstructed C1 integration tree. Fresh Grok owner %633 committed quality-only 8df63cf, passed reconstructible native qualification N1 and killed A1 with the named MIRROR-IMPORT-REACH-GAP. Remaining author rows and both blind Codex/Astra inspections are still open; no candidate is accepted.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Compile exact commands and the V2 role-bound mandate, dispatch the fresh Grok owner, produce and inspect the quality-only candidate, and land it before rebasing C1. No hypothetical future model change blocks this sequence.",
+      "next": "Finish the remaining bounded author controls and combined integration row, freeze the sequential V2 audit packets, obtain both fresh inspector verdicts, and land the exact quality-only candidate only after acceptance. Then rebase C1; future model changes are not a landing condition.",
       "dependencies": [
         "S-20"
       ],
