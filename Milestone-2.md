@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T06:47:09.934Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T06:58:42.915Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
@@ -118,13 +118,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — blocked:** The rejecting base API is landed, but the app-proposal substrate remains incomplete. The final synthetic preflight repair failed because copying discarded fixture timestamps and broke the clean baseline. One explicit additional fixture-only invocation is authorized to fix that copied-input boundary and require baseline success before remaining cases. Real compiler and product evidence remain unestablished; implementation is not dispatched.
+**Now — blocked:** The rejecting base API is landed. The fifth and final synthetic drift-check invocation passed with a green baseline, zero mismatched predictions and intact negative controls; the gate leg was unchanged. Real compiler behavior and the missing vote substrate remain unestablished. The owner is reconciling the complete implementation commission against those real prerequisites.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish the one bound copied-fixture recovery, preserve all five invocation charges and then decide the complete #30 commissioning request against its real compiler prerequisites. No product acceptance follows from synthetic controls.
+**Next:** Decide the concrete #30 implementation commission after the owner identifies which compiler experiments can use the accepted base and which require missing candidate declarations. Preserve the complete substrate contract; synthetic success is not product acceptance.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — blocked:** The fresh full static audit returned FINDINGS: three original findings closed and five remain partly resolved and blocking. The source identity accounting is supported, but receipt assessment, semantic ownership, mutation predictions and executable costing remain incomplete. Eight of ten remaining value-insensitivity claims have source counterexamples. The proposed measurement campaign is not executable as written; no fourth author submission or project execution is authorized.
+**Now — blocked:** The full static audit left five partly resolved blocking findings. A bounded real compiler experiment was authorized, but its first operation failed before Lean because Nix was invoked outside the scratch flake. That setup failure remains charged and preserved. One versioned retry is authorized after correcting the command boundary; no theorem result or full S3 completion follows from this preparation.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Quality owner assesses the full terminal packet and returns one bounded successor disposition with exact operations and cost. Preserve the original requirements and exhausted submissions; no further prose repair or measurement runs by inheritance.
+**Next:** Run the single authorized cold-build, mutation, restoration and isolated-check experiment after owner preflight. Preserve the full S3 requirements and distinguish expected semantic rejection from setup failure. Use measured results to make the remaining campaign executable.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7837ecb86b037119ebd73c385352e0c54635a7ceb679eee68602578e9a18e9d1`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `72d936629718aa8ee966e2828ec7a9b4bfeb158103702ac0d990bcb1d2dc6578`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
