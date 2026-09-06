@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T16:04:42.816Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T16:48:59.520Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-#90 is landed through PR95. #92 now has a quality-only candidate 8df63cf directly on master with all eleven author rows complete; a fresh Codex Sol quality supervisor is refreezing the first of two sequential Codex/Astra inspection packets, so the candidate is still unaccepted. PR94 remains the live public simulator gym and waits only on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has one of four executions complete with the full gate passing; its sole Astra auditor is provider-capacity stalled and preserved unchanged under a new Codex Sol epic and ticket owner. #76 remains parked on #92, #68 and #71 remain in flight behind their existing dependencies, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted. Active control roles have moved from Claude Opus to Codex Sol. No new ticket will start; prepared #69, #75, #81, #82, #83 and #84 remain parked.
+#90 is landed through PR95. #92 quality-only candidate 8df63cf remains unaccepted. Corrected I1R ran the full mandatory CI path successfully, demonstrated zero candidate defects, and then terminalized AUDIT-CONTRACT-BLOCKED because nine of eleven evidence rows still lack complete execution-time provenance or can-fail coverage. Both submission-1 blocks and all spend remain charged. A bounded submission-2 evidence repair is now authorized inside existing #92, followed by two sequential fresh Astra inspections; no new ticket is being started. PR94 remains the live public simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D remains at execution 1/4 PASS with its sole Astra auditor provider-capacity stalled and protected from all input. #76, #68 and #71 remain in flight on existing dependencies.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #92 submission 1 at 580e3d5 remains rejected. The corrected quality-only candidate 8df63cf, tree 4ccc8c6, is directly on master 890a74f and changes exactly four quality paths. Fresh Grok owner %633 completed all eleven author rows on the first submission, including native root qualification, seven can-fail rows, shipped-path B-minus-S refusal, its disabling control, and full combined-tree just ci. A fresh Codex Sol supervisor is versioning and refreezing sequential I1 then I2 Codex/Astra packets because the predecessor Opus-commissioned I1 packet was never launched. No inspection verdict or acceptance exists yet.
+**Now — in-progress:** #92 quality-only candidate 8df63cf, tree 4ccc8c6, remains directly on master 890a74f and changes exactly four quality paths. Grok submission 1 completed all eleven author rows. I1 stopped before source inspection on a commissioning defect. Corrected I1R then ran full just ci successfully on the exact candidate, but terminalized AUDIT-CONTRACT-BLOCKED with zero candidate failures: 2 historical controls were reidentified and 9 rows remain blocked by incomplete execution-time input binding plus unexecuted native, zero-root, empty-denominator and joint-truncation controls. Spend is 12/26 and launches 2/5. The desk has authorized one bounded submission-2 evidence repair inside #92, with no scope widening and two sequential fresh Astra inspections afterward.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Launch I1 and I2 sequentially from complete refrozen packets, adjudicate their full-candidate verdicts, run only already-authorized bounded repair if needed, and land exact quality-only 8df63cf only after acceptance. Then rebase C1.
+**Next:** Freeze the submission-2 repair packet and can-fail gate, commission a fresh Grok owner for at most R1-R10 plus conditional N1R, then run fresh D1 and I2 audits on the same final candidate. Preserve one F1 run and land only after both audits pass, remote CI is green and the desk issues exact-SHA merge authority.
 
 **Evidence:** No completion evidence claimed.
 
@@ -656,13 +656,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Upward reports remain local files and journals; no worker writes into the human composer. Factory head cb154732 repairs pointer transport to one buffer load, one paste and one Enter, accepts only post-cursor journal acknowledgement, refuses panes below 40x8, and never resubmits after timeout. Behavioral tests and independent review pass. The active Reactivegas control roles have been replaced with fresh Codex Sol seats using this transport; terminal Opus panes were retired.
+**Now — standing:** Upward reports remain local files and journals; no worker writes into the human composer. Factory head cb154732 uses one buffer load, one paste and one Enter, accepts only post-cursor journal acknowledgement, refuses panes below 40x8, and never resubmits after timeout. The provider-capacity-stalled Kelgroups auditor %635 is explicitly excluded from the Enter nudger, so its frozen process receives no automated input.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and treat every timeout as uncertain delivery without another Enter. Keep human pane %510 excluded.
+**Next:** Keep the watchdog live, preserve NUDGED and ANOMALY receipts, and treat every timeout as uncertain delivery without another Enter. Keep the human pane %510 and capacity-stalled auditor %635 excluded.
 
 **Evidence:** [Dim-suggestion scanner repair and isolated tests](https://github.com/paolino/llm-settings/commit/e5017ee)
 
@@ -672,13 +672,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Factory packet V2 remains active and factory head cb154732 adds the verified single-submit pointer transport. The milestone desk replaced the live Claude Opus quality, simulator, proposer, design and Kelgroups epic and ticket control seats with fresh Codex Sol seats while preserving candidates, counters, frozen packets and audit attempts. The live S30-2D Astra auditor was not restarted. Prepared but unstarted tickets remain parked.
+**Now — standing:** Factory packet V2 and factory head cb154732 remain active. #92 I1 stopped before inspection on an incomplete executable inventory. Corrected I1R admitted a 40-input, 3-role, 44-tool packet and ran full mandatory CI once, exit 0 in 193141 ms, but returned AUDIT-CONTRACT-BLOCKED: 2 historical controls reidentified, 9 rows blocked, 0 fresh semantic kills and 0 demonstrated candidate defects. Both audit panes and generated worktrees are retired while their evidence remains. The selected recovery branch 9dd42b2 is a checked selected checkpoint, not a full-host backup.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Use Codex Sol for active ticket-owner and supervisor roles, keep independent audits on eligible non-author families, preserve every spent attempt, and finish only the already in-flight lanes. Do not start #69, #75, #81, #82, #83 or #84.
+**Next:** Preserve both terminal reports and all counters. Complete the authorized submission-2 evidence repair within #92, then run two sequential fresh full Astra inspections. Finish only the in-flight tickets; keep every prepared new ticket parked.
 
 **Evidence:** [Sealed audit packets](https://github.com/paolino/llm-settings/commit/3bd353c1), [Runtime-tool preflight and adaptation](https://github.com/paolino/llm-settings/commit/b26bd749)
 
@@ -704,13 +704,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The public PR94 gym remains current while its mandatory CI is truthfully red. #92 quality-only candidate 8df63cf completed all eleven author rows and is entering its two sequential blind inspections under a fresh Codex Sol supervisor. #76 is parked on #92; #68 and #71 retain their existing dependency waits. Kelgroups S30-2D has execution 1/4 PASS and is provider-capacity stalled in the same live Astra seat. Active Opus control roles, including the Kelgroups ticket owner, were replaced by Sol; no new ticket will start. Voci remains M3.
+**Now — standing:** The public PR94 gym remains current while mandatory CI is truthfully red on its unlanded #92 dependency. #92 candidate 8df63cf passed a fresh full CI run but remains unaccepted because the corrected inspector could credit only 2 of 11 evidence rows and blocked the other 9 on provenance and failure-coverage gaps. A same-ticket submission-2 evidence repair is active under the retained 12/26 execution and 2/5 launch accounting. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.
 
 **Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish #92 and land it if both inspections support acceptance, then rebase and fully audit PR94, wake #76, and finish #68/#71 in their existing order. Keep #69/#75/#81/#82/#83/#84 parked and republish this map at each material transition.
+**Next:** Finish #92 through its bounded evidence repair and two fresh sequential inspections, then seek exact-SHA landing authority. After #92 lands, rebase and fully audit PR94, wake #76, and finish #68/#71. Keep #69/#75/#81/#82/#83/#84 parked.
 
 **Evidence:** No completion evidence claimed.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `bade06c402643c4b941a920c6baa7ea9fbe04a41fb7de01553190d34154a3b7e`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `00eda019dd5ad41d5f40a62c2030effe6fe8b908d011b30ecd366f371942b9e8`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
