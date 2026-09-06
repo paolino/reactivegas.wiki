@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T06:19:42.613Z",
+  "updatedAt": "2026-09-06T06:24:31.675Z",
   "operationalState": "running",
   "summary": "Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -739,10 +739,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "blocked",
-      "summary": "The full independent audit completed its executed controls and cold final CI, but returned FINDINGS on one acceptance blocker: the authority for classifying Reach as not requiring an executable consumer is unestablished. This is a contract-classification gap, not a failed proof or a demonstrated requirement to implement an arbitrary reachability oracle. Three historical evidence limitations remain explicit; the candidate is unaccepted.",
+      "state": "in-progress",
+      "summary": "The full audit completed its executed controls and cold final CI but returned an unresolved Reach consumer classification. A new dated ruling requires validation of supplied finite histories rather than arbitrary-state reachability decision. A comments-only warrant repair, one final CI operation and a fresh full static audit are authorized. The candidate remains unaccepted; correspondence for the finite-history consumer remains an owned statement-completeness obligation, with genesis, fixed-view/auth and refusal premises preserved.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Quality owner returns one consolidated disposition against the original consumer contract. Resolve the exact requirement and any necessary repair authority before acceptance; additional compilation does not settle the authority question.",
+      "next": "Complete the bounded comments-only repair and independent final-candidate review; retain all prior evidence at its actual SHA. Assess and discharge the finite-history correspondence obligation under S5 without treating a ruling as its proof.",
       "dependencies": [
         "S-18"
       ],
@@ -767,10 +767,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "review",
-      "summary": "All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The fresh full independent static assessment has now STARTed with both launch and active-session model identity verified; the known defects are disclosed inputs, not inherited verdicts. No measurement or fourth author submission is authorized.",
+      "state": "blocked",
+      "summary": "The fresh full static audit returned FINDINGS: three original findings closed and five remain partly resolved and blocking. The source identity accounting is supported, but receipt assessment, semantic ownership, mutation predictions and executable costing remain incomplete. Eight of ten remaining value-insensitivity claims have source counterexamples. The proposed measurement campaign is not executable as written; no fourth author submission or project execution is authorized.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Complete the fresh full static assessment against the original obligations and return a concrete disposition for remaining work. Preserve the frozen author packet and independently challenge parent claims too; no acceptance from an inherited label.",
+      "next": "Quality owner assesses the full terminal packet and returns one bounded successor disposition with exact operations and cost. Preserve the original requirements and exhausted submissions; no further prose repair or measurement runs by inheritance.",
       "dependencies": [
         "S-18"
       ],
