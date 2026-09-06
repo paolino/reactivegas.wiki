@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T01:08:19.150Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T01:16:07.209Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Kelgroups refusal repair and a new concurrency test are committed but unvalidated; test sensitivity and cleanup gaps were returned before validation. Lean correspondence preparation has returned, with an explicit allowance for current-candidate controls and corrected evidence binding required. Phase1 assessment correction remains unaccepted. Simulator geometry awaits the operator choice.
+Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Kelgroups test sensitivity and cleanup repairs are in progress. The first Lean correspondence validation failed in generated checker syntax; its repair, concrete command binding and additional attempt require a complete disposition. Phase1 assessment receipt corrections are credited, with finite ownership and operation mapping still incomplete. Simulator geometry awaits the operator choice.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — blocked:** The full correspondence audit left two blocking findings. Source preparation is now committed at 4d0a324, with a consolidated instrument/cost handback; no repair validation has run. The desk returned its contradiction between an earlier Step compilation failure and an asserted downstream proof failure. Isolated selected-chain tests and whole production-path failures must be reported separately. A fresh disabled-checker control is required; historical transfer does not replace it.
+**Now — blocked:** The full correspondence audit left two blocking findings. Submission-2 preparation at 4d0a324 reached its first full validation run, which failed in the generated checker before establishing correspondence. The observed syntax errors include malformed array emission and declaration/block placement; the proposed two-line array repair alone does not settle both. This failed attempt remains spent, not a mutant kill. The owner has returned a one-attempt shortfall; no additional retry is authorized yet.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Bind one coherent current command sheet and actual production dependency inputs, complete the explicitly authorized seven substantive and eight targeted operations, then commission the already-authorized fresh full audit if the final packet meets the contract. No acceptance or landing yet.
+**Next:** Complete one source repair, concrete command binding and remaining-cost packet. Preserve the failed validation receipt and all required controls, including the fresh disabled-checker run, then obtain the specific retry disposition before further execution. Final independent full audit remains required.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** Fresh full static assessment audit returned eight findings across 36 assessment rows: 16 closed, 11 partly established and 9 open. It reproduced the 239 source-to-1213 retained-name mapping and bounded classification, but challenged historical receipt transcription, recoverable provenance, semantic ownership, helper witnesses, theorem scope and complete operation costing. These are assessment findings, not theorem refutations or fresh mutation results. The first correction packet remains unaccepted: it repeats disproved historical receipt states and still lacks the required finite ownership/operation relation. Further correction and parent review are required.
+**Now — review:** The fresh full static assessment audit returned eight findings across 36 rows: 16 closed, 11 partly established and 9 open. It credited the 239 source-to-1213 retained-name mapping. Authoritative revision 2 now correctly distinguishes owner and auditor historical receipts, accounts for the previously dismissed a011 ledger, and has a real terminal journal entry. Those corrections are credited. The finite semantic-ownership relation and exact operation map remain incomplete, and single-cause attribution still does not establish historical source-root isolation. The assessment is not accepted.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Correct the Phase1 assessment and index against all findings through its owner, preserving historical versions and genuine unknowns. Static work only: no new Lean commands, probes, Phase2 campaign or automatic second audit.
+**Next:** Finish the actual finite relation and operation accounting, preserving genuine unresolved semantic and provenance rows. Static correction only; no new Lean execution, Phase2 or automatic second audit.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `2e2ed9fd70aaac317dfd8a75b1bf7afc48fd021dd56e9eac9b4a042729f98d03`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `f625133c0cb798c7f3a1196875cd22496c6910f6a11169504098086cd90ea7b6`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
