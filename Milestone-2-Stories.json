@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T10:40:00.000Z",
+  "updatedAt": "2026-09-06T10:48:09.000Z",
   "operationalState": "running",
-  "summary": "The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice is accepted into draft PR35 with remote CI running; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 instruments and the first Haskell money-custody slice remain under active repair or implementation. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice has landed in PR35; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 instruments and the first Haskell money-custody slice remain under active repair or implementation. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 is landed. The bounded S30-1 vote-vocabulary and state-types slice has been accepted after repair and delta inspection, then squashed without changing its audited production blobs. Draft PR35 points at that accepted tree, remote CI is successful and the desk has authorized an exact-SHA guarded merge; execution remains with the owning lane. This is an internal slice of #30; vote behaviour, closure/replay evidence and the remaining #30/#29/#73 work are unfinished.",
+      "summary": "Kelgroups #28 is landed. The bounded S30-1 vote-vocabulary and state-types slice landed through PR35 as 9762ad4 after repair and delta inspection. The landed tree is byte-identical to the accepted candidate, the exact-head remote build passed and #29/#30/#73 remain open. This is an internal slice of #30; vote behaviour, closure/replay evidence and the remaining #30/#29/#73 work are unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Execute the authorized exact-SHA guarded merge, verify the landed tree and open parent tickets, then continue the remaining #30 behavioural slices without treating S30-1 as whole-substrate acceptance.",
+      "next": "Start the next #30 behavioural slice from landed base 9762ad4 in a fresh worktree and branch. Do not treat S30-1 as whole-substrate acceptance.",
       "dependencies": [],
       "evidence": [
         {
@@ -1032,7 +1032,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Canonical bypass flags prevent command approvals but still leave an interactive startup trust gate, which affected the current inspectors and required explicit recovery. One #92 inspector then correctly stopped with SCOPE-FAIL after writing through a supposedly read-only symlink; its replacement uses an empirically read-only packet copy. These incidents remain evidence that transport and filesystem fences must be verified, not inferred.",
+      "summary": "Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Canonical bypass flags prevent command approvals but still leave an interactive startup trust gate, which affected the current inspectors and required explicit recovery. One #92 inspector correctly stopped after proving a read-only symlink was not a fence. The kelgroups owner also found the next-slice instruction sitting unsent after PR35 landed, repeating the earlier transport defect; it is being redispatched durably. These incidents remain evidence that prompt delivery and filesystem fences must be verified, not inferred.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Make startup trust handling explicit in every launch, verify read-only packet fences empirically, consume completed handbacks before waiting, and never inject worker reports into the operator composer.",
       "dependencies": [],
@@ -1105,7 +1105,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The simulator preview exposes current behaviour without changing acceptance. Kelgroups PR35 carries only the first accepted vote-vocabulary slice. Runtime composition and the first four Haskell money-custody arms continue on isolated accepted bases. Voci is excluded from M2 and tracked in M3.",
+      "summary": "The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The simulator preview exposes current behaviour without changing acceptance. Kelgroups PR35 landed only the first vote-vocabulary slice; remaining #30 behaviour continues from that base. Runtime composition and the first four Haskell money-custody arms continue on isolated accepted bases. Voci is excluded from M2 and tracked in M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
       "next": "Publish this reconciled story register and dependency-stage Gantt and capture selected recovery evidence. Retain all unimplemented product requirements.",
       "dependencies": [],

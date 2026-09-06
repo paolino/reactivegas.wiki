@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T10:40:00.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T10:48:09.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice is accepted into draft PR35 with remote CI running; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 instruments and the first Haskell money-custody slice remain under active repair or implementation. No production coordinator, browser or CLI release is accepted.
+The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice has landed in PR35; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 instruments and the first Haskell money-custody slice remain under active repair or implementation. No production coordinator, browser or CLI release is accepted.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -120,13 +120,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — in-progress:** Kelgroups #28 is landed. The bounded S30-1 vote-vocabulary and state-types slice has been accepted after repair and delta inspection, then squashed without changing its audited production blobs. Draft PR35 points at that accepted tree, remote CI is successful and the desk has authorized an exact-SHA guarded merge; execution remains with the owning lane. This is an internal slice of #30; vote behaviour, closure/replay evidence and the remaining #30/#29/#73 work are unfinished.
+**Now — in-progress:** Kelgroups #28 is landed. The bounded S30-1 vote-vocabulary and state-types slice landed through PR35 as 9762ad4 after repair and delta inspection. The landed tree is byte-identical to the accepted candidate, the exact-head remote build passed and #29/#30/#73 remain open. This is an internal slice of #30; vote behaviour, closure/replay evidence and the remaining #30/#29/#73 work are unfinished.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Execute the authorized exact-SHA guarded merge, verify the landed tree and open parent tickets, then continue the remaining #30 behavioural slices without treating S30-1 as whole-substrate acceptance.
+**Next:** Start the next #30 behavioural slice from landed base 9762ad4 in a fresh worktree and branch. Do not treat S30-1 as whole-substrate acceptance.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [Accepted S30-1 candidate — draft PR35](https://github.com/paolino/kelgroups/pull/35)
 
@@ -656,7 +656,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Canonical bypass flags prevent command approvals but still leave an interactive startup trust gate, which affected the current inspectors and required explicit recovery. One #92 inspector then correctly stopped with SCOPE-FAIL after writing through a supposedly read-only symlink; its replacement uses an empirically read-only packet copy. These incidents remain evidence that transport and filesystem fences must be verified, not inferred.
+**Now — standing:** Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Canonical bypass flags prevent command approvals but still leave an interactive startup trust gate, which affected the current inspectors and required explicit recovery. One #92 inspector correctly stopped after proving a read-only symlink was not a fence. The kelgroups owner also found the next-slice instruction sitting unsent after PR35 landed, repeating the earlier transport defect; it is being redispatched durably. These incidents remain evidence that prompt delivery and filesystem fences must be verified, not inferred.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -704,7 +704,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The simulator preview exposes current behaviour without changing acceptance. Kelgroups PR35 carries only the first accepted vote-vocabulary slice. Runtime composition and the first four Haskell money-custody arms continue on isolated accepted bases. Voci is excluded from M2 and tracked in M3.
+**Now — standing:** The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The simulator preview exposes current behaviour without changing acceptance. Kelgroups PR35 landed only the first vote-vocabulary slice; remaining #30 behaviour continues from that base. Runtime composition and the first four Haskell money-custody arms continue on isolated accepted bases. Voci is excluded from M2 and tracked in M3.
 
 **Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6afab00782ccb0d03bfeb1ca319b468648e3ee61e6c26bbf0e7dbd03317ccfdd`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `de56ac2faabca010104132993201d9e323fa20f83e41f602d1d42aca08d9ac4c`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
