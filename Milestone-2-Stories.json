@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T06:04:28.051Z",
+  "updatedAt": "2026-09-06T06:19:42.613Z",
   "operationalState": "running",
   "summary": "Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -739,10 +739,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "review",
-      "summary": "The full independent audit is executing on the frozen candidate. Baseline mandatory-path execution passed. An added-predicate control initially stopped at an earlier import-graph check; that failure was retained, and a versioned replacement reached the counterpart checker and rejected both introduced uncovered predicates. This is evidence for a particular control, not a full audit verdict or candidate acceptance.",
+      "state": "blocked",
+      "summary": "The full independent audit completed its executed controls and cold final CI, but returned FINDINGS on one acceptance blocker: the authority for classifying Reach as not requiring an executable consumer is unestablished. This is a contract-classification gap, not a failed proof or a demonstrated requirement to implement an arbitrary reachability oracle. Three historical evidence limitations remain explicit; the candidate is unaccepted.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Continue the commissioned full audit and return its exact-candidate verdict with all required controls and limitations; no acceptance from baseline success.",
+      "next": "Quality owner returns one consolidated disposition against the original consumer contract. Resolve the exact requirement and any necessary repair authority before acceptance; additional compilation does not settle the authority question.",
       "dependencies": [
         "S-18"
       ],
