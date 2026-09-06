@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T04:57:38.046Z",
+  "updatedAt": "2026-09-06T05:04:05.173Z",
   "operationalState": "running",
   "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Quality work continues after a source-parser hang was recovered. The correspondence audit is held for revalidation after an owner-caused model switch was restored. The fifth kelgroups vote-contract revision has concrete script defects; bounded synthetic preparation checks are authorized, not product implementation. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey is unfinished.",
   "groups": [
@@ -742,7 +742,7 @@
       "state": "review",
       "summary": "Candidate passed owner cold CI. The successful independent inventory remains planning metadata only. A supervisor accidentally switched the active auditor model; the original model has been restored in the same session. Launch arguments did not reveal the switch. No audit verdict is accepted, and full execution remains held until the auditor independently revalidates its late preparation, actual operations and complete budget fit.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Complete the existing full revalidation and audit under its original scope; return a precise gap if fit fails. No new seat, budget reset or inherited acceptance.",
+      "next": "The restored auditor has produced a versioned plan whose 94-file hash manifest is verified. Its stated operations fit the existing ceiling; own admission and execution are still pending. Execute and independently judge the original full mandate, with no acceptance from this preflight alone.",
       "dependencies": [
         "S-18"
       ],
@@ -768,9 +768,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The parent corrected its erroneous duplicate-identity reduction and returned a partial assessment with 94 rows still unreviewed and an undefined cost model. The desk also challenged a proposed donation mutant: removing a comune-only credit does not falsify the theorem about non-comune balances, although its old proof script may be sensitive to that change. A fresh runtime-only planning repair and full independent static review are authorized; no compiler runs, product edits or coverage-phase execution are granted. The fresh author’s mechanical source parser then hung in an empty loop; only that command was stopped, preserving the worker and input evidence. Its clock and execution-fence overclaims were corrected in its own dated record.",
+      "summary": "The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Continue the full static assessment with bounded source-reading helpers, then a fresh full independent static review. Mechanical token searches remain review aids. No project execution or mutation-coverage phase is authorized.",
+      "next": "Quality owner completes its full parent assessment and uses the existing remaining static repair submission if needed, then commissions the fresh full static audit. Exact measurement inputs and operation counts must precede any new execution authority.",
       "dependencies": [
         "S-18"
       ],
@@ -1056,7 +1056,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 04:44 UTC recovery checkpoint verified 3383 selected files with a fresh remote archive and byte checks. It includes the new static-repair commission, prior sealed audits and compressed planning inventory. It predates the model incident, parser recovery and fifth vote-contract assessment. This is not a full-host backup.",
+      "summary": "The 04:59 UTC selected recovery checkpoint verified 3512 files by fresh remote archive and byte checks, including the model incident, parser recovery, new vote-contract preparation and compressed planning inventory. Newer handback assessments require the next checkpoint. This is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.",
       "dependencies": [],

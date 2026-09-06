@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T04:57:38.046Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T05:04:05.173Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Quality work continues after a source-parser hang was recovered. The correspondence audit is held for revalidation after an owner-caused model switch was restored. The fifth kelgroups vote-contract revision has concrete script defects; bounded synthetic preparation checks are authorized, not product implementation. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey is unfinished.
 
@@ -439,7 +439,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete the existing full revalidation and audit under its original scope; return a precise gap if fit fails. No new seat, budget reset or inherited acceptance.
+**Next:** The restored auditor has produced a versioned plan whose 94-file hash manifest is verified. Its stated operations fit the existing ceiling; own admission and execution are still pending. Execute and independently judge the original full mandate, with no acceptance from this preflight alone.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The parent corrected its erroneous duplicate-identity reduction and returned a partial assessment with 94 rows still unreviewed and an undefined cost model. The desk also challenged a proposed donation mutant: removing a comune-only credit does not falsify the theorem about non-comune balances, although its old proof script may be sensitive to that change. A fresh runtime-only planning repair and full independent static review are authorized; no compiler runs, product edits or coverage-phase execution are granted. The fresh author’s mechanical source parser then hung in an empty loop; only that command was stopped, preserving the worker and input evidence. Its clock and execution-fence overclaims were corrected in its own dated record.
+**Now — review:** The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Continue the full static assessment with bounded source-reading helpers, then a fresh full independent static review. Mechanical token searches remain review aids. No project execution or mutation-coverage phase is authorized.
+**Next:** Quality owner completes its full parent assessment and uses the existing remaining static repair submission if needed, then commissions the fresh full static audit. Exact measurement inputs and operation counts must precede any new execution authority.
 
 **Evidence:** No completion evidence claimed.
 
@@ -652,7 +652,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 04:44 UTC recovery checkpoint verified 3383 selected files with a fresh remote archive and byte checks. It includes the new static-repair commission, prior sealed audits and compressed planning inventory. It predates the model incident, parser recovery and fifth vote-contract assessment. This is not a full-host backup.
+**Now — standing:** The 04:59 UTC selected recovery checkpoint verified 3512 files by fresh remote archive and byte checks, including the model incident, parser recovery, new vote-contract preparation and compressed planning inventory. Newer handback assessments require the next checkpoint. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a6518536c4f77ecccf82dd7fa24582c43810e249bc805f4804ff807383a500ec`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `12657839979e7106e92393f7c7e004c5cc3ee7cf2dd2c0c4016d2d560ea8c4c5`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
