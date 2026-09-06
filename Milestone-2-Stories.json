@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T05:07:53.438Z",
+  "updatedAt": "2026-09-06T05:11:05.696Z",
   "operationalState": "running",
   "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The correspondence auditor has completed incident revalidation and started its full audit; the first mandatory-path run passed, with no final verdict yet. Static mutation planning needs a final substantive repair. The kelgroups vote-contract checker is undergoing bounded synthetic preflight. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -161,7 +161,7 @@
       "state": "blocked",
       "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Repair and exercise the actual vote-contract checking script on bounded synthetic fixtures, then return corrected operation counts and any exact compiler prerequisite. Revision 5 is unaccepted: its one-sided join cannot detect a deleted mapping, and several input failures can bypass its status flag. Demo and release remain planned.",
+      "next": "Revision 6 consumed both synthetic preflight attempts on runner setup failures; the checker remains largely undemonstrated. Parent must review the remaining mutable-source, same-size mapping omission and execution-record defects and return a corrected frozen request before any third harness call. Product implementation remains uncommissioned.",
       "dependencies": [],
       "evidence": [
         {
@@ -1035,7 +1035,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Execution and submission counts remain separate. The correspondence audit has now spent two substantive and two targeted operations. Static preparation has an explicit final third-submission exception because the second was consumed prematurely on notation; two remain spent, one remains available, and project execution is still forbidden. Kelgroups synthetic preflight has its own maximum of two harness calls; product ceilings remain ungranted.",
+      "summary": "The correspondence audit has spent two substantive and five targeted operations. Static preparation has an explicitly authorized final third-submission exception; both spent predecessor sets have been recovered and verified separately. Kelgroups has exhausted two synthetic harness calls on setup failures, with zero product builds. Neither failed setup is semantic evidence or a refunded attempt; another run needs an explicit corrected request.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Preserve separate operation classes and historical attempts. Reconcile actual full command counts before execution; synthetic fixture results cannot establish real compiler compatibility or semantic completeness.",
       "dependencies": [],
@@ -1056,7 +1056,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 04:59 UTC selected recovery checkpoint verified 3512 files by fresh remote archive and byte checks, including the model incident, parser recovery, new vote-contract preparation and compressed planning inventory. Newer handback assessments require the next checkpoint. This is not a full-host backup.",
+      "summary": "The 05:05 UTC selected recovery checkpoint verified 4143 files through a fresh remote archive, including separate incident evidence and updated preparation artifacts. Subsequent audit execution and handback decisions are being captured in the next checkpoint. This is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.",
       "dependencies": [],
