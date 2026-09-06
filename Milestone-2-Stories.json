@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T16:19:23.919Z",
+  "updatedAt": "2026-09-06T16:30:37.750Z",
   "operationalState": "running",
-  "summary": "#90 is landed through PR95. #92 quality-only candidate 8df63cf remains unaccepted: the first fresh inspection stopped before source inspection with an audit-contract block because its sealed executable inventory was incomplete. Launch 1/5 is charged, product execution spend is zero, and a fresh corrected I1R packet is being prepared without changing candidate bytes. PR94 remains the live public simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D remains at execution 1/4 PASS with its sole Astra auditor provider-capacity stalled and protected from all input. #76, #68 and #71 remain in flight on their existing dependencies. Active control roles are Codex Sol. No new ticket will start; #69, #75, #81, #82, #83 and #84 remain parked.",
+  "summary": "#90 is landed through PR95. #92 quality-only candidate 8df63cf remains unaccepted. The first fresh inspection stopped before source inspection on an incomplete executable inventory; that launch is retained. Corrected I1R is now live in fresh Codex Astra/high pane %644 after packet and target-pane preflight resolved 40 inputs, 3 roles and 44 tools. Launch 2/5 and attempt 2/3 are charged, product execution remains 0/1, and I2 stays reserved. PR94 remains the live public simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D remains at execution 1/4 PASS with its sole Astra auditor provider-capacity stalled and protected from all input. #76, #68 and #71 remain in flight on existing dependencies. No new ticket will start.",
   "groups": [
     {
       "id": "outcome",
@@ -1058,9 +1058,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory packet V2 and factory head cb154732 remain active. The first Sol-commissioned #92 inspector found an incomplete sealed TOOL inventory before inspecting the candidate: launch 1/5 is spent, its one product execution is unused, and no candidate row received a verdict. The commissioning artifact is preserved; the Sol supervisor is deriving the full command-tool closure for the one authorized fresh corrected redispatch. The selected recovery branch 9dd42b2 contains 10,379 checked control files and is explicitly a selected checkpoint rather than a full-host backup.",
+      "summary": "Factory packet V2 and factory head cb154732 remain active. #92 I1 exposed an incomplete executable inventory before candidate inspection; launch 1 is retained with zero product execution. The corrected I1R packet now binds 40 inputs, 3 roles and 44 tools, and passed both parent and target-pane preflight before fresh Astra/high launch 2/5. Its one product execution is still unspent. I2 remains reserved. The selected recovery branch 9dd42b2 is a checked selected checkpoint, not a full-host backup.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Charge every launch and execution separately, keep the blocked inspection as commissioning evidence, and accept no candidate conclusion from it. Finish only the in-flight tickets; keep every prepared new ticket parked.",
+      "next": "Preserve the blocked I1 as commissioning evidence and collect one terminal I1R verdict. Run I2 sequentially only after I1R terminalizes. Finish only the in-flight tickets; keep every prepared new ticket parked.",
       "dependencies": [],
       "evidence": [
         {
@@ -1109,9 +1109,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The public PR94 gym remains current while mandatory CI is truthfully red. #92 candidate 8df63cf has eleven author rows complete, but its first inspection ended AUDIT-CONTRACT-BLOCKED before product inspection because the executable inventory was incomplete. A corrected fresh I1R packet is being prepared under the existing launch capacity. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.",
+      "summary": "The public PR94 gym remains current while mandatory CI is truthfully red. #92 candidate 8df63cf has eleven author rows complete; its corrected fresh I1R inspector is active after a complete target-pane preflight, with launch 2/5, attempt 2/3 and product execution 0/1. The earlier commissioning block remains retained and establishes no candidate verdict. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Complete the corrected #92 I1R and the second blind inspection, adjudicate once, and land only an accepted exact candidate. Then rebase and fully audit PR94, wake #76, and finish #68/#71. Keep #69/#75/#81/#82/#83/#84 parked and republish this map at each material transition.",
+      "next": "Collect I1R, run the reserved I2 sequentially, adjudicate once, and land only an accepted exact #92 candidate. Then rebase and fully audit PR94, wake #76, and finish #68/#71. Keep #69/#75/#81/#82/#83/#84 parked.",
       "dependencies": [],
       "evidence": []
     },
@@ -1202,9 +1202,9 @@
       },
       "owner": "Codex Sol Lean quality owner",
       "state": "in-progress",
-      "summary": "#92 submission 1 at 580e3d5 remains rejected. Quality-only candidate 8df63cf, tree 4ccc8c6, is directly on master 890a74f and changes exactly four quality paths. Grok owner %633 completed all eleven author rows. Fresh I1 then reached no candidate inspection: its frozen packet omitted required executable declarations, so it terminalized AUDIT-CONTRACT-BLOCKED with launch 1/5 charged and product execution 0/1. This is a commissioning defect and establishes no candidate failure or acceptance. Codex Sol supervisor %637 is preparing one versioned fresh I1R packet with the complete tool closure and unchanged candidate bytes.",
+      "summary": "#92 submission 1 at 580e3d5 remains rejected. Quality-only candidate 8df63cf, tree 4ccc8c6, is directly on master 890a74f and changes exactly four quality paths. Grok owner %633 completed all eleven author rows. I1 then terminalized AUDIT-CONTRACT-BLOCKED before candidate inspection because its sealed TOOL inventory was incomplete; launch 1/5 is charged and product execution was zero. Fresh corrected I1R is active in pane %644 as Codex Astra/high at the unchanged candidate. Its versioned manifest 7997b214 binds 40 inputs, 3 roles and 44 tools; parent and target-pane verification/preflight passed. START is durably recorded at launch 2/5, attempt 2/3, with product execution 0/1. I2 remains reserved.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Dispatch fresh I1R once its exact environment, executable inventory and packet preflight are complete; preserve launch 1 and its blocked report. Run I2 sequentially only after I1R starts, adjudicate the two real full-candidate verdicts, and land exact 8df63cf only after acceptance. Then rebase C1.",
+      "next": "Collect the full-candidate I1R verdict without repair or restart, then freeze and launch I2 sequentially. Adjudicate the two substantive inspector verdicts once and land exact 8df63cf only after acceptance. Then rebase C1.",
       "dependencies": [
         "S-20"
       ],
