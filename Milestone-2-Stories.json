@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T05:25:37.301Z",
+  "updatedAt": "2026-09-06T06:04:28.051Z",
   "operationalState": "running",
-  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Full correspondence auditing is executing, with no final verdict. The final static mutation-planning packet remains unaccepted and is being sent for independent assessment with known defects disclosed. Kelgroups has a bounded synthetic checker experiment to complete. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -161,7 +161,7 @@
       "state": "blocked",
       "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Complete the bounded synthetic checker experiment after parent review of the corrected harness; one initial run and at most one repair rerun are authorized. Retain both historical setup failures. Return actual mechanism evidence and the precise remaining compiler prerequisites; product implementation is not yet commissioned.",
+      "next": "The first synthetic preflight executed and failed 17 expectations; its reported zero setup-failure counter is not evidence that every fixture was sound. The incoming Opus ticket owner must diagnose the preserved failures and use at most the one remaining authorized repair invocation. Preserve both historical attempts and all current spend; product implementation remains uncommissioned.",
       "dependencies": [],
       "evidence": [
         {
@@ -768,7 +768,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The full independent static assessment is released with these known defects disclosed. No measurement or fourth author submission is authorized.",
+      "summary": "All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The fresh full independent static assessment has now STARTed with both launch and active-session model identity verified; the known defects are disclosed inputs, not inherited verdicts. No measurement or fourth author submission is authorized.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Complete the fresh full static assessment against the original obligations and return a concrete disposition for remaining work. Preserve the frozen author packet and independently challenge parent claims too; no acceptance from an inherited label.",
       "dependencies": [
@@ -1014,7 +1014,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable local reporting remains the protocol, but supervision is not generally repaired. A positional keystroke switched an auditor’s active model; same-session restoration succeeded and revalidation is pending. A separate source parser hung for over ten minutes and was stopped without killing its worker. Missed handbacks and scrollback matching remain concrete operational defects.",
+      "summary": "Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Verify the current prompt and resulting session state; consume completed handbacks before waiting, and distinguish a live command from useful progress. Never inject worker reports into the operator composer.",
       "dependencies": [],
@@ -1035,9 +1035,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Audit work is progressing, but no new product landing occurred in this sweep. Static author submissions are exhausted. Kelgroups has a newly bounded two-invocation synthetic campaign, with its two historical setup failures retained separately. Reports must distinguish failed instruments, successful controls, accepted slices and the still-undelivered product journey.",
+      "summary": "Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Preserve separate operation classes and historical attempts. Reconcile actual full command counts before execution; synthetic fixture results cannot establish real compiler compatibility or semantic completeness.",
+      "next": "Measure accepted outcomes and total reported author/owner/auditor cost, including rejected attempts, repair cycles and supervision interventions. Keep unknown telemetry unknown and unchanged parked tickets parked.",
       "dependencies": [],
       "evidence": []
     },

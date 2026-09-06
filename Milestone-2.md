@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T05:25:37.301Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T06:04:28.051Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Full correspondence auditing is executing, with no final verdict. The final static mutation-planning packet remains unaccepted and is being sent for independent assessment with known defects disclosed. Kelgroups has a bounded synthetic checker experiment to complete. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
+Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -124,7 +124,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the bounded synthetic checker experiment after parent review of the corrected harness; one initial run and at most one repair rerun are authorized. Retain both historical setup failures. Return actual mechanism evidence and the precise remaining compiler prerequisites; product implementation is not yet commissioned.
+**Next:** The first synthetic preflight executed and failed 17 expectations; its reported zero setup-failure counter is not evidence that every fixture was sound. The incoming Opus ticket owner must diagnose the preserved failures and use at most the one remaining authorized repair invocation. Preserve both historical attempts and all current spend; product implementation remains uncommissioned.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -449,7 +449,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The full independent static assessment is released with these known defects disclosed. No measurement or fourth author submission is authorized.
+**Now — review:** All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The fresh full independent static assessment has now STARTed with both launch and active-session model identity verified; the known defects are disclosed inputs, not inherited verdicts. No measurement or fourth author submission is authorized.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
@@ -620,7 +620,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Durable local reporting remains the protocol, but supervision is not generally repaired. A positional keystroke switched an auditor’s active model; same-session restoration succeeded and revalidation is pending. A separate source parser hung for over ten minutes and was stopped without killing its worker. Missed handbacks and scrollback matching remain concrete operational defects.
+**Now — standing:** Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -636,13 +636,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Audit work is progressing, but no new product landing occurred in this sweep. Static author submissions are exhausted. Kelgroups has a newly bounded two-invocation synthetic campaign, with its two historical setup failures retained separately. Reports must distinguish failed instruments, successful controls, accepted slices and the still-undelivered product journey.
+**Now — standing:** Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Preserve separate operation classes and historical attempts. Reconcile actual full command counts before execution; synthetic fixture results cannot establish real compiler compatibility or semantic completeness.
+**Next:** Measure accepted outcomes and total reported author/owner/auditor cost, including rejected attempts, repair cycles and supervision interventions. Keep unknown telemetry unknown and unchanged parked tickets parked.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6449514c7a7b2bece385ad2d0649707ea461712c1c38c31b149ada49b8b5a47d`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `c257ba4d0c32548587e207640ea34f58b4f7dc2744fee625b347bff7843633d6`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
