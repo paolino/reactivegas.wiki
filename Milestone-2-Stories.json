@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T06:24:31.675Z",
+  "updatedAt": "2026-09-06T06:27:16.010Z",
   "operationalState": "running",
   "summary": "Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -161,7 +161,7 @@
       "state": "blocked",
       "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "The first synthetic preflight executed and failed 17 expectations; its reported zero setup-failure counter is not evidence that every fixture was sound. The incoming Opus ticket owner must diagnose the preserved failures and use at most the one remaining authorized repair invocation. Preserve both historical attempts and all current spend; product implementation remains uncommissioned.",
+      "next": "The repaired synthetic preflight packet has returned to the epic owner. Decide its proposed refusal precedence against the unchanged contract, bind the exact command and run the one remaining authorized synthetic invocation, or report why it cannot establish the contract. Product/compiler execution remains ungranted.",
       "dependencies": [],
       "evidence": [
         {
@@ -1014,7 +1014,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers.",
+      "summary": "Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers. A replacement epic owner also missed a child handback while idle with unsent text; the desk preserved that text and delivered the actual artifact pointer, acknowledged at 06:26:48Z. Staffing changes do not substitute for an armed supervision loop.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Verify the current prompt and resulting session state; consume completed handbacks before waiting, and distinguish a live command from useful progress. Never inject worker reports into the operator composer.",
       "dependencies": [],
