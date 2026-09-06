@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T03:40:39.867Z",
+  "updatedAt": "2026-09-06T03:42:45.546Z",
   "operationalState": "running",
   "summary": "The kelgroups integrated rejecting application API has landed through PR32, with the landed tree identical to the independently audited candidate. Three Reactivegas assurance/export slices are also landed. The full Lean audit is being re-commissioned under an explicitly increased envelope, with full command fit required before execution; the static assessment still has unresolved map defects. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -190,9 +190,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "landed",
-      "summary": "PR32 merged as933e385 on accepted368b596. The landed tree is byte-identical to the full independently audited ab25cd1 candidate; GitHub signature verification succeeds. Candidate remote CI passed; post-merge CI is running. All six required rows and five reliances were assessed within the stated finite scope, and the desk verified the135-file audit inventory. Broader #29/#73 completion remains separate.",
+      "summary": "PR32 merged as933e385 on accepted368b596. The landed tree is byte-identical to the full independently audited ab25cd1 candidate; GitHub signature verification succeeds. Candidate remote CI passed; post-merge CI passed. All six required rows and five reliances were assessed within the stated finite scope, and the desk verified the135-file audit inventory. Broader #29/#73 completion remains separate.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Verify post-merge CI and finish #28 lifecycle bookkeeping; prepare the remaining #30/#73 contract work before releasing downstream Haskell integration.",
+      "next": "Finish #28 lifecycle bookkeeping and prepare the remaining #30/#73 contract work before releasing downstream Haskell integration.",
       "dependencies": [],
       "evidence": [
         {
@@ -225,7 +225,7 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "landed",
-      "summary": "Fresh independent evidence on the final candidate demonstrates conservation and actual database close/reopen across 160 tested concurrent schedules; the deliberately broken version loses updates in the paired experiment. The shipped concurrency checker independently fails on that defect and passes on the candidate. This is finite local assurance; crash/interruption between SQL and memory commits and separate-handle concurrency remain outside the established result. This bounded result landed in PR32 with an identical audited tree. Post-merge CI is running; no broader crash-safety claim follows.",
+      "summary": "Fresh independent evidence on the final candidate demonstrates conservation and actual database close/reopen across 160 tested concurrent schedules; the deliberately broken version loses updates in the paired experiment. The shipped concurrency checker independently fails on that defect and passes on the candidate. This is finite local assurance; crash/interruption between SQL and memory commits and separate-handle concurrency remain outside the established result. This bounded result landed in PR32 with an identical audited tree. Post-merge CI passed; no broader crash-safety claim follows.",
       "acceptance": "Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.",
       "next": "Preserve the landed replay/refusal guarantees and exercise them again at the later Haskell integration boundary.",
       "dependencies": [],
