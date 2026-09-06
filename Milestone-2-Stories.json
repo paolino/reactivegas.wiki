@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T02:47:47.894Z",
+  "updatedAt": "2026-09-06T03:10:28.237Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. The kelgroups candidate has now passed its complete gate and all three final owner checks, with a frozen clean tree; its fresh full independent audit is the next required step. Lean has a clean checker baseline and two intended failure controls, with four funded operations and full audit still remaining. Simulator geometry remains an operator decision.",
+  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Kelgroups has completed owner validation and its fresh independent full audit is executing the original requirements and additional probes. Lean has completed its final clean owner CI and the funded control campaign; its full audit is in admission after the original acceptance contract was explicitly restored to the packet. The static assessment has returned a revised per-row map for review. Simulator layout remains an operator decision.",
   "groups": [
     {
       "id": "outcome",
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "review",
-      "summary": "Candidate ab25cd1 passed the complete gate, all eight original mutation controls, full CI and all three final owner checks. Its clean tree is frozen. The encode-before-refusal mutant broke both faulting-codec refusal tests without a compilation error, and its full-gate mutation digest matches the separately retained isolated mutation. Fresh full independent audit remains required; no acceptance or landing is claimed.",
+      "summary": "Candidate ab25cd1 passed the complete owner gate, all eight gate mutation controls, full CI and all three final owner checks. Its fresh Codex auditor has verified the exact full candidate, gate and authority and is executing the original requirements plus independent semantic probes. The earlier gate-hash citation was traced to a superseded instrument and corrected without changing source. No audit verdict, acceptance or landing is claimed.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Reconcile the final receipt hash citation against the frozen instrument, then commission the already-authorized fresh full audit over the entire unaccepted candidate and every original requirement and reliance.",
+      "next": "Consume the fresh auditor terminal report, requirement ledger and retained evidence; assess every original row and reliance before any acceptance or landing request.",
       "dependencies": [],
       "evidence": []
     },
@@ -713,10 +713,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "in-progress",
-      "summary": "The checker-owned import repair at 94bb7bb passed the clean mandatory Lean command, reaching all 29 tracked modules and discovering 24 predicates. The added-predicate/orphan control and omitted-classifier control then failed with the intended named diagnostics. Membership and permission proof-sensitivity controls also reached their targets; the missing permission dependency-verification receipt remains an explicit isolation limitation. The remaining definition controls, disabled-checker control, full final CI and independent audit are still required.",
+      "state": "review",
+      "summary": "Candidate 94bb7bb completed final cold owner CI. Removing permission fails the relevant inversion proof; removing membership fails earlier executable assertions before the mirror proofs are reached; disabling the checker triggers its missing-receipt assertion on the mandatory path. The original failure log remains recovered and retained. The final full-audit packet now carries the original requirements and amendments explicitly. Audit admission is pending; historical permission-test isolation and the unexecuted sortUndecided path remain named limits.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Complete the remaining original controls and final clean CI, preserve exact final input and receipt identities, then obtain a fresh full independent audit. Do not convert partial executed controls into final acceptance.",
+      "next": "Complete admission of the fresh full independent audit with the exact candidate, frozen original contract and distinct remaining operation allowances; require its own retained evidence for all original obligations before acceptance.",
       "dependencies": [
         "S-18"
       ],
@@ -742,9 +742,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The revised assessment distinguishes direct proof failures, dependency observations and structural statements, but still assigns some mutations to theorems that inspect unchanged fields. Examples include a refund mutation assigned to collection cleanup and an app-payload mutation assigned to membership preservation. These are source-derived challenges to the assessment, not executed mutants or false-theorem findings. The full original eight-finding disposition remains owed.",
+      "summary": "The correction now explicitly withdraws unfolding a definition as sufficient grounds for a mutation kill and supplies a revised map with claimed per-row grounds. The author has returned dispositions for all eight original findings and retains a nonempty open set. These are static assessment claims awaiting the quality owner’s full review, not executed mutation coverage or an authorized execution campaign.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Correct the causal mapping method across the full assessment and retain genuine OPEN obligations. A theorem unfolding a definition is not by itself evidence that the chosen mutation breaks its proof. No execution campaign is authorized by the proposed cost total.",
+      "next": "Review the entire revised assessment and all eight dispositions, including actual causal grounds and cost claims; return a coherent accepted assessment or specific remaining gaps. No new execution or Phase 2 is authorized.",
       "dependencies": [
         "S-18"
       ],
@@ -988,7 +988,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Reports remain local artifacts and journals. Kelgroups has produced a proper final owner handback, which its epic is consuming for audit. The quality owner has real waiting processes, but their script detects handback or death and misses a quiet stopped worker; this specific supervision gap is routed for recovery and a tested stale-event return. A live waiting process alone does not prove the required event can wake its owner.",
+      "summary": "Worker reports remain local artifacts and journals. The quietly stopped Lean owner resumed and delivered its final validation packet after the supervision gap was identified. The static assessment’s correction delivery was also repaired by using its actual file path, followed by the child’s own acknowledgment. Audit admission and handback still require active parent supervision; a prior returned wait is not a continuing monitor.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Maintain actual returning waits through full validation and audit handback, consume existing results before taking new cursors, and require explicit resumed and terminal states. No operator Enter presses or composer reports.",
       "dependencies": [],
@@ -1009,7 +1009,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Three assurance/tooling slices have landed. Kelgroups has now completed its full funded validation after instrument repairs; all failed attempts remain counted. Lean has four funded checks remaining after restoring a missed run to its ledger. Neither clean gates nor exhausted budgets constitute acceptance; final independent reviews remain required.",
+      "summary": "Three assurance/tooling slices have landed. Both active implementation candidates have completed their funded owner validation, and failed attempts remain counted. The Lean audit packet was corrected to preserve the original contract and to distinguish its fresh allowance from cumulative history. Owner validation, independent acceptance and landing remain separate states.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Require a concrete instrument preflight and preserve exact executed inputs, failed receipts and limitations. Keep author, supervisor and auditor contributions distinct.",
       "dependencies": [],
