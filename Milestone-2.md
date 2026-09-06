@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T13:58:00.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T14:14:00.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The public simulator gym is current at PR94 head. Future model evolution is not a blocker: landing waits on accepted and landed #92, exact combined mandatory CI and a fresh full simulator audit. #92 submission 1 is frozen at 580e3d5 after eight attributed controls and its sealed two-inspector sequence is starting. #90 D1 passed all 11 rows; final A4 is the only remaining unit. Kelgroups S30-2B stopped before candidate inspection on another commissioning gap, so the byte-identical candidate remains unjudged; the shared packet sealer is landed and its runtime-tool follow-up is in progress. #76 remains parked on #92 and S3 semantic completeness remains open. No production coordinator, browser or CLI release is accepted.
+#90 is accepted at exact candidate e2ea8b8 after D1 closed all 11 rows and final A4 passed all eight CI stages; publication, remote CI and guarded squash landing are active. #92 candidate 580e3d5 completed eight author controls, but replacement inspector I1R stopped before candidate inspection because the sealed inventory omitted the completed dispatch-preflight receipt and current row ledger; I2 remains in flight and no fourth launch exists. PR94 remains the live public simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit, never hypothetical future model change. Kelgroups S30-2C is authorized once under the shipped packet and runtime-tool preflight; the byte-identical bdeba37a candidate remains unjudged. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -120,13 +120,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no code defect has been demonstrated. S30-2B stopped at 0/4 and launch 1/1 because its bespoke READY packet had no generated iterable manifest and the auditor chose unavailable python3. Six rows and CTRL-1 remain unverified; three successive campaigns ended on commissioning artifacts before semantic inspection.
+**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2B stopped at 0/4 on commissioning artifacts. One final S30-2C evidence successor is authorized at 0/4 with one launch, zero submissions and zero repairs, using the shipped audit-packet and runtime-tool preflight rather than another local prose receipt.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Do not repeat the same launch. Re-cut any successor only after the shared audit-packet sealer and explicit packet-runtime command policy are both landed and exercised on the retained failed packet. Then run the four exact attributable controls once, or carry the six rows as explicit debt.
+**Next:** Freeze S30-2C only after declaring every mandatory tool, verify and preflight it from the exact target-pane environment, then run the four ordered attributable controls once. A commissioning block, command failure or candidate finding is terminal; a PASS goes to one ticket-owner adjudication.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [Accepted S30-1 candidate — draft PR35](https://github.com/paolino/kelgroups/pull/35)
 
@@ -327,13 +327,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. First D2 implementation slice, ticket #90 under #67. It does not close integrated D2/D3 or the wider escrow story. [Reactivegas #90](https://github.com/paolino/reactivegas/issues/90), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67).
 
-**Now — in-progress:** #90 submission 2 is frozen at e2ea8b8. The sole fresh Astra/high D1 audit passed all 11 rows: R90-01/02/03 and O90-RAW-I2 are closed, the full gate passed in 207.654 seconds, 45 conformance cases and four mutation controls passed, and both raw logs were reviewed through lossless reconstruction. Shared spend is 13/14; final author-side A4 is the only remaining unit.
+**Now — in-progress:** #90 exact candidate e2ea8b8, tree 0f40463d, is accepted. Fresh Astra/high D1 closed all 11 blocking rows, and final A4 passed all eight CI stages with 49 examples and zero failures on unchanged bytes. Shared execution is closed at 14/14. The accepted branch is now publishing for exact-head remote CI and guarded squash landing.
 
 **Acceptance:** One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Verify the D1 handback once, execute final A4 on exactly e2ea8b8, then prepare the draft PR and remote CI under the existing authority. No new audit launch or repair is funded.
+**Next:** Open the draft PR, require successful remote CI on e2ea8b8, verify head/tree/base/mergeability/closing references immediately before merge, then guarded-squash it with landed tree byte-identical to 0f40463d. No deployment follows.
 
 **Evidence:** No completion evidence claimed.
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #92 submission 1 is frozen at commit 580e3d5, tree 3c40cdd7. A qualified native Lake evaluator replaces the failed interpreter route. Eight author controls completed with the required polarity: product GREEN covers dotted default, explicit inline and next-line root declarations; omission, missing-receipt, invalid-import, theorem-inventory and B-minus-S controls all produced their exact named failures. Spend is 14/24 total and 14/20 author. I1 is sealed under the shared audit-packet mechanism and the two-inspector sequence is starting.
+**Now — in-progress:** #92 submission 1 is frozen at commit 580e3d5, tree 3c40cdd7 after a qualified native Lake evaluator and eight attributed controls. The first launch was invalidated by a reproducible skills change. I1R and I2 then STARTed from target-pane-verified b26bd749 packets. I1R stopped at 0/1 before candidate inspection because the sealed inventory omitted the completed dispatch-preflight receipt and current campaign row-ledger bindings. I2 remains in flight; candidate acceptance is not established.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Run I1 and I2 from separately sealed canonical ordinals, collect both reports mechanically, adjudicate once, then use only the already-bound conditional repair/delta or final path. Land only an accepted exact candidate.
+**Next:** Let I2 reach its terminal result, collect the blind pair once, and return the exact union. No fourth launch is authorized. Any successor must first fix the general required-role completeness gap in the shared packet mechanism; land only an accepted exact candidate.
 
 **Evidence:** No completion evidence claimed.
 
@@ -672,15 +672,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Factory repair 3bd353c1 is published and reloaded by all three immediate supervisors. New audit packets freeze declared inputs first, derive hashes mechanically, use one strict canonical counter snapshot, seal READY last, and become NOT-READY after any bound content or filesystem-identity change. It caught incorrect #92 dispatch arithmetic before I1. Its declared-inventory limit remains real: Kelgroups S30-2B still exposed an undeclared discretionary python3 dependency, and a follow-up repair is in progress to distinguish packet-required tools from auditor convenience tools.
+**Now — standing:** Factory repairs 3bd353c1 and b26bd749 are published. Audit packets now freeze declared inputs and canonical counters, seal READY last, invalidate on later byte or filesystem-identity change, declare mandatory tools and resolve them from the target pane before START; bounded unavailable convenience tools can adapt inside the same seat. The new mechanism rejected the stale #92 tool contract and admitted its replacement, then I1R exposed the remaining declared-inventory limit by finding two required commissioning roles omitted from an internally consistent packet.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Land and test the runtime-command policy follow-up. Mandatory commands and tools must be declared and preflighted before START; absent discretionary helpers must be replaced inside the same seat when a bounded available alternative exists, without charging a candidate execution or inventing a commissioning block.
+**Next:** Make commissioning-required packet roles machine-checkable without a universal filename allowlist, with missing and duplicate role controls. Retain the distinction: a sealed packet proves declared consistency, while role completeness still needs an explicit contract.
 
-**Evidence:** [Frozen CI execution-unit rule](https://github.com/paolino/llm-settings/commit/e5017ee), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8)
+**Evidence:** [Sealed audit packets](https://github.com/paolino/llm-settings/commit/3bd353c1), [Runtime-tool preflight and adaptation](https://github.com/paolino/llm-settings/commit/b26bd749)
 
 ### S-32
 
@@ -704,13 +704,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The public PR94 gym remains current while mandatory CI truthfully remains red. The map records #92 submission 1 and sealed audits, #90 D1 PASS with final A4 next, #76 parked on #92, terminal S3 semantic gaps, Kelgroups commissioning debt, and factory repair 3bd353c1 plus its runtime-tool follow-up. C1 precedes #68/#69; Voci remains M3.
+**Now — standing:** The public PR94 gym remains current while mandatory CI truthfully remains red. This map records #90 accepted and publishing, #92 I1R contract-blocked with I2 in flight, #76 parked on #92, terminal S3 semantic gaps, the authorized Kelgroups S30-2C successor, and both published factory packet repairs. C1 precedes #68/#69; Voci remains M3.
 
 **Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish #92 acceptance and exact landing, then rerun PR94 mandatory CI on the combined head and perform its fresh full audit. Publish this Gantt after each material audit, acceptance or landing transition.
+**Next:** Land #90 after exact remote checks. Resolve #92 from its terminal audit union without inventing a fourth launch, then land an accepted exact candidate before rebasing and fully auditing PR94. Republish after each material transition.
 
 **Evidence:** No completion evidence claimed.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `94910c90cca50436eb5e8c0c929d818a6c886ed0ba4aa9232e8290b609654940`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `ee455edf648cf89ef2de1b8235bc541f98615d7439bec7eea9b3a7d2f792e1d0`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
