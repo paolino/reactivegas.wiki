@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T04:37:03.492Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T04:57:38.046Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The Lean correspondence auditor is preparing the full command sheet; the separate mutation-planning assessment returned a partial handoff and a fresh bounded static repair has been authorized. The third kelgroups vote-contract revision remains unaccepted because its extraction controls and public-interface evidence are incomplete. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
+The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Quality work continues after a source-parser hang was recovered. The correspondence audit is held for revalidation after an owner-caused model switch was restored. The fifth kelgroups vote-contract revision has concrete script defects; bounded synthetic preparation checks are authorized, not product implementation. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey is unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -124,7 +124,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete and independently assess the vote contract before implementation. Revision 3 now accounts for all fourteen behavioral control reruns, but its header/text extraction and output-copy controls do not establish source completeness; required drift directions also need full independent coverage. The epic owns correction or an exact prerequisite request; demo #33 and release #34 remain planned dependencies.
+**Next:** Repair and exercise the actual vote-contract checking script on bounded synthetic fixtures, then return corrected operation counts and any exact compiler prerequisite. Revision 5 is unaccepted: its one-sided join cannot detect a deleted mapping, and several input failures can bypass its status flag. Demo and release remain planned.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** Candidate94bb7bb passed owner cold CI. The independent planning build succeeded; the first inventory elaboration failed on an auditor-script keyword collision and remains charged. The one authorized repair succeeded, emitting 3478 distinct owned declarations and 24 predicate candidates with no undecided result-sort records. This is metadata for planning, not a validated classifier, correspondence verdict or completion denominator. Full audit START remains conditional on the complete command sheet fitting the remaining allowance.
+**Now — review:** Candidate passed owner cold CI. The successful independent inventory remains planning metadata only. A supervisor accidentally switched the active auditor model; the original model has been restored in the same session. Launch arguments did not reveal the switch. No audit verdict is accepted, and full execution remains held until the auditor independently revalidates its late preparation, actual operations and complete budget fit.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** The same auditor continues static preparation of the full command sheet, with live model-response waits observed between completed instrument writes. Execute the original full audit under existing authority only if the full sheet fits; otherwise return a concrete gap without narrowing.
+**Next:** Complete the existing full revalidation and audit under its original scope; return a precise gap if fit fails. No new seat, budget reset or inherited acceptance.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The parent corrected its erroneous duplicate-identity reduction and returned a partial assessment with 94 rows still unreviewed and an undefined cost model. The desk also challenged a proposed donation mutant: removing a comune-only credit does not falsify the theorem about non-comune balances, although its old proof script may be sensitive to that change. A fresh runtime-only planning repair and full independent static review are authorized; no compiler runs, product edits or coverage-phase execution are granted.
+**Now — review:** The parent corrected its erroneous duplicate-identity reduction and returned a partial assessment with 94 rows still unreviewed and an undefined cost model. The desk also challenged a proposed donation mutant: removing a comune-only credit does not falsify the theorem about non-comune balances, although its old proof script may be sensitive to that change. A fresh runtime-only planning repair and full independent static review are authorized; no compiler runs, product edits or coverage-phase execution are granted. The fresh author’s mechanical source parser then hung in an empty loop; only that command was stopped, preserving the worker and input evidence. Its clock and execution-fence overclaims were corrected in its own dated record.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** The quality owner commissions the bounded fresh repair and full static review, preserving the complete Phase 1 mandate, correct identities and measured-cost requirement. If existing receipts cannot support a required cost measurement, return a precise frozen measurement request before execution. Later coverage phases remain required and unauthorized.
+**Next:** Continue the full static assessment with bounded source-reading helpers, then a fresh full independent static review. Mechanical token searches remain review aids. No project execution or mutation-coverage phase is authorized.
 
 **Evidence:** No completion evidence claimed.
 
@@ -620,13 +620,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Reports remain durable local files. The kelgroups owner missed a completed planning handback because its watcher targeted the previous child journal; it reports adopting per-child cursors. A pointer timeout again coexisted with a durable acknowledgement. These operational receipts do not establish a general tooling repair; the desk still checks existing handbacks and actual live processes.
+**Now — standing:** Durable local reporting remains the protocol, but supervision is not generally repaired. A positional keystroke switched an auditor’s active model; same-session restoration succeeded and revalidation is pending. A separate source parser hung for over ten minutes and was stopped without killing its worker. Missed handbacks and scrollback matching remain concrete operational defects.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Supervise through acceptance or a concrete blocker; include pending approvals and quiet stops in operational checks. Never inject worker reports into the operator composer.
+**Next:** Verify the current prompt and resulting session state; consume completed handbacks before waiting, and distinguish a live command from useful progress. Never inject worker reports into the operator composer.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,13 +636,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** The Lean correspondence audit has spent one substantive planning build and two targeted elaborations, leaving eleven and seventy-eight in its existing ceiling. Its full plan must still fit. The separate S3 repair permits zero project execution and preserves historical spend. Kelgroups revision 3 proposes twenty-three owner builds and twenty-two auditor builds, but extraction/control prerequisites remain unestablished; proposed ceilings are not grants.
+**Now — standing:** Historical execution spend is retained. The correspondence audit’s last verified planning spend is one substantive and two targeted operations, pending its incident reconciliation. Static quality preparation grants no project execution. Kelgroups has a separate two-invocation maximum for synthetic script-plumbing preflight; product build ceilings remain proposals and require correction for a hidden extra scratch build.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Bind every new allowance to the full command-to-obligation sheet and preserve separate operation classes, historical attempts and actual assurance limits.
+**Next:** Preserve separate operation classes and historical attempts. Reconcile actual full command counts before execution; synthetic fixture results cannot establish real compiler compatibility or semantic completeness.
 
 **Evidence:** No completion evidence claimed.
 
@@ -652,13 +652,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 04:29 UTC recovery checkpoint verified 3312 selected files, including the corrected theorem-identity assessment, vote-contract revisions, sealed kelgroups audit and compressed planning inventory with a verified raw-byte round trip. The newer static-repair commission and third vote-contract assessment await the next selected checkpoint. This is not a full-host backup.
+**Now — standing:** The 04:44 UTC recovery checkpoint verified 3383 selected files with a fresh remote archive and byte checks. It includes the new static-repair commission, prior sealed audits and compressed planning inventory. It predates the model incident, parser recovery and fifth vote-contract assessment. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Capture the current vote-contract revisions, declaration-identity correction, live audit preparation and updated owner fragments in the next verified selected checkpoint; preserve failed evidence and prior versions.
+**Next:** Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `ac06ad91dc801e60ecbff153ad111f4aee09343c30b6725c1b6a7adf4181a638`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a6518536c4f77ecccf82dd7fa24582c43810e249bc805f4804ff807383a500ec`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
