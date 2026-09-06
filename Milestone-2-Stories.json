@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T02:07:00.866Z",
+  "updatedAt": "2026-09-06T02:26:40.036Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Lean correspondence validation has resumed: the membership mutation fails at the required helper proofs and its clean positive passes. The permission negative instead hit an import setup failure; one bounded retry is authorized and the failure remains counted. Kelgroups has frozen its revised validation gate for the current candidate. The statement assessment still needs correct individual-sensitivity accounting. Simulator geometry awaits the operator choice.",
+  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Both active validation lanes found defects in their test instruments. Bounded repairs retain the complete acceptance sequence and spent attempts. Lean membership and permission mutation checks reached their intended proof failures, with a missing dependency-verification receipt explicitly limiting the latter. The statement assessment still contains unsupported mutation assignments. Simulator geometry awaits the operator choice.",
   "groups": [
     {
       "id": "outcome",
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "in-progress",
-      "summary": "Candidate ab25cd1 retains the refusal-order repair and protected registration for the test worker spawned during use, and removes unused bindings introduced by that test repair. Its owner reports a successful narrow typecheck; full validation is still outstanding. The ticket owner has frozen the revised full gate and instructed execution. Earlier e1f34a2 matched-test RED/GREEN receipts remain evidence at that identity, not acceptance of the later repair or proof of live-worker cancellation cleanup.",
+      "summary": "At candidate ab25cd1 the full gate returned failure because its encode-before-refusal mutation referenced payloadText outside its scope. The unchanged candidate tests and separate full CI leg passed; the mutation did not reach its intended refusal property, so it is inconclusive. The ticket owner is repairing the gate and must demonstrate that mutation before repeating full validation. No candidate acceptance or landing.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Complete the instructed full validation, preserve exact mutation inputs and receipt scope, and commission the already-authorized fresh full independent audit over the entire unaccepted candidate.",
+      "next": "Complete the corrected isolated mutation, then the entire re-frozen gate and final validation, followed by a fresh full independent audit over the entire unaccepted candidate. Preserve exact mutant source and all failed attempts.",
       "dependencies": [],
       "evidence": []
     },
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The final command binding was delivered and execution resumed on b667648. The census retry reports success, and the membership mutation triad records compile success, the intended helper-proof failures, and a clean positive. The permission mutant compiled, but its negative check failed at an import before reaching the intended proof; its clean positive passed. This is a counted setup failure. One additional targeted retry has been explicitly allocated within the existing hard ceiling, using preserved mutant bytes and a complete clean dependency overlay.",
+      "summary": "Membership and permission mutation controls reached the intended proof failures. The permission dependency-verification receipt is missing, so its single-variable isolation remains unestablished. After fixing generated-source substitution, the full checker now rejects two tracked modules outside its import scope: CorpusGate and TraceTests. This is a reached coverage assertion, not complete discovery. A bounded repair must bring those modules into the checker without weakening scope or importing tests into production; full validation and independent audit remain outstanding.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Finish the permission negative retry at its actual proof target, complete every remaining original control and final clean CI, then obtain fresh full independent audit. No missing-module error counts as a semantic kill; the unexpected-sort census error path remains source-verified only.",
+      "next": "Complete the checker-owned import/build repair, then the complete original validation and mutation sequence on the final candidate. Preserve the real reach-gap failure, source/test separation, current budgets and fresh full audit requirements.",
       "dependencies": [
         "S-18"
       ],
@@ -742,9 +742,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "All 158 authored identities remain represented and the missing six-condition pledge statement mapping is repaired. The revised operation map still predicts failure of inline decomposition lemmas from changes to transition arms they do not consume. It also assigns a majority mutant to an even-count theorem whose statement remains true under that change. These are bounded source counterexamples to the assessment, not executed mutants or theorem refutations.",
+      "summary": "The revised assessment distinguishes direct proof failures, dependency observations and structural statements, but still assigns some mutations to theorems that inspect unchanged fields. Examples include a refund mutation assigned to collection cleanup and an app-payload mutation assigned to membership preservation. These are source-derived challenges to the assessment, not executed mutants or false-theorem findings. The full original eight-finding disposition remains owed.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Distinguish individual sensitivity, upstream build failure and structurally unaffected statements throughout the operation map. Keep genuine OPEN rows and complete parent disposition of all eight original static findings. No Phase2 or additional audit is automatically commissioned.",
+      "next": "Correct the causal mapping method across the full assessment and retain genuine OPEN obligations. A theorem unfolding a definition is not by itself evidence that the chosen mutation breaks its proof. No execution campaign is authorized by the proposed cost total.",
       "dependencies": [
         "S-18"
       ],
@@ -988,9 +988,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Worker reports remain local inbox and own-journal artifacts. A quality monitor omitted binding-ready tags and never returned on handback. Its replacement was tested against real tags and then returned on a real binding handback; the parent consumed it, corrected the author's mistaken stop and released execution. This is evidence of that wake mechanism, not a guarantee of perpetual supervision.",
+      "summary": "Worker reporting remains local artifacts and own journals. The quality replacement wait returned on two actual handbacks; subsequent unjustified stops still needed owner intervention. The kelgroups epic has acknowledged the completed failed gate and resumed its ticket through the full bounded sequence. Waits must consume existing returns before selecting a new cursor.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Maintain actual returning event waits through validation and audit completion, consuming existing handbacks before selecting a new cursor. Keep terminal reporting local and preserve capacity handoffs.",
+      "next": "Supervise through actual terminal, blocked and capacity handbacks; require owner acknowledgements and live returning waits. Never send worker reports to the operator composer.",
       "dependencies": [],
       "evidence": []
     },
@@ -1009,9 +1009,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Three assurance/tooling slices have landed. Reviews continue to find real defects and unsupported evidence claims, with every failed attempt retained. The desk corrected its own acquisition-window claim after checking the enclosing bracket masking context; it also found that an alleged live-worker cleanup witness actually failed after both completion joins.",
+      "summary": "Three assurance/tooling slices have landed. The latest expensive failures came from the test instruments: an out-of-scope mutation variable and a failed generated-source substitution. Both attempts remain counted. The revised grants name the complete required operations rather than dropping checks to fit the old ceilings.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Record corrections against the exact source and execution identities. Preserve required behavior and honest limits without spending builds merely to defend explanatory prose.",
+      "next": "Require a concrete instrument preflight and preserve exact executed inputs, failed receipts and limitations. Keep author, supervisor and auditor contributions distinct.",
       "dependencies": [],
       "evidence": []
     },
@@ -1030,9 +1030,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The simulator owner has replaced its stale resume fragment and marked old aliases historical; the Haskell owner has refreshed its terminal exporter and substrate-wait record. The kelgroups owner has refreshed its candidate and corrected the distinction between the initial audit and the terminal R1 audit. The desk is replacing stale aggregate resume destinations and session instructions from these owner-authored records. Selected snapshots retain evidence at their stated scope, not a full-host backup.",
+      "summary": "The refreshed selected recovery snapshot was published and its remote archive verified across 2541 files. Actual aggregate resume destinations now contain owner-authored current fragments, replacing stale aliases; old records remain historical. Subsequent validation and assessment changes are being included in the next selected snapshot. This is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Publish and verify the refreshed selected snapshot and exact aggregate destinations. Reconcile subsequent in-flight phase changes with the live journals before any resurrection; never restart terminal audit contexts.",
+      "next": "Reconcile in-flight candidate, authority and journal changes before resurrection. Never resume a terminal audit context or treat an old fragment as a new execution grant.",
       "dependencies": [],
       "evidence": []
     },
@@ -1051,9 +1051,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The full milestone plan and 34-story mapping remain intact. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. Kelgroups and Lean correspondence now carry concrete pre-validation corrections; no new candidate is accepted or landed.",
+      "summary": "The full milestone plan and 34-story mapping remain intact. All 16 currently open milestone issues have an explicit story mapping. C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. Independent Lean and kelgroups work continues under bounded full-scope repair instructions; no new candidate is accepted or landed.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
-      "next": "Publish this reconciled register and retain the exact evidence, authority, handbacks and remaining decisions in the recovery snapshot. Continue through immediate owners.",
+      "next": "Publish and verify this reconciled register and its dependency-stage Gantt, then capture current owner evidence and remaining decisions in the selected recovery snapshot.",
       "dependencies": [],
       "evidence": []
     },
