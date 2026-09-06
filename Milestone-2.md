@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T09:41:38.422Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T09:51:09.400Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The first Haskell money-custody slice has passed baseline CI and frozen its implementation mandate. S4 is landed, but its checker rejects legitimate simulator driver roots; repair #92 now owns that integration blocker. Simulator gate-v17 passed, while final CI and independent acceptance remain pending. S3 instruments are under blind inspection and kelgroups voting remains in its adjudicated repair. The production coordinator, browser and CLI are not delivered.
+Implementation is now active for the first four Haskell money-custody arms and the checker repair blocking final simulator CI. The missing vote-to-economic-effect Lean wire is separately commissioned as #76; its landing remains sequenced after the simulator and pledge changes. S3 instruments remain under blind inspection and kelgroups voting is in repair. No production coordinator, browser or CLI release is accepted.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -31,7 +31,7 @@ gantt
     S-05 Separate proposing from assent [ready] :S-05, 2025-01-07, 1d
     S-06 Control a pending pledge [planned] :S-06, 2025-01-08, 1d
     S-07 Keep every pledged amount solvent [blocked] :crit, S-07, 2025-01-11, 1d
-    S-08 Make assenso an actual group decision [planned] :S-08, 2025-01-01, 1d
+    S-08 Make assenso an actual group decision [in-progress] :active, S-08, 2025-01-01, 1d
     S-09 Bind assent to its exact economic effect [planned] :S-09, 2025-01-01, 1d
     S-10 Close cancellation and return held funds [planned] :S-10, 2025-01-02, 1d
     S-11 Recompute other questions on departure [planned] :S-11, 2025-01-03, 1d
@@ -169,7 +169,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-05 Separate proposing from assent](#s-05) | product | Ticketed — [Reactivegas #68](https://github.com/paolino/reactivegas/issues/68) | ready | Proposer-assent ticket owner |
 | [S-06 Control a pending pledge](#s-06) | product | Ticketed — [Reactivegas #69](https://github.com/paolino/reactivegas/issues/69) | planned | Milestone owner until commissioning |
 | [S-07 Keep every pledged amount solvent](#s-07) | product | Ticketed — [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Haskell delivery owner |
-| [S-08 Make assenso an actual group decision](#s-08) | product | Ticketed — [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | planned | Milestone owner until commissioning |
+| [S-08 Make assenso an actual group decision](#s-08) | product | Ticketed — [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | in-progress | Milestone owner until commissioning |
 | [S-09 Bind assent to its exact economic effect](#s-09) | product | Ticketed — [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | planned | Future composition ticket owner |
 | [S-10 Close cancellation and return held funds](#s-10) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81), [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | planned | Milestone owner until commissioning |
 | [S-11 Recompute other questions on departure](#s-11) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81) | planned | Future lifecycle ticket owner |
@@ -231,13 +231,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. #76 explicitly carries unfinished runtime work beyond closed #54; it is not a duplicate or an open product ruling about unilateral grants. [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76).
 
-**Now — planned:** Vote-derived grants and denials are already ruled. The runtime connection from closure evidence to economic authorisation is missing. Current examples can appear successful while a responsabile acts alone. Historical composition theorem #54 does not supply this executable connection.
+**Now — in-progress:** The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The standalone owner has STARTed; no implementation candidate or acceptance exists. The historical classifier does not provide this runtime connection.
 
 **Acceptance:** Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Commission the executable composition without reopening the settled requirement.
+**Next:** Implement and independently inspect the two-consumer contract; land after #92/C1/#68/#69 with final-base revalidation. Do not feed unaccepted semantics into the running simulator or Haskell lanes.
 
 **Evidence:** [Reactivegas #54](https://github.com/paolino/reactivegas/issues/54)
 
@@ -327,7 +327,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. First D2 implementation slice, ticket #90 under #67. It does not close integrated D2/D3 or the wider escrow story. [Reactivegas #90](https://github.com/paolino/reactivegas/issues/90), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67).
 
-**Now — in-progress:** The budget preflight exposed an impossible nested-stage counting rule. That rule is now corrected prospectively without weakening CI or raising the ten-attempt ceiling. Baseline full CI passed and the four-arm implementation mandate and gate are frozen. No accepted implementation candidate yet.
+**Now — in-progress:** The four-arm core implementer has STARTed after baseline full CI passed and its mandate/gate were frozen. The impossible nested-stage budget rule was corrected prospectively without weakening CI or raising the ten-attempt ceiling. No implementation candidate has been accepted.
 
 **Acceptance:** One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.
 
@@ -485,7 +485,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. #92 is commissioned under a separate ten-attempt campaign; implementation dispatch is pending confirmation.
+**Now — in-progress:** The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. The #92 implementer has STARTed against the exact quality and C1 bases; S3 inspections continue independently.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
@@ -688,7 +688,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** Selected recovery publication at 09:05 UTC captured 10182 files, including the first core commission and Voci M3 ruling. Later events are pending the next selected checkpoint. The last full remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.
+**Now — standing:** The 09:44 UTC selected recovery publication captured 10204 files, including current desk and selected owner control records and the updated wiki. Later events await the next checkpoint. The last complete remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `01fdcb3edd2e6d5deb86ad724760d03462d2f6787b0b4e4b6be4472ada923fe2`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `fdf5ea9c52bee8581b30b8f6ca23c01cb57cf857efcb2fba64cc98ebac8a9e06`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

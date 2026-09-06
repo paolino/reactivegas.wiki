@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T09:41:38.422Z",
+  "updatedAt": "2026-09-06T09:51:09.400Z",
   "operationalState": "running",
-  "summary": "The first Haskell money-custody slice has passed baseline CI and frozen its implementation mandate. S4 is landed, but its checker rejects legitimate simulator driver roots; repair #92 now owns that integration blocker. Simulator gate-v17 passed, while final CI and independent acceptance remain pending. S3 instruments are under blind inspection and kelgroups voting remains in its adjudicated repair. The production coordinator, browser and CLI are not delivered.",
+  "summary": "Implementation is now active for the first four Haskell money-custody arms and the checker repair blocking final simulator CI. The missing vote-to-economic-effect Lean wire is separately commissioned as #76; its landing remains sequenced after the simulator and pledge changes. S3 instruments remain under blind inspection and kelgroups voting is in repair. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -363,10 +363,10 @@
         "note": "#76 explicitly carries unfinished runtime work beyond closed #54; it is not a duplicate or an open product ruling about unilateral grants."
       },
       "owner": "Milestone owner until commissioning",
-      "state": "planned",
-      "summary": "Vote-derived grants and denials are already ruled. The runtime connection from closure evidence to economic authorisation is missing. Current examples can appear successful while a responsabile acts alone. Historical composition theorem #54 does not supply this executable connection.",
+      "state": "in-progress",
+      "summary": "The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The standalone owner has STARTed; no implementation candidate or acceptance exists. The historical classifier does not provide this runtime connection.",
       "acceptance": "Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.",
-      "next": "Commission the executable composition without reopening the settled requirement.",
+      "next": "Implement and independently inspect the two-consumer contract; land after #92/C1/#68/#69 with final-base revalidation. Do not feed unaccepted semantics into the running simulator or Haskell lanes.",
       "dependencies": [],
       "evidence": [
         {
@@ -1080,7 +1080,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Selected recovery publication at 09:05 UTC captured 10182 files, including the first core commission and Voci M3 ruling. Later events are pending the next selected checkpoint. The last full remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.",
+      "summary": "The 09:44 UTC selected recovery publication captured 10204 files, including current desk and selected owner control records and the updated wiki. Later events await the next checkpoint. The last complete remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.",
       "dependencies": [],
@@ -1159,7 +1159,7 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "The budget preflight exposed an impossible nested-stage counting rule. That rule is now corrected prospectively without weakening CI or raising the ten-attempt ceiling. Baseline full CI passed and the four-arm implementation mandate and gate are frozen. No accepted implementation candidate yet.",
+      "summary": "The four-arm core implementer has STARTed after baseline full CI passed and its mandate/gate were frozen. The impossible nested-stage budget rule was corrected prospectively without weakening CI or raising the ten-attempt ceiling. No implementation candidate has been accepted.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
       "next": "Execute the four-arm implementation, direct and partial-replay checks, then two blind inspections and at most one adjudicated repair within the shared budget.",
       "dependencies": [],
@@ -1189,7 +1189,7 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. #92 is commissioned under a separate ten-attempt campaign; implementation dispatch is pending confirmation.",
+      "summary": "The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. The #92 implementer has STARTed against the exact quality and C1 bases; S3 inspections continue independently.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
       "next": "Execute the bounded repair, independently inspect it, and establish both quality-only and exact combined-candidate evidence before merge authorization.",
       "dependencies": [
