@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T08:53:23.457Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T08:58:03.751Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.
 
@@ -56,7 +56,7 @@ gantt
     S-34 Keep crowded purchase views usable [in-progress] :active, S-34, 2025-01-01, 1d
     section F. Design truth and product scope
     S-28 Read the current model truthfully [review] :S-28, 2025-01-06, 1d
-    S-29 Decide legacy feature inclusion explicitly [decision] :crit, S-29, 2025-01-01, 1d
+    S-29 Decide legacy feature inclusion explicitly [delivered] :done, S-29, 2025-01-01, 1d
     section G. Supervision and recoverable delivery
     S-30 Receive reports without pressing Enter [standing] :milestone, S-30, 2025-01-01, 0d
     S-31 Account honestly for delivery effort [standing] :milestone, S-31, 2025-01-01, 0d
@@ -589,7 +589,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
 | [S-28 Read the current model truthfully](#s-28) | enabler | Ticketed — [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71) | review | Design-record ticket owner |
-| [S-29 Decide legacy feature inclusion explicitly](#s-29) | product | Decision — [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71), [Reactivegas #72](https://github.com/paolino/reactivegas/issues/72) | decision | Operator |
+| [S-29 Decide legacy feature inclusion explicitly](#s-29) | operation | Ticketed — [M3 follow-up #91](https://github.com/paolino/reactivegas/issues/91), [M2 design record #71](https://github.com/paolino/reactivegas/issues/71) | delivered | Milestone owner / design-record owner |
 
 ### S-28
 
@@ -611,17 +611,17 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **As a user relying on legacy capabilities, I want omissions from the new product to be explicit decisions, so that an implementation non-goal cannot silently remove a requirement.**
 
-**Tracking:** Decision. Open scope decision, not a new ticket. Existing tickets retain the question; no inclusion or exclusion is chosen by this map. [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71), [Reactivegas #72](https://github.com/paolino/reactivegas/issues/72).
+**Tracking:** Ticketed. The M2 scope decision is settled. Feature delivery is tracked in M3 and is explicitly excluded from M2 completion. [M3 follow-up #91](https://github.com/paolino/reactivegas/issues/91), [M2 design record #71](https://github.com/paolino/reactivegas/issues/71).
 
-**Now — decision:** Voci product inclusion is open. The inherited six-step implementation non-goal is not a ruling excluding Voci from milestone 2. Multi-group via multiple instances and migration as follow-on work are separately explicit limits.
+**Now — delivered:** Operator ruling on 2026-09-06: Voci catalogue stays outside M2 and is retained for M3 as issue #91. This resolves the inclusion decision; it does not claim the Voci feature is implemented or remove any other M2 requirement.
 
 **Acceptance:** Record an explicit Voci inclusion/exclusion boundary and update the outcome, design and delivery mapping consistently without inventing implementation.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Recommend deciding the user-visible Voci boundary before final milestone acceptance.
+**Next:** Carry the dated M2 non-goal and M3 issue link into the final design record; implement Voci only under its later M3 mandate.
 
-**Evidence:** No completion evidence claimed.
+**Evidence:** [Voci filed in M3 as #91](https://github.com/paolino/reactivegas/issues/91)
 
 ## G. Supervision and recoverable delivery
 
@@ -700,6 +700,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `f1eb76855426e2b5ddb5b010414d18ff36869de867965e3e85229205cd95d2b5`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6b10388dd7b4366eb8d5b76f211b79a0830b0b4a944c8b94a23441794923553c`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

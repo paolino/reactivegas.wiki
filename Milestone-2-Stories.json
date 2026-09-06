@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:53:23.457Z",
+  "updatedAt": "2026-09-06T08:58:03.751Z",
   "operationalState": "running",
   "summary": "S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.",
   "groups": [
@@ -985,28 +985,33 @@
       "persona": "a user relying on legacy capabilities",
       "want": "omissions from the new product to be explicit decisions",
       "benefit": "an implementation non-goal cannot silently remove a requirement",
-      "kind": "product",
+      "kind": "operation",
       "tracking": {
-        "kind": "decision",
+        "kind": "ticketed",
         "tickets": [
           {
-            "label": "Reactivegas #71",
-            "url": "https://github.com/paolino/reactivegas/issues/71"
+            "label": "M3 follow-up #91",
+            "url": "https://github.com/paolino/reactivegas/issues/91"
           },
           {
-            "label": "Reactivegas #72",
-            "url": "https://github.com/paolino/reactivegas/issues/72"
+            "label": "M2 design record #71",
+            "url": "https://github.com/paolino/reactivegas/issues/71"
           }
         ],
-        "note": "Open scope decision, not a new ticket. Existing tickets retain the question; no inclusion or exclusion is chosen by this map."
+        "note": "The M2 scope decision is settled. Feature delivery is tracked in M3 and is explicitly excluded from M2 completion."
       },
-      "owner": "Operator",
-      "state": "decision",
-      "summary": "Voci product inclusion is open. The inherited six-step implementation non-goal is not a ruling excluding Voci from milestone 2. Multi-group via multiple instances and migration as follow-on work are separately explicit limits.",
+      "owner": "Milestone owner / design-record owner",
+      "state": "delivered",
+      "summary": "Operator ruling on 2026-09-06: Voci catalogue stays outside M2 and is retained for M3 as issue #91. This resolves the inclusion decision; it does not claim the Voci feature is implemented or remove any other M2 requirement.",
       "acceptance": "Record an explicit Voci inclusion/exclusion boundary and update the outcome, design and delivery mapping consistently without inventing implementation.",
-      "next": "Recommend deciding the user-visible Voci boundary before final milestone acceptance.",
+      "next": "Carry the dated M2 non-goal and M3 issue link into the final design record; implement Voci only under its later M3 mandate.",
       "dependencies": [],
-      "evidence": []
+      "evidence": [
+        {
+          "label": "Voci filed in M3 as #91",
+          "url": "https://github.com/paolino/reactivegas/issues/91"
+        }
+      ]
     },
     {
       "id": "S-30",
