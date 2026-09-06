@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T12:41:00.000Z",
+  "updatedAt": "2026-09-06T12:57:00.000Z",
   "operationalState": "running",
-  "summary": "The public simulator gym is current at PR94 head, but landing still waits on a concrete mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. The #92 successor exposed a Lean/Lake execution-host failure before evaluated-root reconciliation, S3 has completed its owner schedule and is under its final Grok audit, #90 has a committed candidate under two full inspections, and #76 has reached a public inversion-tightness boundary. Kelgroups S30-2 rejected submission 1 with two blocking findings and five named control gaps. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The public simulator gym is current at PR94 head, but landing waits on the concrete #92 mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. The #92 wrapper route failed before evaluated-root output and has been re-cut around a native Lake evaluator. S3 returned findings with its instruments repaired but semantic completeness still unmeasured. #90 is repairing three adjudicated custody findings, #76 is stopped on a proof-body obligation, and the Kelgroups S30-2 delta audit is live on its repaired candidate. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 submission 1 at b7cca4e is rejected after one actual-union adjudication: CTRL-1 proves the shipped generator never reaches the >1000 threshold branch, and SEMREC3-1 exposed a literal mandate sentence that contradicted the frozen ClosureRecord selector. Five semantic rows retain their specific missing controls. The outgoing Muse epic owner is transferring the lane to Opus; submission 2 has two launch attempts and the reserved two-execution delta only.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 submission 1 at b7cca4e was rejected. The ticket owner repaired its own contradictory mandate with GHC RecSel evidence, and the commit owner repaired the unreachable threshold generator in one file with a RED/GREEN pair, producing clean candidate bdeba37a. A fresh Astra/high delta inspector is live under the new hash-bound dispatch preflight; its gate was placed and proved runnable in the detached seat before launch. The five semantic evidence gaps remain explicit.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Complete the Opus handoff, repair the generator and the decision-site mandate wording once, then commission one hash-bound delta seat. Preserve every named row gap; a second commissioning block ends the chain.",
+      "next": "Consume the one S30-2 delta verdict. Accept only if the threshold-domain property survives a fresh different-magnitude challenge and every named semantic gap remains disclosed; a commissioning block has one corrected redispatch at most.",
       "dependencies": [],
       "evidence": [
         {
@@ -368,9 +368,9 @@
       },
       "owner": "Milestone owner until commissioning",
       "state": "in-progress",
-      "summary": "The #76 Sol continuation preserved genuine producer-derived authorization and built the public checker, but its full CI stopped at Reactivegas.step_backdonate_inv: the current public theorem conclusion does not satisfy the mandatory converse/tightness normal form. The desk authorized one semantics-preserving backdonate branch and public inversion normalization plus one exact A16 full CI. Ceilings are 24/16 with historical spend 10/10; no submission exists. This is a public-interface proof-shape finding, not an independently established economic counterexample.",
+      "summary": "The #76 Sol continuation preserved genuine producer-derived authorization and built all 22 composition assertions. A16 then failed in the arbitrary-state equivalence proof body, leaving an Option.bind/demand goal unresolved. Spend is 11/24 shared and 11/16 author; no submission exists. The failure is an unclosed proof obligation, not an independently established economic counterexample.",
       "acceptance": "Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.",
-      "next": "Run the single A16 full CI attempt with compiled arbitrary-state equivalence to the prior branch. If green, use the retained provenance build and proceed to hash-bound blind inspection; stop at the first failure without retry.",
+      "next": "Finish the read-only proof diagnosis before authorizing more execution. If one proof-body-only repair is sufficient without changing the theorem, semantics or checker, cost that exact command; otherwise re-cut explicitly. Preserve A06, final, initial-inspection and delta units.",
       "dependencies": [],
       "evidence": [
         {
@@ -781,9 +781,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The Codex Astra S3 successor completed S1-S7 and all nine comparison stages exactly once; just ci passed and cumulative spend is 21/22 with one Grok audit reserved. The B mutant was correctly classified OTHER-SPAN-RED instead of being laundered into a kill. A fresh full-subject Grok 4.6 audit is running on a read-only 5234-entry packet; S3 remains unaccepted.",
+      "summary": "The Codex Astra S3 successor completed its full owner schedule and a fresh Grok 4.6 audit returned findings, cumulative 21/22 with the product audit unit unspent. Seven repaired instrument requirements now hold, including a real wrong-span classifier and comparator controls. The audit also found setupAndRestoreIncluded is tautological. The larger semantic rows remain open: 127 atoms, 561 ownership relations, one executed historical mutation, source rather than compiled census, and helper recipes that are not elaborated witnesses.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Consume the single terminal Grok verdict. Accept or return its concrete findings without another owner command or inherited PASS; keep #66 open until every remaining slice is landed.",
+      "next": "Owner #66 must adjudicate the terminal report as a semantic-completeness remainder rather than another instrument patch loop. Keep S3 unaccepted and #66 open; define an executable bounded successor only if those semantic denominators can be measured.",
       "dependencies": [
         "S-18"
       ],
@@ -1074,6 +1074,10 @@
         {
           "label": "Bound audit launch retries",
           "url": "https://github.com/paolino/llm-settings/commit/4981cd8"
+        },
+        {
+          "label": "Bound audit launch retries",
+          "url": "https://github.com/paolino/llm-settings/commit/4981cd8"
         }
       ]
     },
@@ -1171,9 +1175,9 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "#90 submission 1 is committed at 56c7ceea, tree fb77939c. The fresh Codex Sol owner established executable RED, implemented all four custody arms and passed the full owner gate. Two fresh Astra/high inspectors independently passed cold detached full gates; their semantic findings and terminal verdicts are still pending. No acceptance or PR follows from the green gates alone.",
+      "summary": "#90 submission 1 at 56c7ceea passed the owner gate and two cold detached inspector gates, but both inspectors returned findings. One adjudication consolidated them into three blocking obligations: control-label fidelity, first-match duplicate lookup evidence and exact refusal-declaration comparison. The same accountable Sol owner has resumed one combined repair; exactly R1, D1 and final A4 remain within the 13-unit ceiling.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Let both full inspectors finish and adjudicate their actual union once. If findings require product changes, use the one repair and one delta allocation; preserve the final exact-candidate CI unit.",
+      "next": "Complete the one repair without widening custody semantics, run the one hash-bound delta inspection and final exact-candidate gate, then accept or return the remaining concrete finding. No PR or merge follows from the prior green gates.",
       "dependencies": [],
       "evidence": []
     },
@@ -1201,9 +1205,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The #92 Sol successor proved the intended failure at A1, then exposed two execution-host defects while trying to evaluate live Lake workspace roots. A2 lacked the specific import; A2R imported it but Lean IR interpretation reached an unreachable Lake implementation before any LAKE-EVALUATED-ROOT output. The desk authorized one A2S aggregate that derives the pinned Lean prefix and preloads its Lake shared library, with ceilings 20 total and 16 author and current spend 3/3. A3-A8 and every inspector/final unit remain unexecuted.",
+      "summary": "The #92 Sol successor proved the intended failure, then three successive executions failed in the Lake hosting mechanism before any evaluated-root output. A2S loaded the exact pinned Lake shared library and exited 139. The desk stopped wrapper retries and re-cut the same campaign around a native scripts/lake-roots executable outside the product Lean tree. Four historical executions remain charged; ceilings are 23 total and 19 author. This is an execution-host defect, not evidence of a model defect or bad root.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Run the single A2S aggregate and require all three legal root declarations to reconcile before spending A3. If green, finish A3-A8, then construct the new hash-bound complete-environment audit preflight for I1/I2.",
+      "next": "Version and bind the native-evaluator amendment, qualify it once, then rerun A1/A2 and require all three legal root declarations to reconcile before A3. Preserve A3-A8, the full conditional repair campaign, two inspectors, one delta and final verification.",
       "dependencies": [
         "S-20"
       ],
