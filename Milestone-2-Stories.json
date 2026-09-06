@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T13:04:00.000Z",
+  "updatedAt": "2026-09-06T13:20:00.000Z",
   "operationalState": "running",
-  "summary": "The public simulator gym is current at PR94 head, but landing waits on the concrete #92 mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. The new native Lake evaluator has passed qualification and the full registered-root controls are running. S3 returned findings with instruments repaired but semantic completeness still unmeasured. #90 stopped on a repair-test compile failure, #76 is running one proof-body continuation, and the Kelgroups S30-2 delta audit has found a parser blind spot. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The public simulator gym is current at PR94 head, but landing waits on the concrete #92 mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. #92 now has a qualified native evaluator and a valid RED, with product GREEN running. #76 passed its proof and inversion rows and is parked on the accepted #92 base. #90 has one exact compile correction funded. Kelgroups has one terminal corrected delta seat funded after fixing its gate parser and overlapping schedule. S3 instruments are repaired while semantic completeness remains unmeasured. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 submission 1 was rejected, then the mandate and unreachable threshold generator were repaired, producing clean candidate bdeba37a. The fresh delta inspector has found that G-7 silently skips legal primed Haskell identifiers because its binding regex cannot spell them; G-5 separately catches the tested surplus export, so no aggregate-gate escape is claimed. The audit remains in flight and the five semantic evidence gaps remain explicit.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a repaired the threshold generator. Its first delta found G-7 skipped legal primed identifiers; the ticket owner repaired the gate as a class with permissive parsing plus a refusing census mismatch. That delta duplicated gate and just-ci, leaving five controls unexecuted. The desk raised the S30-2 audit ceiling 8 to 11 for launch attempt 2 of 2 with one gate and two attributable mutation rounds; candidate bytes stay unchanged.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Freeze the terminal delta report and adjudicate once. Any parser repair must refuse when a permissive independent binding census disagrees, rather than adding one apostrophe case. Preserve the threshold-domain class challenge and each named semantic gap.",
+      "next": "Pass the complete hash-bound preflight including a non-overlap check, then run the terminal corrected delta seat. Decide all five named controls and CTRL-1 without hidden invocations; a commissioning block or fourth execution ends the chain.",
       "dependencies": [],
       "evidence": [
         {
@@ -368,9 +368,9 @@
       },
       "owner": "Milestone owner until commissioning",
       "state": "in-progress",
-      "summary": "The #76 Sol continuation preserved genuine producer-derived authorization and built all 22 composition assertions. A16 failed in the arbitrary-state equivalence proof body. A read-only diagnosis localized the residual to one unknown Boolean guard around identical Option successors, and A17 is now running with a one-line tactic-body-only split. Spend is 12/25 shared and 12/17 author; no submission exists.",
+      "summary": "The #76 Sol continuation preserved genuine producer-derived authorization. A17 compiled the arbitrary-state equivalence, passed all 14 inversion/tightness rows and all 22 composition evaluations, then stopped at mirror coverage. CompositionTests is the exact #92 registered-root defect, so the source is parked unchanged on accepted and landed #92. ProductionHistory is bound to one exact non-executable exception after that wake, with a deletion control and finite-history obligation in #66 S5/#75. Spend remains 12/27 shared and 12/19 author.",
       "acceptance": "Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.",
-      "next": "Consume the one A17 result. If green, run the already-funded A06 provenance step and construct the hash-bound inspection packet. If it fails, return the exact residual without changing the theorem, transition, checker or economics.",
+      "next": "Wait for the accepted #92 exact landing SHA, rebind the complete candidate, run the ProductionHistory deletion control and restored full gate, then A06 and hash-bound inspection. Add no umbrella import or local root workaround.",
       "dependencies": [],
       "evidence": [
         {
@@ -1082,6 +1082,10 @@
         {
           "label": "Bound audit launch retries",
           "url": "https://github.com/paolino/llm-settings/commit/4981cd8"
+        },
+        {
+          "label": "Bound audit launch retries",
+          "url": "https://github.com/paolino/llm-settings/commit/4981cd8"
         }
       ]
     },
@@ -1179,9 +1183,9 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "#90 submission 1 at 56c7ceea passed the owner gate and two cold detached inspector gates, but both inspectors returned findings. The combined repair R1 then failed to compile because a new shouldSatisfy assertion requires Show CorpusResult; semantic tests never ran. Spend is 11/13 with only D1 and final A4 allocated, so a corrected R1 does not fit and no retry is authorized.",
+      "summary": "#90 submission 1 at 56c7ceea passed owner and cold inspector gates but returned three adjudicated findings. R1 stopped compiling because test-local CorpusResult lacked Show. The desk raised the ceiling 13 to 14 for exactly deriving Show and one corrected full R1 gate in a fresh Sol context; spend remains 11. D1 and final A4 then fill 14/14 with zero margin.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "The ticket owner must return one exact costed continuation or re-cut decision. Preserve the three blocking obligations, failed R1 evidence, one-delta launch topology and final exact-candidate gate; do not borrow D1 or A4 silently.",
+      "next": "Run one corrected R1 with shouldSatisfy intact. If green, freeze submission 2, execute the complete hash-bound D1 including O90-RAW-I2, then final A4. Stop at the first failure; no further repair or launch is funded.",
       "dependencies": [],
       "evidence": []
     },
@@ -1209,9 +1213,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The #92 Sol successor re-cut the failed interpreter route around a native scripts/lake-roots executable outside the product Lean tree. Native qualification is GREEN: it built, evaluated an isolated Lake workspace and emitted exactly the dotted library, inline-root library and executable roots on the required channel. Spend is 5/23 total and 5/19 author. This validates the hosting architecture on a fixture; it does not yet establish the product checker.",
+      "summary": "The #92 Sol successor qualified the native Lake evaluator. Its first A1 fixture was invalid because the source was untracked and remains charged; the replacement staged fixture was genuinely built, omitted only by the evaluator mutant and produced the sole intended MIRROR-IMPORT-REACH-GAP. Fresh A1 RED is now valid. Spend is 8/24 total and 8/20 author with A2 product GREEN running.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Complete fresh A1 RED and A2 three-root product GREEN, then run A3-A8 without inherited controls. Only after those pass, build the hash-bound two-inspector preflight and retain the conditional repair, delta and final allocations.",
+      "next": "Require A2 to reconcile dotted-default, inline-root and next-line roots on the product checker. If green, run A3-A8 with every project-source fixture staged before the aggregate; then construct the full two-inspector preflight.",
       "dependencies": [
         "S-20"
       ],
