@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:52:27.851Z",
+  "updatedAt": "2026-09-06T08:53:23.457Z",
   "operationalState": "running",
   "summary": "S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.",
   "groups": [
@@ -1130,15 +1130,19 @@
         "kind": "ticketed",
         "tickets": [
           {
+            "label": "Reactivegas #90",
+            "url": "https://github.com/paolino/reactivegas/issues/90"
+          },
+          {
             "label": "Reactivegas #67",
             "url": "https://github.com/paolino/reactivegas/issues/67"
           }
         ],
-        "note": "First D2 implementation slice commissioned under #67; owner is to reuse or create its child ticket. It does not close integrated D2/D3 or the wider escrow story."
+        "note": "First D2 implementation slice, ticket #90 under #67. It does not close integrated D2/D3 or the wider escrow story."
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "Implementation authorized against the accepted Lean money-custody arms. The whole-vote-substrate wait was unnecessary for this bounded slice. No implementation candidate or accepted behavior yet.",
+      "summary": "Implementation ticket #90 is open in M2 and commissioned. The whole-vote-substrate wait was unnecessary for this bounded slice. Owner is preparing the implementation lane; no accepted candidate yet.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
       "next": "Owner dispatches the issue-backed implementation and two blind inspectors under one shared ten-execution budget; at most one repair batch.",
       "dependencies": [],
