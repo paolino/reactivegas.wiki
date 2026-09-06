@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T10:59:53.000Z",
+  "updatedAt": "2026-09-06T11:56:00.000Z",
   "operationalState": "running",
-  "summary": "The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice has landed in PR35; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 submission 2 failed its delta audit and a stronger successor owner is authorized under the retained cumulative ceiling. The first Haskell money-custody slice remains under implementation. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The latest simulator candidate is publicly testable through a head-bound PR preview, while mandatory CI and independent acceptance remain blocked on the #92 quality repair. Fresh Codex owners are executing the S3, #92, #90 and #76 recovery paths with historical failures and spend retained. Kelgroups S30-1 has landed; S30-2 remains under independent inspection after an actual property survivor and two zero-spend dispatch blocks. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 is landed. The bounded S30-1 vote-vocabulary and state-types slice landed through PR35 as 9762ad4 after repair and delta inspection. The landed tree is byte-identical to the accepted candidate, the exact-head remote build passed and #29/#30/#73 remain open. This is an internal slice of #30; vote behaviour, closure/replay evidence and the remaining #30/#29/#73 work are unfinished.",
+      "summary": "Kelgroups #28 and the S30-1 vote vocabulary/state-types slice are landed. S30-2 candidate b7cca4e is unaccepted: the controls inspector found a blocking permission-threshold value-coverage survivor, while two replacement semantics/REQ inspectors stopped before spending because their audit environments lacked required authority or the frozen gate. A fresh replacement is now preflighting after the dispatcher placed and write-protected the exact gate. The delta reserve remains untouched.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Start the next #30 behavioural slice from landed base 9762ad4 in a fresh worktree and branch. Do not treat S30-1 as whole-substrate acceptance.",
+      "next": "Complete the seven semantic/REQ rows on the exact S30-2 candidate, adjudicate the full submission-1 union once, repair the value property if required, and retain the reserved delta inspection. Keep #29/#30/#73 open.",
       "dependencies": [],
       "evidence": [
         {
@@ -368,9 +368,9 @@
       },
       "owner": "Milestone owner until commissioning",
       "state": "in-progress",
-      "summary": "The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The initial GLM owner produced no semantic candidate and was retired without resetting campaign spend. A fresh Grok owner has reached executable RED failures for the unbacked-refusal and distinguishing guards; target-interface rows still require implementation. Draft PR93 remains planning-only, with no accepted implementation.",
+      "summary": "The complete #76 Lean implementation remains commissioned on an isolated accepted base. The Grok owner established executable RED evidence but stopped before the restored mandatory CI and provenance build could fit. Shared and author ceilings were raised by exactly one to 21 and 13; a fresh Codex Sol owner has started from the preserved candidate and evidence. No implementation is accepted.",
       "acceptance": "Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.",
-      "next": "Continue from the established RED evidence, implement and independently inspect the two-consumer contract, then land after #92/C1/#68/#69 with final-base revalidation. Do not feed unaccepted semantics into the running simulator or Haskell lanes.",
+      "next": "Use the one added author unit only for restored mandatory CI, retain the provenance build plus final and inspector reserves, and independently inspect the two-consumer target/polarity/provenance/single-use contract before the reserved landing order.",
       "dependencies": [],
       "evidence": [
         {
@@ -781,9 +781,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "S3 submission 2 failed its delta audit after the single repair batch. It regressed restore receipts by naming nonexistent patches, left the constant-yes comparator unchanged and omitted prior evidence from the replacement packet. The old Muse campaign is terminal at two failed submissions; its owner and delta inspector are retired with all evidence preserved. One fresh Codex successor attempt is authorized inside the unchanged cumulative ten-unit ceiling, subject to a complete owner-plus-Grok-auditor schedule fitting the five remaining units.",
+      "summary": "Two Muse submissions failed and remain preserved. The fresh Codex Astra successor found that the complete comparison stage costs nine executions, producing a measured four-unit shortfall. The cumulative ceiling is now 22: historical 5, owner S1-S7 7, comparison 9 and Grok audit 1, with no retry margin. The owner resumed and its fresh cold named-chain build passed as successor spend 1.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Compile the complete residual packet, prove the stronger successor and full-auditor schedule fits five remaining units, then run that single terminal attempt. Return a concrete shortfall instead of weakening scope or exceeding ten.",
+      "next": "Finish the full frozen S3 subject and independent comparison within the exact 22-unit schedule, then run the single Grok audit. Return any failed branch before exceeding the ceiling; do not narrow runtime R-09.",
       "dependencies": [
         "S-18"
       ],
@@ -809,9 +809,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Full C1 gate-v17 passed on 48f76d9 after the earlier audit findings. The exact candidate is now testable through a temporary loopback preview: the served self-contained HTML hash equals the git blob, with no rebuild. Final CI still fails on the mirror checker import-reach contract and #92 is under inspection. Earlier findings stay open to the required fresh full-candidate audit; no C1 acceptance or landing, and C2/C3/C4 remain required. The older public preview serves different, stale bytes.",
+      "summary": "PR94 publishes the exact C1 candidate as a live head-bound gym at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/. The response is HTTP 200, 345636 bytes, SHA-256 c3bf4b3adc76354e2351da7bbf117508be7bf87817dea9c8fc50c9904b801eec, matching the tracked simulator. Preview run 34030504905 attempt 2 passed. Mandatory Build and check is red on the known #92 registered-root defect, and the fresh full-candidate simulator audit is still outstanding, so PR94 remains draft and unaccepted.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Use the temporary preview for operator feedback without treating it as acceptance. Integrate an accepted #92 repair, revalidate the actual final candidate, then perform the authorized full independent C1 audit before landing.",
+      "next": "Keep the PR-head preview current on every push. Land an accepted #92 repair, rerun mandatory CI on the exact combined candidate, then perform the fresh full C1 audit before an exact-head merge decision.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -1058,9 +1058,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory skills require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. Claude/Codex remain preferred for judgment roles while economical implementation seats are retained. The failed Muse S3 repair now triggers the intended bounded substitution: one fresh Codex successor attempt, historical failures and spend preserved, followed by a Grok audit. This is a measured recovery action, not evidence yet that throughput or model cost has improved. Aggregate CI counting remains one invocation per frozen mandatory recipe; retries and separate experiments still count separately.",
+      "summary": "Historical Muse failures and their spend remain visible. Fresh Codex Sol owners are now active for #92, #90 and #76, while the S3 successor is Codex Astra and independent judgment stays with Codex/Grok. This is the role substitution the factory called for; it is not yet evidence of improved throughput because none of these replacement campaigns has produced an accepted product slice.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Measure accepted outcomes and total reported author/owner/auditor cost, including rejected attempts, repair cycles and supervision interventions. Keep unknown telemetry unknown and unchanged parked tickets parked.",
+      "next": "Measure accepted candidates, repair cycles, total execution spend and supervision interventions for the replacement lanes. Keep the economical worker role only where its outputs survive independent gates.",
       "dependencies": [],
       "evidence": [
         {
@@ -1084,9 +1084,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 09:44 UTC selected recovery publication captured 10204 files, including current desk and selected owner control records and the updated wiki. Later events await the next checkpoint. The last complete remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.",
+      "summary": "The 11:04 UTC selected recovery publication captured 10243 selected files and the then-current wiki. The live preview, dedicated runner landing, S3 22-unit resume, fresh #92/#90/#76 Sol starts and current Kelgroups inspection state are newer and will be captured in the next checkpoint. The last complete remote-archive verification remains 07:54 UTC; selected recovery is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.",
+      "next": "Publish this current story register, refresh the desk ledger/resume, then capture the newer control state with an exact-lease selected recovery push.",
       "dependencies": [],
       "evidence": []
     },
@@ -1105,9 +1105,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The simulator preview exposes current behaviour without changing acceptance. Kelgroups PR35 landed only the first vote-vocabulary slice; remaining #30 behaviour continues from that base. Runtime composition and the first four Haskell money-custody arms continue on isolated accepted bases. Voci is excluded from M2 and tracked in M3.",
+      "summary": "The public simulator gym is now current and bound to PR94 head, while mandatory CI truthfully remains red on #92. The S3 and #92 successor campaigns are live; #76 and #90 have fresh Codex Sol implementation owners; Kelgroups S30-2 is awaiting complete semantic/REQ inspection. C1 still precedes #68 and #69. Voci remains outside M2 in milestone 3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Publish this reconciled story register and dependency-stage Gantt and capture selected recovery evidence. Retain all unimplemented product requirements.",
+      "next": "Finish #92 and the exact C1 audit/landing first, preserve the parallel isolated implementation lanes, and publish this dependency-stage Gantt plus selected recovery evidence.",
       "dependencies": [],
       "evidence": []
     },
@@ -1131,9 +1131,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Full gate-v17 passed on 48f76d9, including the repaired layout checks. Final CI is blocked on #92: the mirror checker omits legitimate registered driver roots from its generated imports. This is not yet independently accepted layout delivery.",
+      "summary": "The full gate-v17 layout repair remains part of the exact PR94 candidate and is publicly testable through the live PR preview. Mandatory Build and check is red on #92, and the complete simulator candidate has not yet passed fresh independent inspection, so the layout is visible but unaccepted.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Resolve #92 and validate the actual combined candidate before full independent inspection.",
+      "next": "Exercise the live expanding-rings gym, keep the preview bound to every PR head, then resolve #92 and include layout rows in the fresh full-candidate audit.",
       "dependencies": [
         "S-36"
       ],
@@ -1163,9 +1163,9 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "Baseline full CI passed, but two unplanned readiness invocations consumed author allocation without establishing semantic RED or GREEN. The ticket owner stopped and preserved that accounting. Its parent has now expanded the author sub-allocation from four to five inside the unchanged ten-unit campaign, with an exact remaining schedule and zero slack. No resumed author start, semantic candidate or acceptance has yet been reported.",
+      "summary": "Three Muse attempts consumed six of twelve shared executions while failing test setup before semantic RED. The full history and dirty one-line Cabal repair are preserved. The desk raised the shared ceiling from 12 to 13 for exactly one corrected RED execution and replaced Muse with a fresh Codex Sol owner, now started at spent 6/13. The six later RED-to-acceptance commands remain reserved; no semantic candidate exists yet.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Resume under the delivered allocation ruling, establish the required RED and candidate CI, then run the two blind inspections, any single adjudicated repair and final CI within the unchanged shared budget.",
+      "next": "Perform static readiness without charging another product command, then use the single added unit for the corrected semantic RED. Continue only if it reaches the intended test failure; retain the six reserved implementation, inspection, repair, delta and final-CI units.",
       "dependencies": [],
       "evidence": []
     },
@@ -1193,9 +1193,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The #92 replacement inspection completed and the single adjudication confirmed the blocking namespaced-root defect plus missing exact receipt binding. Submission 2 now contains a static declared-roots selector and corrected receipt harness, but none of the invalidated checker demonstrations has run. The desk raised the cumulative execution ceiling from ten to thirteen by exactly the measured three-unit shortfall. Seven units are now bound to five checker reruns, one actually built namespaced-root control and one fresh delta inspection; no evidence row may be traded for prose.",
+      "summary": "The prior #92 campaign is terminal and rejected at 12/13 after the delta inspector proved that its text parser recognizes only a subset of legitimate Lake root declarations and that several control fixture bytes were not retained. A fresh Codex Sol successor campaign has started with ceiling 14, author maximum 8, at most two submissions and one repair. It must consume evaluated Lake root data and retain exact fixture/delta provenance; no Lean semantics change is authorized.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Execute the five repaired-checker reruns and the built namespaced-root control, then perform the one fresh delta inspection on submission 2. Stop on any retry that would exceed thirteen; only accepted exact combined-candidate evidence can unlock simulator CI.",
+      "next": "Preflight the complete schedule, implement root discovery through pinned evaluated Lake configuration or tooling, exercise all three required declaration spellings as actually built and covered, retain omission and toolchain-boundary controls, then run fresh independent inspection before landing.",
       "dependencies": [
         "S-20"
       ],
