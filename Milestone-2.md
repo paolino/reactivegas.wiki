@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T00:51:21.576Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T01:08:19.150Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. A bounded kelgroups repair and fresh full audit are now authorized for the remaining refusal-ordering regression. Lean Phase1 correction is still unaccepted after review of its new packet; correspondence preparation required idle-seat recovery. Simulator geometry awaits the operator choice.
+Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Kelgroups refusal repair and a new concurrency test are committed but unvalidated; test sensitivity and cleanup gaps were returned before validation. Lean correspondence preparation has returned, with an explicit allowance for current-candidate controls and corrected evidence binding required. Phase1 assessment correction remains unaccepted. Simulator geometry awaits the operator choice.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -118,13 +118,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed; the cross-repository user story remains unfinished under #73 and kelgroups #29. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29).
 
-**Now — blocked:** The single-membership Lean model landed. The authorised kelgroups implementation remains unaccepted after two blocking audit findings, including concurrent lost updates. Haskell integration still depends on an accepted substrate.
+**Now — blocked:** The single-membership Lean model landed. The kelgroups implementation remains unaccepted: the tested lost-update class was repaired and independently exercised, but a later codec-before-refusal regression and the new permanent test assurance still require final validation and audit. Haskell integration depends on acceptance of the substrate.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Resolve the current full substrate audit findings and obtain acceptance before Haskell integration.
+**Next:** Complete the bounded substrate repair and full independent acceptance before Haskell integration.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62)
 
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — in-progress:** Fresh full audit of 3af3d06 is terminal with one blocking finding: eagerly evaluating a faulting application codec can replace a required nonmember refusal with an exception. No unauthorized append or state change was observed in that control. The green full gate and seven mutation kills are credited; the candidate is not accepted.
+**Now — in-progress:** The previous full audit found that a faulting codec can replace the required nonmember refusal with an exception, without an observed unauthorized append or state change. Repair 55e95fc places validation before encoding inside the lock. Candidate bdc9895 adds concurrent conservation stress. Neither has completed validation. Source review found its length-delta condition can pass without the claimed overlapping-call witness, and failure paths can leave test workers running; both gaps were returned before GREEN.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the authorized bounded repair, full owner validation and fresh full independent audit. Keep the authoritative validation and resulting commit serialized together, preserve refusal ordering, and prove the changed concurrency instrument can fail. No merge is authorized.
+**Next:** Complete permanent lost-update sensitivity and failure-path cleanup within the existing repair allowance, bind the final gate, then run full validation and a fresh full independent audit. Prior evidence remains input, not inherited acceptance.
 
 **Evidence:** No completion evidence claimed.
 
@@ -156,7 +156,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Independently audit the repaired concurrency and replay behaviour at the frozen candidate, including all broader recovery obligations.
+**Next:** Retain the eight-schedule audit evidence at its original candidate; re-establish the required final-candidate conservation and replay properties with the repaired permanent test and independent audit.
 
 **Evidence:** No completion evidence claimed.
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — blocked:** Two blocking findings from the full correspondence audit remain open. The discarded-hypothesis checker defect is repaired in source at 0f3ad01, without executed validation. Source review found that a proposed production mutation fails in an earlier dependency before reaching the selected proof, and that registered CorpusExport is outside the checker import closure. No existing omitted predicate is claimed. Faithful isolation, future discovery and complete command costs still need binding.
+**Now — blocked:** The full correspondence audit left two blocking findings. Source preparation is now committed at 4d0a324, with a consolidated instrument/cost handback; no repair validation has run. The desk returned its contradiction between an earlier Step compilation failure and an asserted downstream proof failure. Isolated selected-chain tests and whole production-path failures must be reported separately. A fresh disabled-checker control is required; historical transfer does not replace it.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Recover the owner that stopped during preparation, complete one consolidated faithful instrument/cost plan, then execute only within the existing explicit allowance and perform the fresh full audit. Historical costs and corrected arithmetic remain visible.
+**Next:** Bind one coherent current command sheet and actual production dependency inputs, complete the explicitly authorized seven substantive and eight targeted operations, then commission the already-authorized fresh full audit if the final packet meets the contract. No acceptance or landing yet.
 
 **Evidence:** No completion evidence claimed.
 
@@ -668,13 +668,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All 16 open milestone issues remain mapped to 34 stories. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. The kelgroups repair/full-audit sequence is authorized and acknowledged through its owners. Lean assessment correction and correspondence preparation continue; no new candidate is accepted or landed.
+**Now — standing:** The full milestone plan and 34-story mapping remain intact. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. Kelgroups and Lean correspondence now carry concrete pre-validation corrections; no new candidate is accepted or landed.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.
+**Next:** Publish this reconciled register and retain the exact evidence, authority, handbacks and remaining decisions in the recovery snapshot. Continue through immediate owners.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `74374891b2248675d021b446917c3919f882c942e8d68e77da694e2fd0511091`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `2e2ed9fd70aaac317dfd8a75b1bf7afc48fd021dd56e9eac9b4a042729f98d03`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

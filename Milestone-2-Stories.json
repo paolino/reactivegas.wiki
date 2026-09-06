@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T00:51:21.576Z",
+  "updatedAt": "2026-09-06T01:08:19.150Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. A bounded kelgroups repair and fresh full audit are now authorized for the remaining refusal-ordering regression. Lean Phase1 correction is still unaccepted after review of its new packet; correspondence preparation required idle-seat recovery. Simulator geometry awaits the operator choice.",
+  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Kelgroups refusal repair and a new concurrency test are committed but unvalidated; test sensitivity and cleanup gaps were returned before validation. Lean correspondence preparation has returned, with an explicit allowance for current-candidate controls and corrected evidence binding required. Phase1 assessment correction remains unaccepted. Simulator geometry awaits the operator choice.",
   "groups": [
     {
       "id": "outcome",
@@ -147,9 +147,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "blocked",
-      "summary": "The single-membership Lean model landed. The authorised kelgroups implementation remains unaccepted after two blocking audit findings, including concurrent lost updates. Haskell integration still depends on an accepted substrate.",
+      "summary": "The single-membership Lean model landed. The kelgroups implementation remains unaccepted: the tested lost-update class was repaired and independently exercised, but a later codec-before-refusal regression and the new permanent test assurance still require final validation and audit. Haskell integration depends on acceptance of the substrate.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Resolve the current full substrate audit findings and obtain acceptance before Haskell integration.",
+      "next": "Complete the bounded substrate repair and full independent acceptance before Haskell integration.",
       "dependencies": [],
       "evidence": [
         {
@@ -186,9 +186,9 @@
       },
       "owner": "Kelgroups ticket owner",
       "state": "in-progress",
-      "summary": "Fresh full audit of 3af3d06 is terminal with one blocking finding: eagerly evaluating a faulting application codec can replace a required nonmember refusal with an exception. No unauthorized append or state change was observed in that control. The green full gate and seven mutation kills are credited; the candidate is not accepted.",
+      "summary": "The previous full audit found that a faulting codec can replace the required nonmember refusal with an exception, without an observed unauthorized append or state change. Repair 55e95fc places validation before encoding inside the lock. Candidate bdc9895 adds concurrent conservation stress. Neither has completed validation. Source review found its length-delta condition can pass without the claimed overlapping-call witness, and failure paths can leave test workers running; both gaps were returned before GREEN.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Complete the authorized bounded repair, full owner validation and fresh full independent audit. Keep the authoritative validation and resulting commit serialized together, preserve refusal ordering, and prove the changed concurrency instrument can fail. No merge is authorized.",
+      "next": "Complete permanent lost-update sensitivity and failure-path cleanup within the existing repair allowance, bind the final gate, then run full validation and a fresh full independent audit. Prior evidence remains input, not inherited acceptance.",
       "dependencies": [],
       "evidence": []
     },
@@ -218,7 +218,7 @@
       "state": "blocked",
       "summary": "The repaired lost-update class passed eight controlled auditor schedules, with exact ordered persisted events, state and count agreement after reopening. The full audit credits that repair and the strengthened absent-target effect property. Acceptance is still blocked by the separate codec-before-refusal regression; exhaustive schedules and crash recovery are not established.",
       "acceptance": "Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.",
-      "next": "Independently audit the repaired concurrency and replay behaviour at the frozen candidate, including all broader recovery obligations.",
+      "next": "Retain the eight-schedule audit evidence at its original candidate; re-establish the required final-candidate conservation and replay properties with the repaired permanent test and independent audit.",
       "dependencies": [],
       "evidence": []
     },
@@ -714,9 +714,9 @@
       },
       "owner": "Lean quality owner",
       "state": "blocked",
-      "summary": "Two blocking findings from the full correspondence audit remain open. The discarded-hypothesis checker defect is repaired in source at 0f3ad01, without executed validation. Source review found that a proposed production mutation fails in an earlier dependency before reaching the selected proof, and that registered CorpusExport is outside the checker import closure. No existing omitted predicate is claimed. Faithful isolation, future discovery and complete command costs still need binding.",
+      "summary": "The full correspondence audit left two blocking findings. Source preparation is now committed at 4d0a324, with a consolidated instrument/cost handback; no repair validation has run. The desk returned its contradiction between an earlier Step compilation failure and an asserted downstream proof failure. Isolated selected-chain tests and whole production-path failures must be reported separately. A fresh disabled-checker control is required; historical transfer does not replace it.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Recover the owner that stopped during preparation, complete one consolidated faithful instrument/cost plan, then execute only within the existing explicit allowance and perform the fresh full audit. Historical costs and corrected arithmetic remain visible.",
+      "next": "Bind one coherent current command sheet and actual production dependency inputs, complete the explicitly authorized seven substantive and eight targeted operations, then commission the already-authorized fresh full audit if the final packet meets the contract. No acceptance or landing yet.",
       "dependencies": [
         "S-18"
       ],
@@ -1051,9 +1051,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All 16 open milestone issues remain mapped to 34 stories. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. The kelgroups repair/full-audit sequence is authorized and acknowledged through its owners. Lean assessment correction and correspondence preparation continue; no new candidate is accepted or landed.",
+      "summary": "The full milestone plan and 34-story mapping remain intact. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. Kelgroups and Lean correspondence now carry concrete pre-validation corrections; no new candidate is accepted or landed.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
-      "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
+      "next": "Publish this reconciled register and retain the exact evidence, authority, handbacks and remaining decisions in the recovery snapshot. Continue through immediate owners.",
       "dependencies": [],
       "evidence": []
     },
