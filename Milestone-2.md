@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T07:52:14.155Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T08:04:46.860Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 final review credits mandatory execution but leaves two administrative evidence gaps under bounded repair. S3 has delivered a new static packet, currently under assessment with instrument gaps identified. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
+The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 final review credits mandatory execution but leaves two administrative evidence gaps under bounded repair. S3 has delivered a new static packet, currently under assessment with instrument gaps identified. The operator chose expanding member and purchase rings with pan/scroll; the simulator geometry repair is released. The released coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -47,12 +47,12 @@ gantt
     S-20 Align executable checks and propositions [review] :S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [review] :S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
-    S-22 Simulate the accepted group model [blocked] :crit, S-22, 2025-01-03, 1d
+    S-22 Simulate the accepted group model [in-progress] :active, S-22, 2025-01-03, 1d
     S-23 See pending versus accepted before acting [planned] :S-23, 2025-01-06, 1d
     S-24 Use the shared economic core in a browser [planned] :S-24, 2025-01-09, 1d
     S-25 Define client transition authority [planned] :S-25, 2025-01-05, 1d
     S-26 Operate through a released CLI [planned] :S-26, 2025-01-09, 1d
-    S-34 Keep crowded purchase views usable [decision] :crit, S-34, 2025-01-01, 1d
+    S-34 Keep crowded purchase views usable [in-progress] :active, S-34, 2025-01-01, 1d
     section F. Design truth and product scope
     S-28 Read the current model truthfully [review] :S-28, 2025-01-06, 1d
     S-29 Decide legacy feature inclusion explicitly [decision] :crit, S-29, 2025-01-01, 1d
@@ -463,12 +463,12 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-22 Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | blocked | Simulator ticket owner |
+| [S-22 Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | in-progress | Simulator ticket owner |
 | [S-23 See pending versus accepted before acting](#s-23) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | planned | Simulator ticket owner |
 | [S-24 Use the shared economic core in a browser](#s-24) | product | Ticketed — [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82), [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84) | planned | Milestone owner until commissioning |
 | [S-25 Define client transition authority](#s-25) | enabler | Ticketed — [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84), [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82) | planned | Future browser ticket owner |
 | [S-26 Operate through a released CLI](#s-26) | product | Ticketed — [Reactivegas #83](https://github.com/paolino/reactivegas/issues/83) | planned | Milestone owner until commissioning |
-| [S-34 Keep crowded purchase views usable](#s-34) | product | Decision — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | decision | Operator |
+| [S-34 Keep crowded purchase views usable](#s-34) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | in-progress | Simulator ticket owner |
 
 ### S-22
 
@@ -476,13 +476,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — blocked:** The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.
+**Now — in-progress:** The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18); [S-34: Keep crowded purchase views usable](#s-34)
 
-**Next:** Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. Geometry remains held for the operator layout ruling and a costed control allowance. Final acceptance still requires all 17 original rows under the explicitly amended layout contract. C2 generator preparation has been revised to include actual workflow invocation, all original event domains and an independent witness denominator; implementation and proposed budgets remain uncommissioned.
+**Next:** Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. The expanding-ring geometry repair is released: twelve additional targeted operations authorized, with an eight-operation control plan recorded before execution. Final validation uses the actual accepted integration base. Final acceptance still requires all 17 original rows under the explicitly amended layout contract. C2 generator preparation has been revised to include actual workflow invocation, all original event domains and an independent witness denominator; implementation and proposed budgets remain uncommissioned.
 
 **Evidence:** No completion evidence claimed.
 
@@ -554,15 +554,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **As a member of a large buying group, I want purchase controls to remain readable and reachable as their number grows, so that a crowded scene does not hide money or make actions unusable.**
 
-**Tracking:** Decision. Operator layout ruling within the existing simulator ticket; no new delivery ticket or automatic domain limit. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
+**Tracking:** Ticketed. The operator chose expanding rings on 2026-09-06 within existing simulator ticket #70. Implementation and verification remain required; no semantic purchase cap is authorized. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — decision:** The original combination of fixed member positions, an inner purchase ring, separation and readable controls has finite capacity. The operator has been asked to choose expanding rings with pan/scroll and stable member angles, or fixed rings with paged purchases. Neither is approved yet.
+**Now — in-progress:** Both member and purchase rings may expand on a pannable/scrollable canvas. Member angles stay stable for unchanged membership, members remain outside purchases, and controls remain readable and reachable. All purchases share the scene. The owner acknowledged the ruling and dispatched the repair.
 
 **Acceptance:** Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Await the operator layout choice and resolve the costed control gap before releasing the parked simulator implementation. Silence is not approval.
+**Next:** Implement expanding geometry and execute the bounded control plan: two baselines and six single-change mutations, with setup/retry margin. Validate the rendered interactions and retain all original audit obligations.
 
 **Evidence:** No completion evidence claimed.
 
@@ -668,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The full outcome and dependency map are retained. Scheduling now allows an accepted S4 correspondence slice before C1 because C1 is parked with no active audit; C1 still precedes proposer and pledge changes. Conditional PR preparation is distinct from merge authorization. Every current open milestone issue remains mapped.
+**Now — standing:** The full outcome and dependency map are retained. Scheduling now allows an accepted S4 correspondence slice before C1 under the existing reservation; C1 geometry repair has resumed with no active audit; C1 still precedes proposer and pledge changes. Conditional PR preparation is distinct from merge authorization. Every current open milestone issue remains mapped.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `2beb3e9af1edf9f0b01f21b95dd2459bb499f842f3efe6ebe0affb6b9a9410b5`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `15d5684ba5d51a4a11cf144cc5993d1154282351a301bde778d3a823ce064223`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
