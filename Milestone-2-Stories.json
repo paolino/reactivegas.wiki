@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T04:07:45.580Z",
+  "updatedAt": "2026-09-06T04:28:49.204Z",
   "operationalState": "running",
-  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The new Lean audit has completed its bounded planning measurement after one retained instrument setup failure; its full command-to-obligation fit and independent verdict remain pending. The remaining kelgroups vote contract is moving to a fresh ticket owner for preparation, and the demo/release requirements now have delivery tickets. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Lean correspondence audit preparation continues after a successful bounded inventory measurement; no independent full verdict has returned. The kelgroups vote contract has returned twice and remains unaccepted because its drift check, independent control coverage and interface claims need correction. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -161,7 +161,7 @@
       "state": "blocked",
       "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "A fresh #30 ticket owner is authorized for concrete contract/gate preparation only. Establish the full command plan and realistic ceilings before implementation; #33 and #34 remain dependent planned work.",
+      "next": "Complete and independently assess the vote contract before implementation. Revision 2 improves the scope and examples, but comparing frozen inventories does not detect source drift and reviewing author receipts does not independently execute required controls. The epic owns correction; demo #33 and release #34 remain planned dependencies.",
       "dependencies": [],
       "evidence": [
         {
@@ -742,7 +742,7 @@
       "state": "review",
       "summary": "Candidate94bb7bb passed owner cold CI. The independent planning build succeeded; the first inventory elaboration failed on an auditor-script keyword collision and remains charged. The one authorized repair succeeded, emitting 3478 distinct owned declarations and 24 predicate candidates with no undecided result-sort records. This is metadata for planning, not a validated classifier, correspondence verdict or completion denominator. Full audit START remains conditional on the complete command sheet fitting the remaining allowance.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Finish the full command-to-obligation sheet against the discovered metadata, then execute the original full audit under existing authority if the remaining allowance fits. No further desk checkpoint is required; any concrete gap must be returned without narrowing.",
+      "next": "The same auditor continues static preparation of the full command sheet, with live model-response waits observed between completed instrument writes. Execute the original full audit under existing authority only if the full sheet fits; otherwise return a concrete gap without narrowing.",
       "dependencies": [
         "S-18"
       ],
@@ -768,7 +768,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The parent reports five original findings closed and three partly resolved. Further static review confirmed the written verdict counts but found two misnamespaced duplicates in the map; the desk verified those source locations. This is a planning-map defect, not a false-theorem finding. Most claimed causal grounds and cost multipliers still need assessment; no new mutation coverage is claimed.",
+      "summary": "The two previously verified misnamespaced map entries remain findings. The parent withdrew its later nine-duplicate/151-declaration claim after desk source review found seven legitimate root-wrapper declarations. Its instrument had counted matching files instead of declaration sites. Those obligations are preserved. Remaining causal grounds, classifications and cost claims still need the full static assessment; no new mutation coverage or false-theorem finding is claimed.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Finish the parent static assessment of the remaining map or return a precise capacity/dependency handoff. No new Lean execution, Phase 2 or independent audit is commissioned by that review.",
       "dependencies": [
@@ -1014,7 +1014,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Reports and answers remain durable local files. The quality owner resolved individually inspected approval prompts and delivered the planning-measurement answer; the auditor recorded its own resumption. A transport acknowledgement timeout did not imply worker death: the durable acknowledgement and active process confirmed consumption. Supervision still requires receipt review through terminal disposition.",
+      "summary": "Reports remain durable local files. The kelgroups owner missed a completed planning handback because its watcher targeted the previous child journal; it reports adopting per-child cursors. A pointer timeout again coexisted with a durable acknowledgement. These operational receipts do not establish a general tooling repair; the desk still checks existing handbacks and actual live processes.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Supervise through acceptance or a concrete blocker; include pending approvals and quiet stops in operational checks. Never inject worker reports into the operator composer.",
       "dependencies": [],
@@ -1035,7 +1035,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The new Lean audit has spent one substantive planning build and two targeted inventory elaborations, including the failed setup. It has eleven substantive and seventy-eight targeted operations left in its existing envelope; these are ceilings, not proof the full audit fits. Kelgroups #30 estimates remain unapproved: its twelve listed controls did not fit the advertised arithmetic, so the ticket owner will construct the actual plan.",
+      "summary": "The Lean audit has spent one substantive planning build and two targeted elaborations, including the retained setup failure, leaving eleven and seventy-eight within its current ceiling. Its full plan must still fit. Kelgroups revision 2 proposes twenty-four owner builds and twelve auditor builds, but required independent controls and probe costs remain unresolved; those estimates are not execution grants.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Bind every new allowance to the full command-to-obligation sheet and preserve separate operation classes, historical attempts and actual assurance limits.",
       "dependencies": [],
@@ -1056,9 +1056,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 04:01 UTC selected recovery checkpoint verified 3162 files, including the sealed kelgroups audit, the prior Lean preflight and the first inventory failure. The later successful planning inventory is also preserved locally as a compressed archive with a verified lossless round trip, pending the next selected sweep. This is not a full-host backup.",
+      "summary": "The 04:11 UTC recovery checkpoint verified 3208 selected files, including the successful planning inventory as a compressed archive whose raw bytes were verified after remote restoration. Newer contract reviews and corrections are pending the next selected checkpoint. This is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Publish current planning authority, the successful inventory and the new #30 ticket-owner fragment at the next verified selected checkpoint; preserve earlier failed evidence.",
+      "next": "Capture the current vote-contract revisions, declaration-identity correction, live audit preparation and updated owner fragments in the next verified selected checkpoint; preserve failed evidence and prior versions.",
       "dependencies": [],
       "evidence": []
     },

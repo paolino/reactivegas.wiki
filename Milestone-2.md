@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T04:07:45.580Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T04:28:49.204Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The new Lean audit has completed its bounded planning measurement after one retained instrument setup failure; its full command-to-obligation fit and independent verdict remain pending. The remaining kelgroups vote contract is moving to a fresh ticket owner for preparation, and the demo/release requirements now have delivery tickets. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
+The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Lean correspondence audit preparation continues after a successful bounded inventory measurement; no independent full verdict has returned. The kelgroups vote contract has returned twice and remains unaccepted because its drift check, independent control coverage and interface claims need correction. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -124,7 +124,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** A fresh #30 ticket owner is authorized for concrete contract/gate preparation only. Establish the full command plan and realistic ceilings before implementation; #33 and #34 remain dependent planned work.
+**Next:** Complete and independently assess the vote contract before implementation. Revision 2 improves the scope and examples, but comparing frozen inventories does not detect source drift and reviewing author receipts does not independently execute required controls. The epic owns correction; demo #33 and release #34 remain planned dependencies.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -439,7 +439,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Finish the full command-to-obligation sheet against the discovered metadata, then execute the original full audit under existing authority if the remaining allowance fits. No further desk checkpoint is required; any concrete gap must be returned without narrowing.
+**Next:** The same auditor continues static preparation of the full command sheet, with live model-response waits observed between completed instrument writes. Execute the original full audit under existing authority only if the full sheet fits; otherwise return a concrete gap without narrowing.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,7 +449,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The parent reports five original findings closed and three partly resolved. Further static review confirmed the written verdict counts but found two misnamespaced duplicates in the map; the desk verified those source locations. This is a planning-map defect, not a false-theorem finding. Most claimed causal grounds and cost multipliers still need assessment; no new mutation coverage is claimed.
+**Now — review:** The two previously verified misnamespaced map entries remain findings. The parent withdrew its later nine-duplicate/151-declaration claim after desk source review found seven legitimate root-wrapper declarations. Its instrument had counted matching files instead of declaration sites. Those obligations are preserved. Remaining causal grounds, classifications and cost claims still need the full static assessment; no new mutation coverage or false-theorem finding is claimed.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
@@ -620,7 +620,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Reports and answers remain durable local files. The quality owner resolved individually inspected approval prompts and delivered the planning-measurement answer; the auditor recorded its own resumption. A transport acknowledgement timeout did not imply worker death: the durable acknowledgement and active process confirmed consumption. Supervision still requires receipt review through terminal disposition.
+**Now — standing:** Reports remain durable local files. The kelgroups owner missed a completed planning handback because its watcher targeted the previous child journal; it reports adopting per-child cursors. A pointer timeout again coexisted with a durable acknowledgement. These operational receipts do not establish a general tooling repair; the desk still checks existing handbacks and actual live processes.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** The new Lean audit has spent one substantive planning build and two targeted inventory elaborations, including the failed setup. It has eleven substantive and seventy-eight targeted operations left in its existing envelope; these are ceilings, not proof the full audit fits. Kelgroups #30 estimates remain unapproved: its twelve listed controls did not fit the advertised arithmetic, so the ticket owner will construct the actual plan.
+**Now — standing:** The Lean audit has spent one substantive planning build and two targeted elaborations, including the retained setup failure, leaving eleven and seventy-eight within its current ceiling. Its full plan must still fit. Kelgroups revision 2 proposes twenty-four owner builds and twelve auditor builds, but required independent controls and probe costs remain unresolved; those estimates are not execution grants.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -652,13 +652,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 04:01 UTC selected recovery checkpoint verified 3162 files, including the sealed kelgroups audit, the prior Lean preflight and the first inventory failure. The later successful planning inventory is also preserved locally as a compressed archive with a verified lossless round trip, pending the next selected sweep. This is not a full-host backup.
+**Now — standing:** The 04:11 UTC recovery checkpoint verified 3208 selected files, including the successful planning inventory as a compressed archive whose raw bytes were verified after remote restoration. Newer contract reviews and corrections are pending the next selected checkpoint. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Publish current planning authority, the successful inventory and the new #30 ticket-owner fragment at the next verified selected checkpoint; preserve earlier failed evidence.
+**Next:** Capture the current vote-contract revisions, declaration-identity correction, live audit preparation and updated owner fragments in the next verified selected checkpoint; preserve failed evidence and prior versions.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6ec428fe0f78e398963b5383b94f6c55d0cc7035db428eab9431eeec88ad1db6`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7d915e92e27d3ede97297f57f09e2466c4f4ba654fbfe9e8d0c527c2ad61fc62`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
