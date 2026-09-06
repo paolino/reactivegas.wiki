@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:11:54.086Z",
+  "updatedAt": "2026-09-06T08:19:30.886Z",
   "operationalState": "running",
-  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 administrative evidence repairs are accepted and draft PR preparation is released; remote CI and merge authorization remain. S3 instrument review found executable defects; the packet is rejected and recovery remains to be commissioned. The operator chose expanding member and purchase rings with pan/scroll; the simulator geometry repair is released. The released coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. S4 draft PR89 is open at the accepted candidate, with remote CI still pending. The vote-substrate candidate awaits inspection after a zero-inspection dispatch failure. Expanding-ring simulator code is committed but unaccepted; a control setup defect is being repaired. S3 instruments remain rejected. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "The two existing-module compiler preflights passed in separate trees with matching interface dumps. Actual export syntax exposed a gate-design defect that synthetic fixtures missed. The owner is repairing that gate before dispatching the Vote implementation; the full commissioned scope remains required.",
+      "summary": "The vote-substrate implementation has a committed candidate. Its first auditor stopped on a dispatch-contract defect before inspecting code. That terminal seat is retired; the owner is applying the new audit process while retaining the complete original substrate requirements.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Complete the gate repair against real compiler output, then dispatch and supervise the complete vote substrate implementation within the existing mandate and budget.",
+      "next": "Commission the uninspected candidate through complementary blind inspectors, consolidate findings once, and complete the authorized acceptance sequence. No vote-substrate acceptance or release is claimed.",
       "dependencies": [],
       "evidence": [
         {
@@ -740,13 +740,18 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The correspondence candidate has completed its bounded documentation repair and administrative evidence closeout. A replacement local CI run binds the same candidate before and after execution and exits 0. Draft PR preparation is authorized. Earlier mutation evidence retains its original source identity; the final static audits retain their actual findings and scope. S3, S5 and the named correspondence limitations remain open.",
+      "summary": "The correspondence candidate has completed its bounded documentation repair and administrative evidence closeout. A replacement local CI run binds the same candidate before and after execution and exits 0. Draft PR89 is open at the exact accepted candidate. Remote Build and check remains pending; merge is not authorized. Earlier mutation evidence retains its original source identity; the final static audits retain their actual findings and scope. S3, S5 and the named correspondence limitations remain open.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Publish the exact accepted candidate as a draft PR, obtain real remote CI, then return the merge-readiness receipt for exact-candidate authorization.",
+      "next": "Obtain green remote CI at the exact candidate and return merge readiness for authorization.",
       "dependencies": [
         "S-18"
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "label": "S4 draft PR89",
+          "url": "https://github.com/paolino/reactivegas/pull/89"
+        }
+      ]
     },
     {
       "id": "S-21",
@@ -798,7 +803,7 @@
       "state": "in-progress",
       "summary": "The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Identity-refusal and handler-discovery repairs have focused owner evidence, with two probe rows voided and their fixes unrun. The expanding-ring geometry repair is released: twelve additional targeted operations authorized, with an eight-operation control plan recorded before execution. Final validation uses the actual accepted integration base. Final acceptance still requires all 17 original rows under the explicitly amended layout contract. C2 generator preparation has been revised to include actual workflow invocation, all original event domains and an independent witness denominator; implementation and proposed budgets remain uncommissioned.",
+      "next": "Complete geometry-control setup repair and gate preparation, retaining all 17 original audit rows. Perform final validation and independent full-candidate audit on the actual accepted integration base. C2/C3/C4 remain required and uncommissioned work stays uncommissioned.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -1103,9 +1108,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Both member and purchase rings may expand on a pannable/scrollable canvas. Member angles stay stable for unchanged membership, members remain outside purchases, and controls remain readable and reachable. All purchases share the scene. The owner acknowledged the ruling and dispatched the repair.",
+      "summary": "Expanding member and purchase rings are committed, retaining the selected pannable scene. The implementation is unaccepted: exploratory controls lack retained evidence and the silent-cap control failed during setup. Setup diagnosis is released; binding evidence must come from the complete final gate.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Implement expanding geometry and execute the bounded control plan: two baselines and six single-change mutations, with setup/retry margin. Validate the rendered interactions and retain all original audit obligations.",
+      "next": "Diagnose and repair the cap-control setup, freeze the complete gate with retained output, then validate the actual accepted integration base and obtain independent acceptance.",
       "dependencies": [],
       "evidence": []
     }
