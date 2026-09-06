@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T01:38:00.891Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T02:07:00.866Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Kelgroups now has a new matched-test RED/GREEN result for the lost-update class, with full validation and audit still pending. Lean correspondence syntax repairs are committed; retry allowances preserve failed attempts, while mutation-world isolation and census error handling are being corrected. The Lean assessment now lists all authored identities, but source counterexamples show its semantic mapping is incomplete. Simulator geometry still awaits the operator choice.
+Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Lean correspondence validation has resumed: the membership mutation fails at the required helper proofs and its clean positive passes. The permission negative instead hit an import setup failure; one bounded retry is authorized and the failure remains counted. Kelgroups has frozen its revised validation gate for the current candidate. The statement assessment still needs correct individual-sensitivity accounting. Simulator geometry awaits the operator choice.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -44,7 +44,7 @@ gantt
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     S-18 Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
-    S-20 Align executable checks and propositions [blocked] :crit, S-20, 2025-01-03, 1d
+    S-20 Align executable checks and propositions [in-progress] :active, S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [review] :S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
     S-22 Simulate the accepted group model [blocked] :crit, S-22, 2025-01-03, 1d
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — in-progress:** Candidate e1f34a2 retains the in-lock refusal-order repair and adds a concurrent conservation test with bracket cleanup. Retained logs show the matched test failing a counter assertion (1100 expected, 700 observed) in the reported stale-read mutant, then passing on the restored implementation. Exact historical mutant bytes were not retained separately and are being distinguished from reconstruction. Full owner validation and fresh independent full audit remain outstanding; cleanup guarantees and operative wording still need precise scope.
+**Now — in-progress:** Candidate ab25cd1 retains the refusal-order repair and protected registration for the test worker spawned during use, and removes unused bindings introduced by that test repair. Its owner reports a successful narrow typecheck; full validation is still outstanding. The ticket owner has frozen the revised full gate and instructed execution. Earlier e1f34a2 matched-test RED/GREEN receipts remain evidence at that identity, not acceptance of the later repair or proof of live-worker cancellation cleanup.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Bind the complete final packet and permanent controls, preserve the disclosed extra targeted attempt, run the authorized full validation, then commission the fresh full audit. Neither the single matched test nor the preliminary source review grants acceptance.
+**Next:** Complete the instructed full validation, preserve exact mutation inputs and receipt scope, and commission the already-authorized fresh full independent audit over the entire unaccepted candidate.
 
 **Evidence:** No completion evidence claimed.
 
@@ -156,7 +156,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Re-establish conservation, replay and required failure-path cleanup in the full final-candidate audit. Preserve earlier eight-schedule evidence and the new matched control at their actual identities and scope.
+**Next:** Re-establish conservation and replay in the final-candidate audit. Distinguish a returned refusal, a thrown worker exception and cancellation; report which cleanup paths were executed. Earlier counter-failure evidence occurs after both completion joins and does not prove active-worker cancellation cleanup.
 
 **Evidence:** No completion evidence claimed.
 
@@ -328,7 +328,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-17 Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
-| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Lean quality owner |
+| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
 
 ### S-14
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — blocked:** The first submission-2 validation failed in generated checker syntax; both observed source causes are now repaired at b667648, without successful full revalidation yet. The clean close witness passed, while the census helper failed compilation and was repaired in source. The shared mutation directory would mix a mutant membership module into the permission experiment; separate worlds are now specified. The census also needs sort-classification errors to affect its failure result. All failed attempts remain counted.
+**Now — in-progress:** The final command binding was delivered and execution resumed on b667648. The census retry reports success, and the membership mutation triad records compile success, the intended helper-proof failures, and a clean positive. The permission mutant compiled, but its negative check failed at an import before reaching the intended proof; its clean positive passed. This is a counted setup failure. One additional targeted retry has been explicitly allocated within the existing hard ceiling, using preserved mutant bytes and a complete clean dependency overlay.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Finish actual command/input binding, preserve each isolated mutation world, and execute the explicitly allocated remaining controls and final CI. Specific O1 and census retries are authorized; no control may be dropped to fit. Fresh full independent audit and acceptance remain required.
+**Next:** Finish the permission negative retry at its actual proof target, complete every remaining original control and final clean CI, then obtain fresh full independent audit. No missing-module error counts as a semantic kill; the unexpected-sort census error path remains source-verified only.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** New static artifacts now include all158 authored theorem identities; two additional first-column entries are explicitly open role-guard obligations. F07 now distinguishes single-cause attribution from missing historical source-root separation. Source review nevertheless found four omitted statement conditions for pledge_guard_inv and an operation incorrectly linking that helper to a grant mutation. Several operation targets remain family labels rather than literal atoms. These are concrete assessment gaps, not theorem refutations or new executed mutation results.
+**Now — review:** All 158 authored identities remain represented and the missing six-condition pledge statement mapping is repaired. The revised operation map still predicts failure of inline decomposition lemmas from changes to transition arms they do not consume. It also assigns a majority mutant to an even-count theorem whose statement remains true under that change. These are bounded source counterexamples to the assessment, not executed mutants or theorem refutations.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Correct the mapping method across the full relation and operation plan, keep genuine unresolved rows explicit, and complete parent review against every original static-audit finding. No Phase2 or automatic second audit is commissioned.
+**Next:** Distinguish individual sensitivity, upstream build failure and structurally unaffected statements throughout the operation map. Keep genuine OPEN rows and complete parent disposition of all eight original static findings. No Phase2 or additional audit is automatically commissioned.
 
 **Evidence:** No completion evidence claimed.
 
@@ -620,13 +620,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Local inbox and own-journal reporting remain mandatory. Recovery uncovered a further idle correspondence owner and a handback inserted before stale journal text instead of appended at the end. Parent supervision must detect stopped work without a terminal event, as well as normal completion. A fired wait is not evidence that a new wait remains active.
+**Now — standing:** Worker reports remain local inbox and own-journal artifacts. A quality monitor omitted binding-ready tags and never returned on handback. Its replacement was tested against real tags and then returned on a real binding handback; the parent consumed it, corrected the author's mistaken stop and released execution. This is evidence of that wake mechanism, not a guarantee of perpetual supervision.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Require completion waits to match real own-journal events and consume handbacks through immediate owners; retain local-only upward reporting.
+**Next:** Maintain actual returning event waits through validation and audit completion, consuming existing handbacks before selecting a new cursor. Keep terminal reporting local and preserve capacity handoffs.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,13 +636,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Three assurance/tooling slices have landed. Audits and desk reviews are finding real defects and weak evidence claims, while repeated instrument, binding and supervision errors consume work. Failed validation and import-error attempts remain in the ledger; a self-declared targeted-attempt bound breach is disclosed. The desk corrected its own reversed hash attribution by checking files, and used the verified recovery snapshot to explain an alleged unexplained instrument change.
+**Now — standing:** Three assurance/tooling slices have landed. Reviews continue to find real defects and unsupported evidence claims, with every failed attempt retained. The desk corrected its own acquisition-window claim after checking the enclosing bracket masking context; it also found that an alleged live-worker cleanup witness actually failed after both completion joins.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Keep actual attempts, source identity and uncertainty explicit. Finish authorized work without repeating valid checks merely to repair the narrative.
+**Next:** Record corrections against the exact source and execution identities. Preserve required behavior and honest limits without spending builds merely to defend explanatory prose.
 
 **Evidence:** No completion evidence claimed.
 
@@ -652,13 +652,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** Verified remote recovery snapshots retain selected source patches, terminal audit reports, raw evidence, authority and resume records. Snapshot manifests and fresh readback receipts state the exact coverage of each publication. Compiled outputs and selected temporary material are explicitly omitted; this is not a full-host backup.
+**Now — standing:** The simulator owner has replaced its stale resume fragment and marked old aliases historical; the Haskell owner has refreshed its terminal exporter and substrate-wait record. The kelgroups owner has refreshed its candidate and corrected the distinction between the initial audit and the terminal R1 audit. The desk is replacing stale aggregate resume destinations and session instructions from these owner-authored records. Selected snapshots retain evidence at their stated scope, not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Continue authorized recovery sweeps after material transitions, preserve the exact published scope and verify each remote snapshot by fresh readback.
+**Next:** Publish and verify the refreshed selected snapshot and exact aggregate destinations. Reconcile subsequent in-flight phase changes with the live journals before any resurrection; never restart terminal audit contexts.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `4ec104c19415c0ff96952078c8b369edef0e04abcc259481844418270cd89608`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `4db5967383e660cde46b31b2fb58e8fc7e1c1aa686016c437780629aca1741e0`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
