@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T13:20:00.000Z",
+  "updatedAt": "2026-09-06T13:25:00.000Z",
   "operationalState": "running",
-  "summary": "The public simulator gym is current at PR94 head, but landing waits on the concrete #92 mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. #92 now has a qualified native evaluator and a valid RED, with product GREEN running. #76 passed its proof and inversion rows and is parked on the accepted #92 base. #90 has one exact compile correction funded. Kelgroups has one terminal corrected delta seat funded after fixing its gate parser and overlapping schedule. S3 instruments are repaired while semantic completeness remains unmeasured. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The public simulator gym is current at PR94 head. Landing waits on #92, exact combined mandatory CI and a fresh full simulator audit; future model evolution is not a blocker. #92 now has a qualified native evaluator, a valid omission RED, a restored product GREEN and a second named omission RED. #76 is correctly parked on the accepted #92 base. #90 has started its one funded compile correction. Kelgroups measured and funded the exact four-execution terminal delta before launching. S3 instruments are repaired while semantic completeness remains unmeasured. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a repaired the threshold generator. Its first delta found G-7 skipped legal primed identifiers; the ticket owner repaired the gate as a class with permissive parsing plus a refusing census mismatch. That delta duplicated gate and just-ci, leaving five controls unexecuted. The desk raised the S30-2 audit ceiling 8 to 11 for launch attempt 2 of 2 with one gate and two attributable mutation rounds; candidate bytes stay unchanged.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a repaired the threshold generator. Its first delta found G-7 skipped legal primed identifiers; the ticket owner repaired the gate as a class. Preflight then proved two mutation rounds cannot cover five atoms attributably because CURRENT-FRANCHISE and ORDER both touch verdictOf and the former oracle self-cancels under a franchiseSize mutant. The desk raised the final audit ceiling 11 to 12 for exactly one gate plus three mutation rounds; candidate bytes remain unchanged.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Pass the complete hash-bound preflight including a non-overlap check, then run the terminal corrected delta seat. Decide all five named controls and CTRL-1 without hidden invocations; a commissioning block or fourth execution ends the chain.",
+      "next": "Pass the complete hash-bound preflight and launch attempt 2 of 2. Run the gate, ORDER alone, a stored-snapshot CURRENT-FRANCHISE mutant alone, and the disjoint PERM/CTRL-1 plus SHARED-ADMIN round. PARAM stays a zero-execution instrument control. Stop on any commissioning or execution failure.",
       "dependencies": [],
       "evidence": [
         {
@@ -368,9 +368,9 @@
       },
       "owner": "Milestone owner until commissioning",
       "state": "in-progress",
-      "summary": "The #76 Sol continuation preserved genuine producer-derived authorization. A17 compiled the arbitrary-state equivalence, passed all 14 inversion/tightness rows and all 22 composition evaluations, then stopped at mirror coverage. CompositionTests is the exact #92 registered-root defect, so the source is parked unchanged on accepted and landed #92. ProductionHistory is bound to one exact non-executable exception after that wake, with a deletion control and finite-history obligation in #66 S5/#75. Spend remains 12/27 shared and 12/19 author.",
+      "summary": "The #76 Sol continuation preserved producer-derived authorization. A17 compiled the arbitrary-state equivalence, passed all 14 inversion/tightness rows and all 22 composition evaluations, then stopped at mirror coverage. CompositionTests is the exact #92 registered-root defect, so source is parked unchanged on accepted and landed #92. ProductionHistory is bound to one exact arbitrary-state exception after wake, with a deletion control; finite supplied-history validation is now recorded as an open #66 S5/#75 obligation. Spend remains 12/27 shared and 12/19 author.",
       "acceptance": "Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.",
-      "next": "Wait for the accepted #92 exact landing SHA, rebind the complete candidate, run the ProductionHistory deletion control and restored full gate, then A06 and hash-bound inspection. Add no umbrella import or local root workaround.",
+      "next": "Wait for accepted #92 landing, rebind the complete candidate, run the ProductionHistory deletion control and restored full gate, then A06 and hash-bound inspection. Add no umbrella import or local root workaround.",
       "dependencies": [],
       "evidence": [
         {
@@ -809,9 +809,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "PR94 publishes exact head c037bf4 as the live gym at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/. The verified response is HTTP 200, 345636 bytes, SHA-256 c3bf4b3adc76354e2351da7bbf117508be7bf87817dea9c8fc50c9904b801eec. Mandatory Build and check is red on #92 and the fresh full-candidate simulator audit has not run, so PR94 remains draft. Future model changes are not a landing condition.",
+      "summary": "PR94 publishes exact head c037bf4 as the live gym at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/. Verified response: HTTP 200, 345636 bytes, SHA-256 c3bf4b3adc76354e2351da7bbf117508be7bf87817dea9c8fc50c9904b801eec. Mandatory Build and check is red on the unlanded #92 dependency and the fresh full-candidate simulator audit has not run. PR94 remains draft for those concrete gates; future model changes are not a landing condition.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Land the accepted #92 checker repair, rerun mandatory CI on the exact combined PR94 head, then perform the fresh full C1 audit and merge only that audited head. Keep every preview push head-bound and publicly reachable.",
+      "next": "Land accepted #92, rerun mandatory CI on the exact combined PR94 head, then perform the fresh full C1 audit and merge only that audited head. Keep every preview push head-bound and publicly reachable.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -1125,9 +1125,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The public PR94 gym remains current while its mandatory CI truthfully remains red. The story map now records the #92 Lake runtime stop, terminal S3 owner packet and final audit, #90 candidate inspection, #76 inversion boundary, Kelgroups submission-1 rejection and factory launch-preflight repair 4981cd8. C1 still precedes #68 and #69; Voci remains in milestone 3.",
+      "summary": "The public PR94 gym remains current while mandatory CI truthfully remains red. The map records #92 product GREEN plus active omission controls, #76 parked on #92 with the ProductionHistory obligation routed, terminal S3 findings, #90 corrected repair execution, Kelgroups exact terminal denominator and factory skill 4981cd8. C1 still precedes #68 and #69; Voci remains in milestone 3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Clear #92 and the exact C1 audit/landing first, while the isolated implementation and audit lanes continue. Publish this dependency-stage Gantt after each material transition and every accepted landing.",
+      "next": "Clear #92 and the exact C1 audit/landing first while isolated implementation and audit lanes continue. Publish this dependency-stage Gantt after every material transition and accepted landing.",
       "dependencies": [],
       "evidence": []
     },
@@ -1183,9 +1183,9 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "#90 submission 1 at 56c7ceea passed owner and cold inspector gates but returned three adjudicated findings. R1 stopped compiling because test-local CorpusResult lacked Show. The desk raised the ceiling 13 to 14 for exactly deriving Show and one corrected full R1 gate in a fresh Sol context; spend remains 11. D1 and final A4 then fill 14/14 with zero margin.",
+      "summary": "#90 submission 1 at 56c7ceea passed owner and cold inspector gates but returned three adjudicated findings. R1 stopped compiling because test-local CorpusResult lacked Show. A fresh Sol/high context is admitted for exactly deriving Show and one corrected full R1 gate. Spend remains 11/14 before that run; D1 and final A4 then fill 14/14 with zero margin.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Run one corrected R1 with shouldSatisfy intact. If green, freeze submission 2, execute the complete hash-bound D1 including O90-RAW-I2, then final A4. Stop at the first failure; no further repair or launch is funded.",
+      "next": "Complete the one corrected R1 with shouldSatisfy intact. If green, freeze submission 2, execute complete hash-bound D1 including O90-RAW-I2, then final A4. Stop at the first failure; no further repair or launch is funded.",
       "dependencies": [],
       "evidence": []
     },
@@ -1213,9 +1213,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The #92 Sol successor qualified the native Lake evaluator. Its first A1 fixture was invalid because the source was untracked and remains charged; the replacement staged fixture was genuinely built, omitted only by the evaluator mutant and produced the sole intended MIRROR-IMPORT-REACH-GAP. Fresh A1 RED is now valid. Spend is 8/24 total and 8/20 author with A2 product GREEN running.",
+      "summary": "The #92 Sol successor qualified the native Lake evaluator. A staged, genuinely built NextLine.Probe omitted only by an evaluator mutant produced the sole intended MIRROR-IMPORT-REACH-GAP. The restored product checker then reconciled 34/34 built sources and all eight Lake roots GREEN. A3 independently deleted the TraceTests import and produced the sole expected Reactivegas.TraceTests gap. Spend is 9/24 total and 9/20 author.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Require A2 to reconcile dotted-default, inline-root and next-line roots on the product checker. If green, run A3-A8 with every project-source fixture staged before the aggregate; then construct the full two-inspector preflight.",
+      "next": "Continue A4-A8 with every project-source fixture staged before the aggregate. If every omission and ownership control is attributable, freeze the exact candidate and construct the full two-inspector preflight; no semantics change or merge is implied.",
       "dependencies": [
         "S-20"
       ],
