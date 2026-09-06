@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T12:57:00.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T13:04:00.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The public simulator gym is current at PR94 head, but landing waits on the concrete #92 mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. The #92 wrapper route failed before evaluated-root output and has been re-cut around a native Lake evaluator. S3 returned findings with its instruments repaired but semantic completeness still unmeasured. #90 is repairing three adjudicated custody findings, #76 is stopped on a proof-body obligation, and the Kelgroups S30-2 delta audit is live on its repaired candidate. No production coordinator, browser or CLI release is accepted.
+The public simulator gym is current at PR94 head, but landing waits on the concrete #92 mandatory-CI repair and a fresh full simulator audit; future model evolution is not the blocker. The new native Lake evaluator has passed qualification and the full registered-root controls are running. S3 returned findings with instruments repaired but semantic completeness still unmeasured. #90 stopped on a repair-test compile failure, #76 is running one proof-body continuation, and the Kelgroups S30-2 delta audit has found a parser blind spot. No production coordinator, browser or CLI release is accepted.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -120,13 +120,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 submission 1 at b7cca4e was rejected. The ticket owner repaired its own contradictory mandate with GHC RecSel evidence, and the commit owner repaired the unreachable threshold generator in one file with a RED/GREEN pair, producing clean candidate bdeba37a. A fresh Astra/high delta inspector is live under the new hash-bound dispatch preflight; its gate was placed and proved runnable in the detached seat before launch. The five semantic evidence gaps remain explicit.
+**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 submission 1 was rejected, then the mandate and unreachable threshold generator were repaired, producing clean candidate bdeba37a. The fresh delta inspector has found that G-7 silently skips legal primed Haskell identifiers because its binding regex cannot spell them; G-5 separately catches the tested surplus export, so no aggregate-gate escape is claimed. The audit remains in flight and the five semantic evidence gaps remain explicit.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Consume the one S30-2 delta verdict. Accept only if the threshold-domain property survives a fresh different-magnitude challenge and every named semantic gap remains disclosed; a commissioning block has one corrected redispatch at most.
+**Next:** Freeze the terminal delta report and adjudicate once. Any parser repair must refuse when a permissive independent binding census disagrees, rather than adding one apostrophe case. Preserve the threshold-domain class challenge and each named semantic gap.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [Accepted S30-1 candidate — draft PR35](https://github.com/paolino/kelgroups/pull/35)
 
@@ -231,13 +231,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. #76 explicitly carries unfinished runtime work beyond closed #54; it is not a duplicate or an open product ruling about unilateral grants. [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76).
 
-**Now — in-progress:** The #76 Sol continuation preserved genuine producer-derived authorization and built all 22 composition assertions. A16 then failed in the arbitrary-state equivalence proof body, leaving an Option.bind/demand goal unresolved. Spend is 11/24 shared and 11/16 author; no submission exists. The failure is an unclosed proof obligation, not an independently established economic counterexample.
+**Now — in-progress:** The #76 Sol continuation preserved genuine producer-derived authorization and built all 22 composition assertions. A16 failed in the arbitrary-state equivalence proof body. A read-only diagnosis localized the residual to one unknown Boolean guard around identical Option successors, and A17 is now running with a one-line tactic-body-only split. Spend is 12/25 shared and 12/17 author; no submission exists.
 
 **Acceptance:** Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish the read-only proof diagnosis before authorizing more execution. If one proof-body-only repair is sufficient without changing the theorem, semantics or checker, cost that exact command; otherwise re-cut explicitly. Preserve A06, final, initial-inspection and delta units.
+**Next:** Consume the one A17 result. If green, run the already-funded A06 provenance step and construct the hash-bound inspection packet. If it fails, return the exact residual without changing the theorem, transition, checker or economics.
 
 **Evidence:** [Planning draft PR93; implementation not yet accepted](https://github.com/paolino/reactivegas/pull/93)
 
@@ -327,13 +327,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. First D2 implementation slice, ticket #90 under #67. It does not close integrated D2/D3 or the wider escrow story. [Reactivegas #90](https://github.com/paolino/reactivegas/issues/90), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67).
 
-**Now — in-progress:** #90 submission 1 at 56c7ceea passed the owner gate and two cold detached inspector gates, but both inspectors returned findings. One adjudication consolidated them into three blocking obligations: control-label fidelity, first-match duplicate lookup evidence and exact refusal-declaration comparison. The same accountable Sol owner has resumed one combined repair; exactly R1, D1 and final A4 remain within the 13-unit ceiling.
+**Now — in-progress:** #90 submission 1 at 56c7ceea passed the owner gate and two cold detached inspector gates, but both inspectors returned findings. The combined repair R1 then failed to compile because a new shouldSatisfy assertion requires Show CorpusResult; semantic tests never ran. Spend is 11/13 with only D1 and final A4 allocated, so a corrected R1 does not fit and no retry is authorized.
 
 **Acceptance:** One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the one repair without widening custody semantics, run the one hash-bound delta inspection and final exact-candidate gate, then accept or return the remaining concrete finding. No PR or merge follows from the prior green gates.
+**Next:** The ticket owner must return one exact costed continuation or re-cut decision. Preserve the three blocking obligations, failed R1 evidence, one-delta launch topology and final exact-candidate gate; do not borrow D1 or A4 silently.
 
 **Evidence:** No completion evidence claimed.
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The #92 Sol successor proved the intended failure, then three successive executions failed in the Lake hosting mechanism before any evaluated-root output. A2S loaded the exact pinned Lake shared library and exited 139. The desk stopped wrapper retries and re-cut the same campaign around a native scripts/lake-roots executable outside the product Lean tree. Four historical executions remain charged; ceilings are 23 total and 19 author. This is an execution-host defect, not evidence of a model defect or bad root.
+**Now — in-progress:** The #92 Sol successor re-cut the failed interpreter route around a native scripts/lake-roots executable outside the product Lean tree. Native qualification is GREEN: it built, evaluated an isolated Lake workspace and emitted exactly the dotted library, inline-root library and executable roots on the required channel. Spend is 5/23 total and 5/19 author. This validates the hosting architecture on a fixture; it does not yet establish the product checker.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Version and bind the native-evaluator amendment, qualify it once, then rerun A1/A2 and require all three legal root declarations to reconcile before A3. Preserve A3-A8, the full conditional repair campaign, two inspectors, one delta and final verification.
+**Next:** Complete fresh A1 RED and A2 three-root product GREEN, then run A3-A8 without inherited controls. Only after those pass, build the hash-bound two-inspector preflight and retain the conditional repair, delta and final allocations.
 
 **Evidence:** No completion evidence claimed.
 
@@ -680,7 +680,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Next:** Apply the new preflight at the next #90, #92, #76 and Kelgroups audit boundary. Measure accepted candidates per total historical spend and stop a chain on its second commissioning block.
 
-**Evidence:** [Frozen CI execution-unit rule](https://github.com/paolino/llm-settings/commit/e5017ee), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8)
+**Evidence:** [Frozen CI execution-unit rule](https://github.com/paolino/llm-settings/commit/e5017ee), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8), [Bound audit launch retries](https://github.com/paolino/llm-settings/commit/4981cd8)
 
 ### S-32
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `67a4093ada7dff15c39ea797a591026cba18056025343fd96cffd75a4133938f`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a4a2fb5805289dd05bf56ad18bf367d9e38f3dbd666b42b7e5336b86ce60635e`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
