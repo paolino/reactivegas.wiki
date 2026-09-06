@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T10:48:09.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T10:59:53.000Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice has landed in PR35; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 instruments and the first Haskell money-custody slice remain under active repair or implementation. No production coordinator, browser or CLI release is accepted.
+The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice has landed in PR35; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 submission 2 failed its delta audit and a stronger successor owner is authorized under the retained cumulative ceiling. The first Haskell money-custody slice remains under implementation. No production coordinator, browser or CLI release is accepted.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -469,13 +469,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** S3 submission 1 received two findings reports and one consolidated ten-item repair batch. Submission 2 is frozen after those repairs; a fresh delta inspector is active against the prior and current packets. The real compiler pilot remains credited, while proper-shell runtime production, exact mutation classification and the original model-wide measurement obligations still require the terminal delta verdict.
+**Now — in-progress:** S3 submission 2 failed its delta audit after the single repair batch. It regressed restore receipts by naming nonexistent patches, left the constant-yes comparator unchanged and omitted prior evidence from the replacement packet. The old Muse campaign is terminal at two failed submissions; its owner and delta inspector are retired with all evidence preserved. One fresh Codex successor attempt is authorized inside the unchanged cumulative ten-unit ceiling, subject to a complete owner-plus-Grok-auditor schedule fitting the five remaining units.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Consume the delta inspector's terminal verdict, accept only the rows its evidence establishes, and carry any remaining model-wide measurement gaps into the final S3 disposition.
+**Next:** Compile the complete residual packet, prove the stronger successor and full-auditor schedule fits five remaining units, then run that single terminal attempt. Return a concrete shortfall instead of weakening scope or exceeding ten.
 
 **Evidence:** No completion evidence claimed.
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The #92 repair candidate derives top-level root imports from tracked modules and passed its author's six controls. One inspector found a blocking gap: filtering names containing a dot excludes a legitimate namespaced Lake root and can repeat the original import-reach failure. The second inspector self-reported a packet-fence escape and returned SCOPE-FAIL without a verdict; its replacement is active against an empirically read-only packet copy. The ticket owner is correctly holding one adjudication until that replacement terminates.
+**Now — in-progress:** The #92 replacement inspection completed and the single adjudication confirmed the blocking namespaced-root defect plus missing exact receipt binding. Submission 2 now contains a static declared-roots selector and corrected receipt harness, but none of the invalidated checker demonstrations has run. The desk raised the cumulative execution ceiling from ten to thirteen by exactly the measured three-unit shortfall. Seven units are now bound to five checker reruns, one actually built namespaced-root control and one fresh delta inspection; no evidence row may be traded for prose.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Finish the replacement inspection, adjudicate the union once, repair the namespaced-root defect without a quota or fixed allowlist, then establish quality-only and exact combined-candidate evidence before merge authorization.
+**Next:** Execute the five repaired-checker reruns and the built namespaced-root control, then perform the one fresh delta inspection on submission 2. Stop on any retry that would exceed thirteen; only accepted exact combined-candidate evidence can unlock simulator CI.
 
 **Evidence:** No completion evidence claimed.
 
@@ -672,7 +672,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established. Frozen repository CI invocations now have an explicit counting unit: one aggregate attempt includes all mandatory internal checks, while retries and separate experiments still count separately. This fixes an impossible commissioning budget without erasing historical spend or asserting equal costs.
+**Now — standing:** Factory skills require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. Claude/Codex remain preferred for judgment roles while economical implementation seats are retained. The failed Muse S3 repair now triggers the intended bounded substitution: one fresh Codex successor attempt, historical failures and spend preserved, followed by a Grok audit. This is a measured recovery action, not evidence yet that throughput or model cost has improved. Aggregate CI counting remains one invocation per frozen mandatory recipe; retries and separate experiments still count separately.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `de56ac2faabca010104132993201d9e323fa20f83e41f602d1d42aca08d9ac4c`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `03bfa4c36b28695f675d038ab7b5f874b619af869b940fa5d3b854dc3a122cd3`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
