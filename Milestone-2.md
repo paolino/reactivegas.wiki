@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T04:28:49.204Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T04:37:03.492Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Lean correspondence audit preparation continues after a successful bounded inventory measurement; no independent full verdict has returned. The kelgroups vote contract has returned twice and remains unaccepted because its drift check, independent control coverage and interface claims need correction. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
+The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The Lean correspondence auditor is preparing the full command sheet; the separate mutation-planning assessment returned a partial handoff and a fresh bounded static repair has been authorized. The third kelgroups vote-contract revision remains unaccepted because its extraction controls and public-interface evidence are incomplete. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -124,7 +124,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete and independently assess the vote contract before implementation. Revision 2 improves the scope and examples, but comparing frozen inventories does not detect source drift and reviewing author receipts does not independently execute required controls. The epic owns correction; demo #33 and release #34 remain planned dependencies.
+**Next:** Complete and independently assess the vote contract before implementation. Revision 3 now accounts for all fourteen behavioral control reruns, but its header/text extraction and output-copy controls do not establish source completeness; required drift directions also need full independent coverage. The epic owns correction or an exact prerequisite request; demo #33 and release #34 remain planned dependencies.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The two previously verified misnamespaced map entries remain findings. The parent withdrew its later nine-duplicate/151-declaration claim after desk source review found seven legitimate root-wrapper declarations. Its instrument had counted matching files instead of declaration sites. Those obligations are preserved. Remaining causal grounds, classifications and cost claims still need the full static assessment; no new mutation coverage or false-theorem finding is claimed.
+**Now — review:** The parent corrected its erroneous duplicate-identity reduction and returned a partial assessment with 94 rows still unreviewed and an undefined cost model. The desk also challenged a proposed donation mutant: removing a comune-only credit does not falsify the theorem about non-comune balances, although its old proof script may be sensitive to that change. A fresh runtime-only planning repair and full independent static review are authorized; no compiler runs, product edits or coverage-phase execution are granted.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Finish the parent static assessment of the remaining map or return a precise capacity/dependency handoff. No new Lean execution, Phase 2 or independent audit is commissioned by that review.
+**Next:** The quality owner commissions the bounded fresh repair and full static review, preserving the complete Phase 1 mandate, correct identities and measured-cost requirement. If existing receipts cannot support a required cost measurement, return a precise frozen measurement request before execution. Later coverage phases remain required and unauthorized.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** The Lean audit has spent one substantive planning build and two targeted elaborations, including the retained setup failure, leaving eleven and seventy-eight within its current ceiling. Its full plan must still fit. Kelgroups revision 2 proposes twenty-four owner builds and twelve auditor builds, but required independent controls and probe costs remain unresolved; those estimates are not execution grants.
+**Now — standing:** The Lean correspondence audit has spent one substantive planning build and two targeted elaborations, leaving eleven and seventy-eight in its existing ceiling. Its full plan must still fit. The separate S3 repair permits zero project execution and preserves historical spend. Kelgroups revision 3 proposes twenty-three owner builds and twenty-two auditor builds, but extraction/control prerequisites remain unestablished; proposed ceilings are not grants.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -652,7 +652,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 04:11 UTC recovery checkpoint verified 3208 selected files, including the successful planning inventory as a compressed archive whose raw bytes were verified after remote restoration. Newer contract reviews and corrections are pending the next selected checkpoint. This is not a full-host backup.
+**Now — standing:** The 04:29 UTC recovery checkpoint verified 3312 selected files, including the corrected theorem-identity assessment, vote-contract revisions, sealed kelgroups audit and compressed planning inventory with a verified raw-byte round trip. The newer static-repair commission and third vote-contract assessment await the next selected checkpoint. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7d915e92e27d3ede97297f57f09e2466c4f4ba654fbfe9e8d0c527c2ad61fc62`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `ac06ad91dc801e60ecbff153ad111f4aee09343c30b6725c1b6a7adf4181a638`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
