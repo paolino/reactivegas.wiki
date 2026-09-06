@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T05:12:23.662Z",
+  "updatedAt": "2026-09-06T05:25:37.301Z",
   "operationalState": "running",
-  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The correspondence auditor has completed incident revalidation and started its full audit; the first mandatory-path run passed, with no final verdict yet. Static mutation planning needs a final substantive repair. The kelgroups vote-contract checker is undergoing bounded synthetic preflight. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Full correspondence auditing is executing, with no final verdict. The final static mutation-planning packet remains unaccepted and is being sent for independent assessment with known defects disclosed. Kelgroups has a bounded synthetic checker experiment to complete. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -161,7 +161,7 @@
       "state": "blocked",
       "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Revision 6 consumed both synthetic preflight attempts on runner setup failures; the checker remains largely undemonstrated. Parent must review the remaining mutable-source, same-size mapping omission and execution-record defects and return a corrected frozen request before any third harness call. Product implementation remains uncommissioned.",
+      "next": "Complete the bounded synthetic checker experiment after parent review of the corrected harness; one initial run and at most one repair rerun are authorized. Retain both historical setup failures. Return actual mechanism evidence and the precise remaining compiler prerequisites; product implementation is not yet commissioned.",
       "dependencies": [],
       "evidence": [
         {
@@ -740,7 +740,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The original auditor model was restored in the same session and full revalidation completed. The 94-file versioned instrument manifest was independently verified. The auditor started the full original mandate and its first mandatory-path run passed, with both captured output hashes checked. This establishes baseline execution, not completion of the mutation campaign or acceptance of the candidate.",
+      "summary": "The full independent audit is executing on the frozen candidate. Baseline mandatory-path execution passed. An added-predicate control initially stopped at an earlier import-graph check; that failure was retained, and a versioned replacement reached the counterpart checker and rejected both introduced uncovered predicates. This is evidence for a particular control, not a full audit verdict or candidate acceptance.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
       "next": "Continue the commissioned full audit and return its exact-candidate verdict with all required controls and limitations; no acceptance from baseline success.",
       "dependencies": [
@@ -768,9 +768,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill. The final third static submission has now returned in its own directory; all six file hashes are verified, but its revised semantic classifications have not yet been accepted.",
+      "summary": "All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The full independent static assessment is released with these known defects disclosed. No measurement or fourth author submission is authorized.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Parent completes full review of the final submission and commissions its fresh full independent static audit under existing authority. All three author submissions are now spent. No measurement execution is authorized.",
+      "next": "Complete the fresh full static assessment against the original obligations and return a concrete disposition for remaining work. Preserve the frozen author packet and independently challenge parent claims too; no acceptance from an inherited label.",
       "dependencies": [
         "S-18"
       ],
@@ -1035,7 +1035,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The correspondence audit has spent three substantive and five targeted operations, with its full campaign still running. All three authorized static preparation submissions are now spent; the final packet awaits review and a fresh full static audit. Both overwritten predecessor versions were recovered and preserved separately. Kelgroups has spent two synthetic harness calls on setup failures, with zero product builds; another call requires an explicit corrected request.",
+      "summary": "Audit work is progressing, but no new product landing occurred in this sweep. Static author submissions are exhausted. Kelgroups has a newly bounded two-invocation synthetic campaign, with its two historical setup failures retained separately. Reports must distinguish failed instruments, successful controls, accepted slices and the still-undelivered product journey.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Preserve separate operation classes and historical attempts. Reconcile actual full command counts before execution; synthetic fixture results cannot establish real compiler compatibility or semantic completeness.",
       "dependencies": [],
@@ -1056,7 +1056,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 05:11 UTC selected recovery checkpoint verified 4215 files through a fresh remote archive, including incident evidence, versioned preparation artifacts and current audit receipts. Later in-flight writes remain time-scoped. This is not a full-host backup.",
+      "summary": "The 05:12 UTC selected recovery checkpoint verified 4238 files through a fresh remote archive, including the separate final static submission and current audit receipts. Later writes remain time-scoped until captured. This is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.",
       "dependencies": [],

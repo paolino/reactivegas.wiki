@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T05:12:23.662Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T05:25:37.301Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The correspondence auditor has completed incident revalidation and started its full audit; the first mandatory-path run passed, with no final verdict yet. Static mutation planning needs a final substantive repair. The kelgroups vote-contract checker is undergoing bounded synthetic preflight. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
+The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Full correspondence auditing is executing, with no final verdict. The final static mutation-planning packet remains unaccepted and is being sent for independent assessment with known defects disclosed. Kelgroups has a bounded synthetic checker experiment to complete. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -124,7 +124,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Revision 6 consumed both synthetic preflight attempts on runner setup failures; the checker remains largely undemonstrated. Parent must review the remaining mutable-source, same-size mapping omission and execution-record defects and return a corrected frozen request before any third harness call. Product implementation remains uncommissioned.
+**Next:** Complete the bounded synthetic checker experiment after parent review of the corrected harness; one initial run and at most one repair rerun are authorized. Retain both historical setup failures. Return actual mechanism evidence and the precise remaining compiler prerequisites; product implementation is not yet commissioned.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -433,7 +433,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The original auditor model was restored in the same session and full revalidation completed. The 94-file versioned instrument manifest was independently verified. The auditor started the full original mandate and its first mandatory-path run passed, with both captured output hashes checked. This establishes baseline execution, not completion of the mutation campaign or acceptance of the candidate.
+**Now — review:** The full independent audit is executing on the frozen candidate. Baseline mandatory-path execution passed. An added-predicate control initially stopped at an earlier import-graph check; that failure was retained, and a versioned replacement reached the counterpart checker and rejected both introduced uncovered predicates. This is evidence for a particular control, not a full audit verdict or candidate acceptance.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill. The final third static submission has now returned in its own directory; all six file hashes are verified, but its revised semantic classifications have not yet been accepted.
+**Now — review:** All three static author submissions are spent. The final packet improves semantic-versus-proof-failure classifications but remains unaccepted: its own retained compiler log contradicts the claim that elaboration always stops at the first theorem error, a conjunction was incorrectly called insensitive, and the measurement request still has execution-identity gaps. The full independent static assessment is released with these known defects disclosed. No measurement or fourth author submission is authorized.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Parent completes full review of the final submission and commissions its fresh full independent static audit under existing authority. All three author submissions are now spent. No measurement execution is authorized.
+**Next:** Complete the fresh full static assessment against the original obligations and return a concrete disposition for remaining work. Preserve the frozen author packet and independently challenge parent claims too; no acceptance from an inherited label.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** The correspondence audit has spent three substantive and five targeted operations, with its full campaign still running. All three authorized static preparation submissions are now spent; the final packet awaits review and a fresh full static audit. Both overwritten predecessor versions were recovered and preserved separately. Kelgroups has spent two synthetic harness calls on setup failures, with zero product builds; another call requires an explicit corrected request.
+**Now — standing:** Audit work is progressing, but no new product landing occurred in this sweep. Static author submissions are exhausted. Kelgroups has a newly bounded two-invocation synthetic campaign, with its two historical setup failures retained separately. Reports must distinguish failed instruments, successful controls, accepted slices and the still-undelivered product journey.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -652,7 +652,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 05:11 UTC selected recovery checkpoint verified 4215 files through a fresh remote archive, including incident evidence, versioned preparation artifacts and current audit receipts. Later in-flight writes remain time-scoped. This is not a full-host backup.
+**Now — standing:** The 05:12 UTC selected recovery checkpoint verified 4238 files through a fresh remote archive, including the separate final static submission and current audit receipts. Later writes remain time-scoped until captured. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `5fa806fd7aabb18493deb65a21de112b89b138f0859d0e94ad9368482747495a`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6449514c7a7b2bece385ad2d0649707ea461712c1c38c31b149ada49b8b5a47d`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
