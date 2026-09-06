@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T02:38:25.188Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T02:47:47.894Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Both active validation lanes now have executed controls reaching their intended failure: kelgroups rejects its encode-before-refusal mutant, and Lean passes the repaired clean checker then detects added uncovered predicates and omitted classification. Full validation and fresh audits are still required. An overwritten failure receipt was recovered byte-for-byte from the verified remote snapshot. Simulator geometry remains an operator decision.
+Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. The kelgroups candidate has now passed its complete gate and all three final owner checks, with a frozen clean tree; its fresh full independent audit is the next required step. Lean has a clean checker baseline and two intended failure controls, with four funded operations and full audit still remaining. Simulator geometry remains an operator decision.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -25,7 +25,7 @@ gantt
     S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-08, 1d
     section B. Identity and reliable group state
     S-02 Share membership and roles [blocked] :crit, S-02, 2025-01-01, 1d
-    S-03 Reject atomically across group and app [in-progress] :active, S-03, 2025-01-01, 1d
+    S-03 Reject atomically across group and app [review] :S-03, 2025-01-01, 1d
     S-04 Recover the same state after restart [blocked] :crit, S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
     S-05 Separate proposing from assent [ready] :S-05, 2025-01-04, 1d
@@ -109,7 +109,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
 | [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | blocked | Kelgroups epic owner |
-| [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | in-progress | Kelgroups ticket owner |
+| [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | review | Kelgroups ticket owner |
 | [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | blocked | Kelgroups ticket owner |
 
 ### S-02
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — in-progress:** The corrected isolated encode-before-refusal mutation now compiles and breaks both faulting-codec refusal tests at candidate ab25cd1, with exact mutation bytes retained and the candidate restored. Earlier scope and wrong-candidate preflight failures remain distinct. This result permits the already-authorized complete gate and final validation to proceed; it does not replace them or the fresh full independent audit.
+**Now — review:** Candidate ab25cd1 passed the complete gate, all eight original mutation controls, full CI and all three final owner checks. Its clean tree is frozen. The encode-before-refusal mutant broke both faulting-codec refusal tests without a compilation error, and its full-gate mutation digest matches the separately retained isolated mutation. Fresh full independent audit remains required; no acceptance or landing is claimed.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Consume the isolated result through the ticket owner, complete the whole gate and final validation, then freeze and obtain fresh full independent audit over every original row and reliance. No candidate acceptance or landing yet.
+**Next:** Reconcile the final receipt hash citation against the frozen instrument, then commission the already-authorized fresh full audit over the entire unaccepted candidate and every original requirement and reliance.
 
 **Evidence:** No completion evidence claimed.
 
@@ -150,7 +150,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — blocked:** The repaired lost-update class passed eight controlled auditor schedules, with exact ordered persisted events, state and count agreement after reopening. The full audit credits that repair and the strengthened absent-target effect property. Acceptance is still blocked by the separate codec-before-refusal regression; exhaustive schedules and crash recovery are not established.
+**Now — blocked:** The earlier independent audit exercised eight controlled concurrent schedules and credited the lost-update repair with persisted/live/reopened state agreement. The successor now passes complete owner validation after the separate refusal-ordering repair. Final-candidate conservation, replay and refusal assurance still await fresh full independent audit; exhaustive schedules and crash recovery are not established.
 
 **Acceptance:** Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.
 
@@ -620,7 +620,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Worker reports remain local artifacts and journals. The kelgroups ticket stopped after an isolated-control handback without a live wait, so the complete already-authorized sequence was routed again through its epic. A completed read is not a waiting process. The quality owner consumed the recovery and accounting correction without interrupting the active build.
+**Now — standing:** Reports remain local artifacts and journals. Kelgroups has produced a proper final owner handback, which its epic is consuming for audit. The quality owner has real waiting processes, but their script detects handback or death and misses a quiet stopped worker; this specific supervision gap is routed for recovery and a tested stale-event return. A live waiting process alone does not prove the required event can wake its owner.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Three assurance/tooling slices have landed. The latest expensive failures came from the test instruments: an out-of-scope mutation variable and a failed generated-source substitution. Both attempts remain counted. The revised grants name the complete required operations rather than dropping checks to fit the old ceilings.
+**Now — standing:** Three assurance/tooling slices have landed. Kelgroups has now completed its full funded validation after instrument repairs; all failed attempts remain counted. Lean has four funded checks remaining after restoring a missed run to its ledger. Neither clean gates nor exhausted budgets constitute acceptance; final independent reviews remain required.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `4ae28a355f224536d7cf7e5b78c797f62ad57c50491406b96bc5f0fae5752d18`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `eb5973ed4fa07634d3c2abd712808d4bf4b9864ddcf4dfb4b0ee6eb15c98b1c2`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
