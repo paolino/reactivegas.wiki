@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T17:38:22.427Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T17:44:12.392Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-#90 is landed through PR95. #92 quality-only candidate 8df63cf remains unaccepted and unchanged. Submission-2 R1 is retained as charged and uncredited. Corrected R1R V2 then stopped before product execution because freeze-handoff used locale-dependent manifest ordering; its applied diff was byte-identical to the authoritative A2 fixture, no product evidence files exist, and it is uncharged. Desk answered Q-001 with strict option 1: V3 pins LC_ALL=C and retains direct diff plus manifest byte equality, proven first under both observed caller locales. Accounting remains 13/26 total, 12/22 author and 2/5 auditor launches. A fresh V3 lane is being commissioned inside #92; no new ticket was started. PR94 remains the live public simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D remains at execution 1/4 PASS with its exact Astra auditor provider-capacity stalled and protected from input. #76, #68 and #71 remain in flight; prepared later tickets remain parked.
+#90 is landed through PR95. #92 quality-only candidate 8df63cf remains unaccepted and unchanged. Submission-2 R1 is retained as charged and uncredited. Corrected R1R V2 then stopped before product execution because freeze-handoff used locale-dependent manifest ordering; its applied diff was byte-identical to the authoritative A2 fixture, no product evidence files exist, and it is uncharged. Desk answered Q-001 with strict option 1: V3 pins LC_ALL=C and retains direct diff plus manifest byte equality, proven first under both observed caller locales. Accounting remains 13/26 total, 12/22 author and 2/5 auditor launches. Both locale commissioning runs passed without product artifacts; V3 is sealed at packet 12296ced and gate ef5f6a6d, and fresh Grok 4.6 owner %647 has a verified post-cursor START inside #92. No new ticket was started. PR94 remains the live public simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D remains at execution 1/4 PASS with its exact Astra auditor provider-capacity stalled and protected from input. #76, #68 and #71 remain in flight; prepared later tickets remain parked.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #92 quality-only candidate 8df63cf, tree 4ccc8c6, remains directly on master 890a74f with exactly four quality paths. R1 reached the real just ci command but stopped before the mirror subject because its added sources were untracked; it remains charged without kill credit. R1R V2 fixed the exact A/A/A/M index state and generated the authoritative diff SHA 9d6f6cf, but freeze-handoff emitted a different manifest row order under en_GB.UTF-8. No product command or charge occurred. The V3 contract pins LC_ALL=C, preserves byte equality to authoritative manifest 3f05f90a, and requires the same fixture path to pass pre-product under C and en_GB.UTF-8. Accounting stays 13/26 total, 12/22 author and 2/5 launches. Native evaluator bytes must remain unchanged.
+**Now — in-progress:** #92 quality-only candidate 8df63cf, tree 4ccc8c6, remains directly on master 890a74f with exactly four quality paths. R1 reached the real just ci command but stopped before the mirror subject because its added sources were untracked; it remains charged without kill credit. R1R V2 fixed the exact A/A/A/M index state and generated the authoritative diff SHA 9d6f6cf, but freeze-handoff emitted a different manifest row order under en_GB.UTF-8. No product command or charge occurred. The V3 contract pins LC_ALL=C, preserves byte equality to authoritative manifest 3f05f90a, and requires the same fixture path to pass pre-product under C and en_GB.UTF-8. Accounting stays 13/26 total, 12/22 author and 2/5 launches. Native evaluator bytes must remain unchanged. Both commissioning runs passed without product artifacts. V3 packet 12296ced and gate ef5f6a6d are sealed; fresh Grok 4.6 owner %647 STARTed on the unchanged candidate.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Freeze V3 only after both commissioning locale runs produce the authoritative diff and manifest bytes without any product evidence files. Then execute R1R and R2-R10 once each. If they pass without a landing repair, run fresh Astra D1 and I2 on the same candidate, protect F1, and land only after both audits and remote CI pass plus exact-SHA desk authorization.
+**Next:** Supervise the live V3 owner through R1R and then R2-R10 once each. If they pass without a landing repair, run fresh Astra D1 and I2 on the same candidate, protect F1, and land only after both audits and remote CI pass plus exact-SHA desk authorization.
 
 **Evidence:** No completion evidence claimed.
 
@@ -678,7 +678,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the V3 two-locale preflight and launch the fresh Grok 4.6 owner inside #92. Supervise R1R and R2-R10 without retry or scope widening, then run sequential fresh full Astra D1 and I2 audits. Preserve every terminal report and finish only the in-flight tickets.
+**Next:** Supervise the live fresh Grok 4.6 owner in %647 through R1R and R2-R10 without retry or scope widening, then run sequential fresh full Astra D1 and I2 audits. Preserve every terminal report and finish only the in-flight tickets.
 
 **Evidence:** [Sealed audit packets](https://github.com/paolino/llm-settings/commit/3bd353c1), [Runtime-tool preflight and adaptation](https://github.com/paolino/llm-settings/commit/b26bd749)
 
@@ -704,7 +704,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The public PR94 gym remains current at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/ while mandatory CI is red on its unlanded #92 dependency. #92 candidate 8df63cf remains unaccepted and unchanged. R1 is charged and uncredited; R1R V2 is an uncharged pre-product commissioning block caused solely by locale-dependent manifest row order. Q-001 is answered with deterministic LC_ALL=C and direct byte equality. Accounting remains total 13/26, author 12/22 and launches 2/5 while the fresh V3 lane is prepared. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.
+**Now — standing:** The public PR94 gym remains current at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/ while mandatory CI is red on its unlanded #92 dependency. #92 candidate 8df63cf remains unaccepted and unchanged. R1 is charged and uncredited; R1R V2 is an uncharged pre-product commissioning block caused solely by locale-dependent manifest row order. Q-001 is answered with deterministic LC_ALL=C and direct byte equality. Accounting remains total 13/26, author 12/22 and launches 2/5 with V3 sealed at packet 12296ced and gate ef5f6a6d; fresh owner %647 has a verified post-cursor START. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.
 
 **Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `431b84f054890f886a2e19eb6ab72a559f9cf80819edb2fe9c1630ae269ef189`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `0e8be6eb126b6a89a09a2abc468e26cc8cc0809f452fa59cf7790e2a06dfcfe7`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
