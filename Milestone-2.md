@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T05:11:05.696Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T05:12:23.662Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The correspondence auditor has completed incident revalidation and started its full audit; the first mandatory-path run passed, with no final verdict yet. Static mutation planning needs a final substantive repair. The kelgroups vote-contract checker is undergoing bounded synthetic preflight. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill.
+**Now — review:** The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill. The final third static submission has now returned in its own directory; all six file hashes are verified, but its revised semantic classifications have not yet been accepted.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** The second static submission had already been spent on notation alone when the full substantive correction arrived. An explicit final third static submission is authorized to repair the known defects, with both earlier submissions retained. Fresh full independent static review remains required; no project build or measurement authority is granted.
+**Next:** Parent completes full review of the final submission and commissions its fresh full independent static audit under existing authority. All three author submissions are now spent. No measurement execution is authorized.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** The correspondence audit has spent two substantive and five targeted operations. Static preparation has an explicitly authorized final third-submission exception; both spent predecessor sets have been recovered and verified separately. Kelgroups has exhausted two synthetic harness calls on setup failures, with zero product builds. Neither failed setup is semantic evidence or a refunded attempt; another run needs an explicit corrected request.
+**Now — standing:** The correspondence audit has spent three substantive and five targeted operations, with its full campaign still running. All three authorized static preparation submissions are now spent; the final packet awaits review and a fresh full static audit. Both overwritten predecessor versions were recovered and preserved separately. Kelgroups has spent two synthetic harness calls on setup failures, with zero product builds; another call requires an explicit corrected request.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -652,7 +652,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 05:05 UTC selected recovery checkpoint verified 4143 files through a fresh remote archive, including separate incident evidence and updated preparation artifacts. Subsequent audit execution and handback decisions are being captured in the next checkpoint. This is not a full-host backup.
+**Now — standing:** The 05:11 UTC selected recovery checkpoint verified 4215 files through a fresh remote archive, including incident evidence, versioned preparation artifacts and current audit receipts. Later in-flight writes remain time-scoped. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `e989b0c052663bbe27bf20d59f1d4e25e47ec6ee56eaa7dccb1ca7cf6ea10b52`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `5fa806fd7aabb18493deb65a21de112b89b138f0859d0e94ad9368482747495a`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
