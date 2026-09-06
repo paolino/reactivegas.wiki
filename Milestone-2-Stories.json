@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:04:46.860Z",
+  "updatedAt": "2026-09-06T08:11:54.086Z",
   "operationalState": "running",
-  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 final review credits mandatory execution but leaves two administrative evidence gaps under bounded repair. S3 has delivered a new static packet, currently under assessment with instrument gaps identified. The operator chose expanding member and purchase rings with pan/scroll; the simulator geometry repair is released. The released coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 administrative evidence repairs are accepted and draft PR preparation is released; remote CI and merge authorization remain. S3 instrument review found executable defects; the packet is rejected and recovery remains to be commissioned. The operator chose expanding member and purchase rings with pan/scroll; the simulator geometry repair is released. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -740,9 +740,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The final evidence supplement credits the mandatory mirror, source-range, census and axiom checks. Two administrative gaps remain: the post-run commit/tree record and inaccurate preservation links in the closure map. No semantic defect or stale compiled artifact is alleged; candidate acceptance remains pending.",
+      "summary": "The correspondence candidate has completed its bounded documentation repair and administrative evidence closeout. A replacement local CI run binds the same candidate before and after execution and exits 0. Draft PR preparation is authorized. Earlier mutation evidence retains its original source identity; the final static audits retain their actual findings and scope. S3, S5 and the named correspondence limitations remain open.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Recover the original execution record and correct the map. Only if the record is absent, run one unchanged final CI with a complete identity/exit envelope. Parent and desk verify these repairs; no further code audit is commissioned. Remote CI and exact-SHA merge authorization remain required.",
+      "next": "Publish the exact accepted candidate as a draft PR, obtain real remote CI, then return the merge-readiness receipt for exact-candidate authorization.",
       "dependencies": [
         "S-18"
       ],
@@ -767,10 +767,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "review",
-      "summary": "The new operation registry and consistency packet is delivered; its 102-entry manifest was verified. Parent assessment and desk source inspection identified unresolved claims, including a batch script that prints a plan and comparator assertions without corresponding checks. The packet is not accepted; the previous measured experiment remains bounded evidence.",
+      "state": "blocked",
+      "summary": "The fresh static review rejected the instrument packet. Mutation patches do not apply, some wrappers invert success and failure, and the measurement plan does not yet give a complete executable operation list. These are instrument defects; no semantic measurement campaign is accepted or newly authorized.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Complete the already-authorized full static review of the frozen packet, including instrument and accounting findings. No new author submission or project execution has been granted.",
+      "next": "Return one consolidated recovery proposal covering every review finding, with executable setup validation, complete invocation accounting and a bounded repair/review plan before costly measurements.",
       "dependencies": [
         "S-18"
       ],
