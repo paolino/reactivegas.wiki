@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T03:58:16.643Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T04:07:45.580Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups integrated rejecting application API has landed through PR32 with an identical audited tree and green post-merge CI. Three Reactivegas assurance/export slices are landed. The new Lean audit remains before full execution: its bounded planning build succeeded, but the inventory instrument failed to compile; one instrument repair is explicitly authorized within the existing allowance. Static assessment and the remaining kelgroups vote mandate continue. Simulator layout is still an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
+The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The new Lean audit has completed its bounded planning measurement after one retained instrument setup failure; its full command-to-obligation fit and independent verdict remain pending. The remaining kelgroups vote contract is moving to a fresh ticket owner for preparation, and the demo/release requirements now have delivery tickets. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -108,7 +108,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29) | blocked | Kelgroups epic owner |
+| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34) | blocked | Kelgroups epic owner |
 | [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | landed | Kelgroups ticket owner |
 | [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | landed | Kelgroups ticket owner |
 
@@ -116,7 +116,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **As a group member, I want one identity and membership state across the system, so that permissions do not disagree between the group engine and economics.**
 
-**Tracking:** Ticketed. The model ticket is closed; the cross-repository user story remains unfinished under #73 and kelgroups #29. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29).
+**Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
 **Now — blocked:** The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.
 
@@ -124,7 +124,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Finish the #30 requirement-to-evidence/dependency map, including the original client and proof obligations and the wider epic demo/release remainder; then commission against an accepted, costed contract.
+**Next:** A fresh #30 ticket owner is authorized for concrete contract/gate preparation only. Establish the full command plan and realistic ceilings before implementation; #33 and #34 remain dependent planned work.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** Candidate94bb7bb passed final cold owner CI. The fresh full auditor remains before START while completing its discovered command plan. Its authorized planning build succeeded; the inventory elaboration failed on a reserved-keyword syntax error in the auditor instrument, yielding no inventory or semantic result. One separately authorized targeted repair may reuse the verified measurement build within the existing envelope. Failed attempts remain spent; no candidate acceptance follows.
+**Now — review:** Candidate94bb7bb passed owner cold CI. The independent planning build succeeded; the first inventory elaboration failed on an auditor-script keyword collision and remains charged. The one authorized repair succeeded, emitting 3478 distinct owned declarations and 24 predicate candidates with no undecided result-sort records. This is metadata for planning, not a validated classifier, correspondence verdict or completion denominator. Full audit START remains conditional on the complete command sheet fitting the remaining allowance.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete the bounded inventory repair, verify the full command sheet fits the remaining allowance, then perform the whole original audit and independent acceptance. Any further concrete gap returns without automatic retry or scope reduction.
+**Next:** Finish the full command-to-obligation sheet against the discovered metadata, then execute the original full audit under existing authority if the remaining allowance fits. No further desk checkpoint is required; any concrete gap must be returned without narrowing.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Three Reactivegas enabling slices and the kelgroups integrated API are landed. The new Lean audit has spent one substantive planning build and one failed targeted inventory elaboration; one additional targeted instrument attempt is explicitly authorized within its existing ceiling. None is semantic coverage. Historical failures and prior campaigns remain separately accounted.
+**Now — standing:** The new Lean audit has spent one substantive planning build and two targeted inventory elaborations, including the failed setup. It has eleven substantive and seventy-eight targeted operations left in its existing envelope; these are ceilings, not proof the full audit fits. Kelgroups #30 estimates remain unapproved: its twelve listed controls did not fit the advertised arithmetic, so the ticket owner will construct the actual plan.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -652,13 +652,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The latest verified selected recovery checkpoint contains 3091 files, including the sealed 135-file kelgroups final audit and the 58-file Lean preflight packet. Later measurement records and refreshed owner fragments are pending the next sweep. This is selected evidence recovery, not a full-host backup.
+**Now — standing:** The 04:01 UTC selected recovery checkpoint verified 3162 files, including the sealed kelgroups audit, the prior Lean preflight and the first inventory failure. The later successful planning inventory is also preserved locally as a compressed archive with a verified lossless round trip, pending the next selected sweep. This is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Capture current measurement authority and immutable failed receipts, corrected owner fragments and current wiki in the next remotely verified selected snapshot. Preserve explicit limits in stale historical fragment lines.
+**Next:** Publish current planning authority, the successful inventory and the new #30 ticket-owner fragment at the next verified selected checkpoint; preserve earlier failed evidence.
 
 **Evidence:** No completion evidence claimed.
 
@@ -668,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** All 34 grouped stories and all 16 open Reactivegas milestone issues remain mapped. Kelgroups #28 is landed and closed; its vote successor mandate is being reconciled against the original ticket. C1 retains the next Reactivegas-main landing, followed by proposer assent and pledge sovereignty. The coordinator/browser/CLI outcome remains required.
+**Now — standing:** The 34 grouped stories retain all 16 open Reactivegas milestone issues and now explicitly map kelgroups vote #30, demo #33 and release/notes #34. The ruled proposer lifecycle is again separated from unruled refusal policy. C1 retains the next Reactivegas-main landing, followed by proposer assent and pledge sovereignty. The full coordinator/browser/CLI outcome remains required.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a87df5a9db449a9e8c05cf27b600bdfd69223d44a16c9b6f03a6764df64cb74c`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6ec428fe0f78e398963b5383b94f6c55d0cc7035db428eab9431eeec88ad1db6`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

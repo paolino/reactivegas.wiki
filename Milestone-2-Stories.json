@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T03:58:16.643Z",
+  "updatedAt": "2026-09-06T04:07:45.580Z",
   "operationalState": "running",
-  "summary": "The kelgroups integrated rejecting application API has landed through PR32 with an identical audited tree and green post-merge CI. Three Reactivegas assurance/export slices are landed. The new Lean audit remains before full execution: its bounded planning build succeeded, but the inventory instrument failed to compile; one instrument repair is explicitly authorized within the existing allowance. Static assessment and the remaining kelgroups vote mandate continue. Simulator layout is still an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The new Lean audit has completed its bounded planning measurement after one retained instrument setup failure; its full command-to-obligation fit and independent verdict remain pending. The remaining kelgroups vote contract is moving to a fresh ticket owner for preparation, and the demo/release requirements now have delivery tickets. Simulator layout remains an operator decision. The released Haskell coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -141,15 +141,27 @@
           {
             "label": "kelgroups #29",
             "url": "https://github.com/paolino/kelgroups/issues/29"
+          },
+          {
+            "label": "kelgroups #30",
+            "url": "https://github.com/paolino/kelgroups/issues/30"
+          },
+          {
+            "label": "kelgroups #33",
+            "url": "https://github.com/paolino/kelgroups/issues/33"
+          },
+          {
+            "label": "kelgroups #34",
+            "url": "https://github.com/paolino/kelgroups/issues/34"
           }
         ],
-        "note": "The model ticket is closed; the cross-repository user story remains unfinished under #73 and kelgroups #29."
+        "note": "The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims."
       },
       "owner": "Kelgroups epic owner",
       "state": "blocked",
       "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Finish the #30 requirement-to-evidence/dependency map, including the original client and proof obligations and the wider epic demo/release remainder; then commission against an accepted, costed contract.",
+      "next": "A fresh #30 ticket owner is authorized for concrete contract/gate preparation only. Establish the full command plan and realistic ceilings before implementation; #33 and #34 remain dependent planned work.",
       "dependencies": [],
       "evidence": [
         {
@@ -728,9 +740,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "Candidate94bb7bb passed final cold owner CI. The fresh full auditor remains before START while completing its discovered command plan. Its authorized planning build succeeded; the inventory elaboration failed on a reserved-keyword syntax error in the auditor instrument, yielding no inventory or semantic result. One separately authorized targeted repair may reuse the verified measurement build within the existing envelope. Failed attempts remain spent; no candidate acceptance follows.",
+      "summary": "Candidate94bb7bb passed owner cold CI. The independent planning build succeeded; the first inventory elaboration failed on an auditor-script keyword collision and remains charged. The one authorized repair succeeded, emitting 3478 distinct owned declarations and 24 predicate candidates with no undecided result-sort records. This is metadata for planning, not a validated classifier, correspondence verdict or completion denominator. Full audit START remains conditional on the complete command sheet fitting the remaining allowance.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Complete the bounded inventory repair, verify the full command sheet fits the remaining allowance, then perform the whole original audit and independent acceptance. Any further concrete gap returns without automatic retry or scope reduction.",
+      "next": "Finish the full command-to-obligation sheet against the discovered metadata, then execute the original full audit under existing authority if the remaining allowance fits. No further desk checkpoint is required; any concrete gap must be returned without narrowing.",
       "dependencies": [
         "S-18"
       ],
@@ -1023,7 +1035,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Three Reactivegas enabling slices and the kelgroups integrated API are landed. The new Lean audit has spent one substantive planning build and one failed targeted inventory elaboration; one additional targeted instrument attempt is explicitly authorized within its existing ceiling. None is semantic coverage. Historical failures and prior campaigns remain separately accounted.",
+      "summary": "The new Lean audit has spent one substantive planning build and two targeted inventory elaborations, including the failed setup. It has eleven substantive and seventy-eight targeted operations left in its existing envelope; these are ceilings, not proof the full audit fits. Kelgroups #30 estimates remain unapproved: its twelve listed controls did not fit the advertised arithmetic, so the ticket owner will construct the actual plan.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Bind every new allowance to the full command-to-obligation sheet and preserve separate operation classes, historical attempts and actual assurance limits.",
       "dependencies": [],
@@ -1044,9 +1056,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The latest verified selected recovery checkpoint contains 3091 files, including the sealed 135-file kelgroups final audit and the 58-file Lean preflight packet. Later measurement records and refreshed owner fragments are pending the next sweep. This is selected evidence recovery, not a full-host backup.",
+      "summary": "The 04:01 UTC selected recovery checkpoint verified 3162 files, including the sealed kelgroups audit, the prior Lean preflight and the first inventory failure. The later successful planning inventory is also preserved locally as a compressed archive with a verified lossless round trip, pending the next selected sweep. This is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Capture current measurement authority and immutable failed receipts, corrected owner fragments and current wiki in the next remotely verified selected snapshot. Preserve explicit limits in stale historical fragment lines.",
+      "next": "Publish current planning authority, the successful inventory and the new #30 ticket-owner fragment at the next verified selected checkpoint; preserve earlier failed evidence.",
       "dependencies": [],
       "evidence": []
     },
@@ -1065,7 +1077,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All 34 grouped stories and all 16 open Reactivegas milestone issues remain mapped. Kelgroups #28 is landed and closed; its vote successor mandate is being reconciled against the original ticket. C1 retains the next Reactivegas-main landing, followed by proposer assent and pledge sovereignty. The coordinator/browser/CLI outcome remains required.",
+      "summary": "The 34 grouped stories retain all 16 open Reactivegas milestone issues and now explicitly map kelgroups vote #30, demo #33 and release/notes #34. The ruled proposer lifecycle is again separated from unruled refusal policy. C1 retains the next Reactivegas-main landing, followed by proposer assent and pledge sovereignty. The full coordinator/browser/CLI outcome remains required.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Publish and read back the reconciled story register and dependency-stage Gantt, then capture the selected recovery evidence. Retain all unimplemented product requirements.",
       "dependencies": [],
