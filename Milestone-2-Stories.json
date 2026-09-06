@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T15:05:16.241Z",
+  "updatedAt": "2026-09-06T15:59:43.142Z",
   "operationalState": "running",
-  "summary": "#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected successor has produced quality-only commit 8df63cf on current master and passed native qualification plus the first import-reach RED control, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has frozen its V2 packet and started the sole fresh Codex/Astra evidence audit on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.",
+  "summary": "#90 is landed through PR95. #92 now has a quality-only candidate 8df63cf directly on master with all eleven author rows complete; a fresh Codex Sol quality supervisor is refreezing the first of two sequential Codex/Astra inspection packets, so the candidate is still unaccepted. PR94 remains the live public simulator gym and waits only on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has one of four executions complete with the full gate passing; its sole Astra auditor is provider-capacity stalled and preserved unchanged under new Codex Sol supervision. #76 remains parked on #92, #68 and #71 remain in flight behind their existing dependencies, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted. Active control roles have moved from Claude Opus to Codex Sol. No new ticket will start; prepared #69, #75, #81, #82, #83 and #84 remain parked.",
   "groups": [
     {
       "id": "outcome",
@@ -157,11 +157,11 @@
         ],
         "note": "The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims."
       },
-      "owner": "Kelgroups epic owner",
+      "owner": "Codex Sol Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C terminated at 0/4 before candidate inspection. Its evidence-only S30-2D successor froze a complete V2 packet and launched the sole fresh Codex/Astra auditor at 15:02:56Z with four ordered executions, zero product submissions and zero repair authority.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. Evidence-only S30-2D has one sole Codex/Astra launch: execution 1/4 ran the complete gate and passed; executions 2-4 remain unspent. The same live auditor is provider-capacity stalled and is preserved without input, retry, model switch or replacement while the Opus control seats are replaced by Codex Sol.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Read the S30-2D terminal four-command verdict, adjudicate it once against the unchanged candidate, and land only if every required row passes. Any product finding returns without repair authority.",
+      "next": "Let the same S30-2D auditor resume or terminalize. Run only its original remaining three executions, adjudicate once against the unchanged candidate, and land only if every required row passes. Start no other Kelgroups ticket.",
       "dependencies": [],
       "evidence": [
         {
@@ -807,7 +807,7 @@
         ],
         "note": "Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice."
       },
-      "owner": "Simulator ticket owner",
+      "owner": "Codex Sol simulator ticket owner",
       "state": "in-progress",
       "summary": "PR94 publishes exact head c037bf4 as the live gym at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/. Verified response: HTTP 200, 345636 bytes, SHA-256 c3bf4b3adc76354e2351da7bbf117508be7bf87817dea9c8fc50c9904b801eec. Mandatory Build and check is red on the unlanded #92 dependency and the fresh full-candidate simulator audit has not run. PR94 remains draft for those concrete gates; future model changes are not a landing condition.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
@@ -960,7 +960,7 @@
         ],
         "note": "#71 owns the current design record. Closed historical #47 is superseded; no old draft is accepted by this story."
       },
-      "owner": "Design-record ticket owner",
+      "owner": "Codex Sol design-record ticket owner",
       "state": "review",
       "summary": "PR77 remains draft at 77f8be6. Static repairs are committed and pushed; final validation and independent audit wait for the final accepted model/quality base. One extra full build was caused by a contradictory owner instruction and is recorded, not erased.",
       "acceptance": "The design matches accepted source, with fail-closed discovered citation checking and laws, witnesses, authority and unfinished requirements distinguished.",
@@ -1032,9 +1032,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Upward reports remain local files and journals; no worker writes into the human composer. Live preflight found that the nudger could mistake a bordered empty composer or a background-running pane for stale input. Factory revision 9e970415 repaired those shapes plus non-breaking-space empties, passed 14 scanner cases and skill validation, and the reactivegas-only Haiku watchdog started with human pane %510 excluded and zero candidates across two scans.",
+      "summary": "Upward reports remain local files and journals; no worker writes into the human composer. Factory head cb154732 repairs pointer transport to one buffer load, one paste and one Enter, accepts only post-cursor journal acknowledgement, refuses panes below 40x8, and never resubmits after timeout. Behavioral tests and independent review pass. The active Reactivegas control roles have been replaced with fresh Codex Sol seats using this transport; terminal Opus panes were retired.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and continue durable local-file reporting. Treat any new false candidate as a scanner defect before allowing another Enter.",
+      "next": "Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and treat every timeout as uncertain delivery without another Enter. Keep human pane %510 excluded.",
       "dependencies": [],
       "evidence": [
         {
@@ -1058,9 +1058,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory packet V2 content from 6aa0ad7c remains byte-identical and active frozen audits retain those exact tool bytes. Repository head 9e970415 changes only the pane-nudger safety logic. Audit packets bind bytes, strict counters, target-pane tools and one dispatch receipt, current campaign ledger and current row ledger; these roles establish presence, uniqueness and immutability while auditors still judge their truth and completeness.",
+      "summary": "Factory packet V2 remains active and factory head cb154732 adds the verified single-submit pointer transport. The milestone desk replaced the live Claude Opus quality, simulator, proposer, design and Kelgroups epic control seats with fresh Codex Sol seats while preserving candidates, counters, frozen packets and audit attempts. The live S30-2D Astra auditor was not restarted. Prepared but unstarted tickets remain parked.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Apply packet V2 prospectively from a clean exact skill revision, bind executed tool bytes and role profiles, keep launch receipts separate from sealed pre-launch receipts, and preserve every failed attempt and zero-execution block in campaign accounting.",
+      "next": "Use Codex Sol for active ticket-owner and supervisor roles, keep independent audits on eligible non-author families, preserve every spent attempt, and finish only the already in-flight lanes. Do not start #69, #75, #81, #82, #83 or #84.",
       "dependencies": [],
       "evidence": [
         {
@@ -1109,9 +1109,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, #92 successor commit 8df63cf with N1/A1 evidence, #76 parked on #92, terminal S3 semantic gaps, live Kelgroups S30-2D audit, selected recovery da8cd177 and factory head 9e970415. C1 precedes #68/#69; Voci remains M3.",
+      "summary": "The public PR94 gym remains current while its mandatory CI is truthfully red. #92 quality-only candidate 8df63cf completed all eleven author rows and is entering its two sequential blind inspections under a fresh Codex Sol supervisor. #76 is parked on #92; #68 and #71 retain their existing dependency waits. Kelgroups S30-2D has execution 1/4 PASS and is provider-capacity stalled in the same live Astra seat. Active Opus control roles were replaced by Sol; no new ticket will start. Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Run the #92 successor to acceptance and landing, then rebase C1, run combined mandatory CI and the fresh full simulator audit, and land PR94. Republish this register after each material transition.",
+      "next": "Finish #92 and land it if both inspections support acceptance, then rebase and fully audit PR94, wake #76, and finish #68/#71 in their existing order. Keep #69/#75/#81/#82/#83/#84 parked and republish this map at each material transition.",
       "dependencies": [],
       "evidence": []
     },
@@ -1200,11 +1200,11 @@
         ],
         "note": "Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery."
       },
-      "owner": "Lean quality owner",
+      "owner": "Codex Sol Lean quality owner",
       "state": "in-progress",
-      "summary": "#92 submission 1 at 580e3d5 remains rejected. The corrected successor runs from master 890a74f with an exact four-path quality fence and separately reconstructed C1 integration tree. Fresh Grok owner %633 committed quality-only 8df63cf, passed reconstructible native qualification N1 and killed A1 with the named MIRROR-IMPORT-REACH-GAP. Remaining author rows and both blind Codex/Astra inspections are still open; no candidate is accepted.",
+      "summary": "#92 submission 1 at 580e3d5 remains rejected. The corrected quality-only candidate 8df63cf, tree 4ccc8c6, is directly on master 890a74f and changes exactly four quality paths. Fresh Grok owner %633 completed all eleven author rows on the first submission, including native root qualification, seven can-fail rows, shipped-path B-minus-S refusal, its disabling control, and full combined-tree just ci. A fresh Codex Sol supervisor is versioning and refreezing sequential I1 then I2 Codex/Astra packets because the predecessor Opus-commissioned I1 packet was never launched. No inspection verdict or acceptance exists yet.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Finish the remaining bounded author controls and combined integration row, freeze the sequential V2 audit packets, obtain both fresh inspector verdicts, and land the exact quality-only candidate only after acceptance. Then rebase C1; future model changes are not a landing condition.",
+      "next": "Launch I1 and I2 sequentially from complete refrozen packets, adjudicate their full-candidate verdicts, run only already-authorized bounded repair if needed, and land exact quality-only 8df63cf only after acceptance. Then rebase C1.",
       "dependencies": [
         "S-20"
       ],

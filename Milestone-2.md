@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T15:05:16.241Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T15:59:43.142Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected successor has produced quality-only commit 8df63cf on current master and passed native qualification plus the first import-reach RED control, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has frozen its V2 packet and started the sole fresh Codex/Astra evidence audit on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.
+#90 is landed through PR95. #92 now has a quality-only candidate 8df63cf directly on master with all eleven author rows complete; a fresh Codex Sol quality supervisor is refreezing the first of two sequential Codex/Astra inspection packets, so the candidate is still unaccepted. PR94 remains the live public simulator gym and waits only on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2D has one of four executions complete with the full gate passing; its sole Astra auditor is provider-capacity stalled and preserved unchanged under new Codex Sol supervision. #76 remains parked on #92, #68 and #71 remain in flight behind their existing dependencies, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted. Active control roles have moved from Claude Opus to Codex Sol. No new ticket will start; prepared #69, #75, #81, #82, #83 and #84 remain parked.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -110,7 +110,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34) | in-progress | Kelgroups epic owner |
+| [S-02 Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34) | in-progress | Codex Sol Kelgroups epic owner |
 | [S-03 Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | landed | Kelgroups ticket owner |
 | [S-04 Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | landed | Kelgroups ticket owner |
 
@@ -120,13 +120,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C terminated at 0/4 before candidate inspection. Its evidence-only S30-2D successor froze a complete V2 packet and launched the sole fresh Codex/Astra auditor at 15:02:56Z with four ordered executions, zero product submissions and zero repair authority.
+**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. Evidence-only S30-2D has one sole Codex/Astra launch: execution 1/4 ran the complete gate and passed; executions 2-4 remain unspent. The same live auditor is provider-capacity stalled and is preserved without input, retry, model switch or replacement while the Opus control seats are replaced by Codex Sol.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Read the S30-2D terminal four-command verdict, adjudicate it once against the unchanged candidate, and land only if every required row passes. Any product finding returns without repair authority.
+**Next:** Let the same S30-2D auditor resume or terminalize. Run only its original remaining three executions, adjudicate once against the unchanged candidate, and land only if every required row passes. Start no other Kelgroups ticket.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [Accepted S30-1 candidate — draft PR35](https://github.com/paolino/kelgroups/pull/35)
 
@@ -349,7 +349,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
 | [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
-| [S-36 Keep mandatory checks working when project roots grow](#s-36) | enabler | Ticketed — [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [S-36 Keep mandatory checks working when project roots grow](#s-36) | enabler | Ticketed — [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Codex Sol Lean quality owner |
 
 ### S-14
 
@@ -485,13 +485,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #92 submission 1 at 580e3d5 remains rejected. The corrected successor runs from master 890a74f with an exact four-path quality fence and separately reconstructed C1 integration tree. Fresh Grok owner %633 committed quality-only 8df63cf, passed reconstructible native qualification N1 and killed A1 with the named MIRROR-IMPORT-REACH-GAP. Remaining author rows and both blind Codex/Astra inspections are still open; no candidate is accepted.
+**Now — in-progress:** #92 submission 1 at 580e3d5 remains rejected. The corrected quality-only candidate 8df63cf, tree 4ccc8c6, is directly on master 890a74f and changes exactly four quality paths. Fresh Grok owner %633 completed all eleven author rows on the first submission, including native root qualification, seven can-fail rows, shipped-path B-minus-S refusal, its disabling control, and full combined-tree just ci. A fresh Codex Sol supervisor is versioning and refreezing sequential I1 then I2 Codex/Astra packets because the predecessor Opus-commissioned I1 packet was never launched. No inspection verdict or acceptance exists yet.
 
 **Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
 
 **Dependencies:** [S-20: Align executable checks and propositions](#s-20)
 
-**Next:** Finish the remaining bounded author controls and combined integration row, freeze the sequential V2 audit packets, obtain both fresh inspector verdicts, and land the exact quality-only candidate only after acceptance. Then rebase C1; future model changes are not a landing condition.
+**Next:** Launch I1 and I2 sequentially from complete refrozen packets, adjudicate their full-candidate verdicts, run only already-authorized bounded repair if needed, and land exact quality-only 8df63cf only after acceptance. Then rebase C1.
 
 **Evidence:** No completion evidence claimed.
 
@@ -499,7 +499,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-22 Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | in-progress | Simulator ticket owner |
+| [S-22 Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | in-progress | Codex Sol simulator ticket owner |
 | [S-23 See pending versus accepted before acting](#s-23) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | planned | Simulator ticket owner |
 | [S-24 Use the shared economic core in a browser](#s-24) | product | Ticketed — [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82), [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84) | planned | Milestone owner until commissioning |
 | [S-25 Define client transition authority](#s-25) | enabler | Ticketed — [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84), [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82) | planned | Future browser ticket owner |
@@ -606,7 +606,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [S-28 Read the current model truthfully](#s-28) | enabler | Ticketed — [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71) | review | Design-record ticket owner |
+| [S-28 Read the current model truthfully](#s-28) | enabler | Ticketed — [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71) | review | Codex Sol design-record ticket owner |
 | [S-29 Decide legacy feature inclusion explicitly](#s-29) | operation | Ticketed — [M3 follow-up #91](https://github.com/paolino/reactivegas/issues/91), [M2 design record #71](https://github.com/paolino/reactivegas/issues/71) | delivered | Milestone owner / design-record owner |
 
 ### S-28
@@ -656,13 +656,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Upward reports remain local files and journals; no worker writes into the human composer. Live preflight found that the nudger could mistake a bordered empty composer or a background-running pane for stale input. Factory revision 9e970415 repaired those shapes plus non-breaking-space empties, passed 14 scanner cases and skill validation, and the reactivegas-only Haiku watchdog started with human pane %510 excluded and zero candidates across two scans.
+**Now — standing:** Upward reports remain local files and journals; no worker writes into the human composer. Factory head cb154732 repairs pointer transport to one buffer load, one paste and one Enter, accepts only post-cursor journal acknowledgement, refuses panes below 40x8, and never resubmits after timeout. Behavioral tests and independent review pass. The active Reactivegas control roles have been replaced with fresh Codex Sol seats using this transport; terminal Opus panes were retired.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and continue durable local-file reporting. Treat any new false candidate as a scanner defect before allowing another Enter.
+**Next:** Keep the reactivegas watchdog live, preserve NUDGED and ANOMALY receipts, and treat every timeout as uncertain delivery without another Enter. Keep human pane %510 excluded.
 
 **Evidence:** [Dim-suggestion scanner repair and isolated tests](https://github.com/paolino/llm-settings/commit/e5017ee)
 
@@ -672,13 +672,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Factory packet V2 content from 6aa0ad7c remains byte-identical and active frozen audits retain those exact tool bytes. Repository head 9e970415 changes only the pane-nudger safety logic. Audit packets bind bytes, strict counters, target-pane tools and one dispatch receipt, current campaign ledger and current row ledger; these roles establish presence, uniqueness and immutability while auditors still judge their truth and completeness.
+**Now — standing:** Factory packet V2 remains active and factory head cb154732 adds the verified single-submit pointer transport. The milestone desk replaced the live Claude Opus quality, simulator, proposer, design and Kelgroups epic control seats with fresh Codex Sol seats while preserving candidates, counters, frozen packets and audit attempts. The live S30-2D Astra auditor was not restarted. Prepared but unstarted tickets remain parked.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Apply packet V2 prospectively from a clean exact skill revision, bind executed tool bytes and role profiles, keep launch receipts separate from sealed pre-launch receipts, and preserve every failed attempt and zero-execution block in campaign accounting.
+**Next:** Use Codex Sol for active ticket-owner and supervisor roles, keep independent audits on eligible non-author families, preserve every spent attempt, and finish only the already in-flight lanes. Do not start #69, #75, #81, #82, #83 or #84.
 
 **Evidence:** [Sealed audit packets](https://github.com/paolino/llm-settings/commit/3bd353c1), [Runtime-tool preflight and adaptation](https://github.com/paolino/llm-settings/commit/b26bd749)
 
@@ -704,13 +704,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, #92 successor commit 8df63cf with N1/A1 evidence, #76 parked on #92, terminal S3 semantic gaps, live Kelgroups S30-2D audit, selected recovery da8cd177 and factory head 9e970415. C1 precedes #68/#69; Voci remains M3.
+**Now — standing:** The public PR94 gym remains current while its mandatory CI is truthfully red. #92 quality-only candidate 8df63cf completed all eleven author rows and is entering its two sequential blind inspections under a fresh Codex Sol supervisor. #76 is parked on #92; #68 and #71 retain their existing dependency waits. Kelgroups S30-2D has execution 1/4 PASS and is provider-capacity stalled in the same live Astra seat. Active Opus control roles were replaced by Sol; no new ticket will start. Voci remains M3.
 
 **Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Run the #92 successor to acceptance and landing, then rebase C1, run combined mandatory CI and the fresh full simulator audit, and land PR94. Republish this register after each material transition.
+**Next:** Finish #92 and land it if both inspections support acceptance, then rebase and fully audit PR94, wake #76, and finish #68/#71 in their existing order. Keep #69/#75/#81/#82/#83/#84 parked and republish this map at each material transition.
 
 **Evidence:** No completion evidence claimed.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `530047d8da54ce498820cda85d60d0a4d967a56461f6e4b1e69b0fc89a3e1017`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `c80cbc01576e29b6bf33412395442c984a90d682c8d885bad4808c4e4c74d184`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
