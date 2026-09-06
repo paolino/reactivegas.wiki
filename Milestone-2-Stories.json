@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:58:03.751Z",
+  "updatedAt": "2026-09-06T09:04:30.380Z",
   "operationalState": "running",
   "summary": "S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.",
   "groups": [
@@ -158,10 +158,10 @@
         "note": "The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims."
       },
       "owner": "Kelgroups epic owner",
-      "state": "review",
-      "summary": "Kelgroups #28 is landed. The #30 voting substrate has implemented candidate 2a900a8; three blind inspectors returned findings, including a blocking semantics finding. Ticket owner adjudicates one repair batch.",
+      "state": "in-progress",
+      "summary": "Kelgroups #28 is landed. The #30 voting candidate has one adjudicated repair batch from three blind inspections. A stalled unsent repair prompt was recovered through its supervisor; original audit spend and findings remain.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Repair the adjudicated findings and obtain acceptance before releasing the downstream core implementation.",
+      "next": "Complete the one repair batch and delta inspection before substrate acceptance.",
       "dependencies": [],
       "evidence": [
         {
@@ -1117,9 +1117,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Expanding-ring code and geometry observations exist. Final validation caught missing pins for newly landed Lean sources; repaired candidate 48f76d9 is unaccepted. One full gate rerun and CI are authorized, followed conditionally by the full independent audit.",
+      "summary": "Full simulator gate-v17 passed on candidate48f76d9. Final CI failed at the newly landed mirror reconciliation step. A same-command base CI control is running to identify the responsible integration boundary; no candidate acceptance.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Complete actual-base gate and CI, then execute the commissioned full 17-row audit. Preserve failed attempts and coverage limits.",
+      "next": "Resolve the measured CI failure, then perform the authorized full independent candidate audit. No attribution from invalid setup controls.",
       "dependencies": [],
       "evidence": []
     },
@@ -1147,7 +1147,7 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "Implementation ticket #90 is open in M2 and commissioned. The whole-vote-substrate wait was unnecessary for this bounded slice. Owner is preparing the implementation lane; no accepted candidate yet.",
+      "summary": "Issue #90 is commissioned. Ticket owner592 started at08:54:29Z under Haskell epic504, with the four-arm mandate, real build/CI wiring, partial replay and direct refusal/effect tests, one shared execution budget and independent inspectors. No accepted implementation candidate yet.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
       "next": "Owner dispatches the issue-backed implementation and two blind inspectors under one shared ten-execution budget; at most one repair batch.",
       "dependencies": [],
