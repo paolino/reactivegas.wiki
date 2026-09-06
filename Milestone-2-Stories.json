@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T09:04:30.380Z",
+  "updatedAt": "2026-09-06T09:41:38.422Z",
   "operationalState": "running",
-  "summary": "S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.",
+  "summary": "The first Haskell money-custody slice has passed baseline CI and frozen its implementation mandate. S4 is landed, but its checker rejects legitimate simulator driver roots; repair #92 now owns that integration blocker. Simulator gate-v17 passed, while final CI and independent acceptance remain pending. S3 instruments are under blind inspection and kelgroups voting remains in its adjudicated repair. The production coordinator, browser and CLI are not delivered.",
   "groups": [
     {
       "id": "outcome",
@@ -777,9 +777,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "S3 instrument recovery has executed its first real compiler run at the accepted S4 base, exit 0. Repaired patches apply 8/8 where the originals fail 8/8. Remaining instruments and semantic measurements still require completion and independent inspection.",
+      "summary": "S3 has a real compiler pilot: the definition mutation makes the expected dependent theorem fail, and restoration builds. Frozen recovery instruments are under two blind inspections. A runtime producer attempt failed outside the required Nix shell; it is a recorded setup failure, not a semantic kill. Original model-wide measurement obligations remain open.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Run the real compiler pilot, then blind inspection; original semantic measurements remain required.",
+      "next": "Adjudicate the blind findings once, then perform the single allowed repair including proper-shell runtime production and replay. Preserve the original semantic measurement obligations.",
       "dependencies": [
         "S-18"
       ],
@@ -805,9 +805,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.",
+      "summary": "Full C1 gate-v17 passed on 48f76d9 after the earlier audit findings. Final CI fails on the mirror checker import-reach contract, while isolated accepted-base CI passes. The quality-owned repair is #92. Earlier findings stay open to the required fresh full-candidate audit; no C1 acceptance or landing, and C2/C3/C4 remain required.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Complete geometry-control setup repair and gate preparation, retaining all 17 original audit rows. Perform final validation and independent full-candidate audit on the actual accepted integration base. C2/C3/C4 remain required and uncommissioned work stays uncommissioned.",
+      "next": "Integrate accepted #92 repair, revalidate the actual final candidate, then perform the authorized full independent C1 audit before landing.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -1028,11 +1028,16 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers. A replacement epic owner also missed a child handback while idle with unsent text; the desk preserved that text and delivered the actual artifact pointer, acknowledged at 06:26:48Z. Staffing changes do not substitute for an armed supervision loop.",
+      "summary": "Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers. A replacement epic owner also missed a child handback while idle with unsent text; the desk preserved that text and delivered the actual artifact pointer, acknowledged at 06:26:48Z. Staffing changes do not substitute for an armed supervision loop. A later alleged unsent prompt was actually a dim task-specific suggestion. The scanner now preserves styling and recognizes dim suggestions, including combined attributes, while retaining typed-prefix, busy-pane and human-exclusion controls. Ten isolated scenarios pass; this does not prove all delivery stalls fixed.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Verify the current prompt and resulting session state; consume completed handbacks before waiting, and distinguish a live command from useful progress. Never inject worker reports into the operator composer.",
       "dependencies": [],
-      "evidence": []
+      "evidence": [
+        {
+          "label": "Dim-suggestion scanner repair and isolated tests",
+          "url": "https://github.com/paolino/llm-settings/commit/e5017ee"
+        }
+      ]
     },
     {
       "id": "S-31",
@@ -1049,11 +1054,16 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established.",
+      "summary": "Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established. Frozen repository CI invocations now have an explicit counting unit: one aggregate attempt includes all mandatory internal checks, while retries and separate experiments still count separately. This fixes an impossible commissioning budget without erasing historical spend or asserting equal costs.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Measure accepted outcomes and total reported author/owner/auditor cost, including rejected attempts, repair cycles and supervision interventions. Keep unknown telemetry unknown and unchanged parked tickets parked.",
       "dependencies": [],
-      "evidence": []
+      "evidence": [
+        {
+          "label": "Frozen CI execution-unit rule",
+          "url": "https://github.com/paolino/llm-settings/commit/e5017ee"
+        }
+      ]
     },
     {
       "id": "S-32",
@@ -1070,7 +1080,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 05:12 UTC selected recovery checkpoint verified 4238 files through a fresh remote archive, including the separate final static submission and current audit receipts. Later writes remain time-scoped until captured. This is not a full-host backup.",
+      "summary": "Selected recovery publication at 09:05 UTC captured 10182 files, including the first core commission and Voci M3 ruling. Later events are pending the next selected checkpoint. The last full remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
       "next": "Capture those newer events and this updated wiki in the next verified selected checkpoint. Preserve failed evidence and superseded versions.",
       "dependencies": [],
@@ -1091,9 +1101,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The full outcome and dependency map are retained. Scheduling now allows an accepted S4 correspondence slice before C1 under the existing reservation; C1 geometry repair has resumed with no active audit; C1 still precedes proposer and pledge changes. Conditional PR preparation is distinct from merge authorization. Every current open milestone issue remains mapped.",
-      "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
-      "next": "Publish and read back the reconciled story register and dependency-stage Gantt, then capture the selected recovery evidence. Retain all unimplemented product requirements.",
+      "summary": "The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The first four Haskell money-custody arms proceed on already accepted substrate primitives. Voci is excluded from M2 and tracked in M3.",
+      "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
+      "next": "Publish this reconciled story register and dependency-stage Gantt and capture selected recovery evidence. Retain all unimplemented product requirements.",
       "dependencies": [],
       "evidence": []
     },
@@ -1117,10 +1127,12 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Full simulator gate-v17 passed on candidate48f76d9. Final CI failed at the newly landed mirror reconciliation step. A same-command base CI control is running to identify the responsible integration boundary; no candidate acceptance.",
+      "summary": "Full gate-v17 passed on 48f76d9, including the repaired layout checks. Final CI is blocked on #92: the mirror checker omits legitimate registered driver roots from its generated imports. This is not yet independently accepted layout delivery.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Resolve the measured CI failure, then perform the authorized full independent candidate audit. No attribution from invalid setup controls.",
-      "dependencies": [],
+      "next": "Resolve #92 and validate the actual combined candidate before full independent inspection.",
+      "dependencies": [
+        "S-36"
+      ],
       "evidence": []
     },
     {
@@ -1147,10 +1159,42 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "Issue #90 is commissioned. Ticket owner592 started at08:54:29Z under Haskell epic504, with the four-arm mandate, real build/CI wiring, partial replay and direct refusal/effect tests, one shared execution budget and independent inspectors. No accepted implementation candidate yet.",
+      "summary": "The budget preflight exposed an impossible nested-stage counting rule. That rule is now corrected prospectively without weakening CI or raising the ten-attempt ceiling. Baseline full CI passed and the four-arm implementation mandate and gate are frozen. No accepted implementation candidate yet.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Owner dispatches the issue-backed implementation and two blind inspectors under one shared ten-execution budget; at most one repair batch.",
+      "next": "Execute the four-arm implementation, direct and partial-replay checks, then two blind inspections and at most one adjudicated repair within the shared budget.",
       "dependencies": [],
+      "evidence": []
+    },
+    {
+      "id": "S-36",
+      "group": "assurance",
+      "title": "Keep mandatory checks working when project roots grow",
+      "persona": "a maintainer integrating the simulator",
+      "want": "legitimate registered Lean drivers to be checked through mandatory CI",
+      "benefit": "adding an owned module neither breaks CI spuriously nor escapes assurance",
+      "kind": "enabler",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "Reactivegas #92",
+            "url": "https://github.com/paolino/reactivegas/issues/92"
+          },
+          {
+            "label": "Reactivegas #66",
+            "url": "https://github.com/paolino/reactivegas/issues/66"
+          }
+        ],
+        "note": "Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery."
+      },
+      "owner": "Lean quality owner",
+      "state": "in-progress",
+      "summary": "The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. #92 is commissioned under a separate ten-attempt campaign; implementation dispatch is pending confirmation.",
+      "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
+      "next": "Execute the bounded repair, independently inspect it, and establish both quality-only and exact combined-candidate evidence before merge authorization.",
+      "dependencies": [
+        "S-20"
+      ],
       "evidence": []
     }
   ]

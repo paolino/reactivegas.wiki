@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T09:04:30.380Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T09:41:38.422Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.
+The first Haskell money-custody slice has passed baseline CI and frozen its implementation mandate. S4 is landed, but its checker rejects legitimate simulator driver roots; repair #92 now owns that integration blocker. Simulator gate-v17 passed, while final CI and independent acceptance remain pending. S3 instruments are under blind inspection and kelgroups voting remains in its adjudicated repair. The production coordinator, browser and CLI are not delivered.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -21,16 +21,16 @@ gantt
     tickInterval 1day
     todayMarker off
     section A. Usable product and release
-    S-01 Run a buying group without source [blocked] :crit, S-01, 2025-01-10, 1d
-    S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-08, 1d
+    S-01 Run a buying group without source [blocked] :crit, S-01, 2025-01-13, 1d
+    S-27 Install the new coordinator release [blocked] :crit, S-27, 2025-01-11, 1d
     section B. Identity and reliable group state
     S-02 Share membership and roles [in-progress] :active, S-02, 2025-01-01, 1d
     S-03 Reject atomically across group and app [landed] :done, S-03, 2025-01-01, 1d
     S-04 Recover the same state after restart [landed] :done, S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
-    S-05 Separate proposing from assent [ready] :S-05, 2025-01-04, 1d
-    S-06 Control a pending pledge [planned] :S-06, 2025-01-05, 1d
-    S-07 Keep every pledged amount solvent [blocked] :crit, S-07, 2025-01-08, 1d
+    S-05 Separate proposing from assent [ready] :S-05, 2025-01-07, 1d
+    S-06 Control a pending pledge [planned] :S-06, 2025-01-08, 1d
+    S-07 Keep every pledged amount solvent [blocked] :crit, S-07, 2025-01-11, 1d
     S-08 Make assenso an actual group decision [planned] :S-08, 2025-01-01, 1d
     S-09 Bind assent to its exact economic effect [planned] :S-09, 2025-01-01, 1d
     S-10 Close cancellation and return held funds [planned] :S-10, 2025-01-02, 1d
@@ -40,22 +40,23 @@ gantt
     S-35 Record and return money through one economic core [in-progress] :active, S-35, 2025-01-01, 1d
     section D. Executable evidence and proof assurance
     S-14 Export portable model examples [landed] :done, S-14, 2025-01-01, 1d
-    S-15 Exercise signed votes through production [planned] :S-15, 2025-01-06, 1d
-    S-16 Replay without resolving Lean symbols [planned] :S-16, 2025-01-07, 1d
+    S-15 Exercise signed votes through production [planned] :S-15, 2025-01-09, 1d
+    S-16 Replay without resolving Lean symbols [planned] :S-16, 2025-01-10, 1d
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     S-18 Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
-    S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
+    S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-08, 1d
     S-20 Align executable checks and propositions [landed] :done, S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [in-progress] :active, S-21, 2025-01-03, 1d
+    S-36 Keep mandatory checks working when project roots grow [in-progress] :active, S-36, 2025-01-04, 1d
     section E. Simulation, browser and CLI
-    S-22 Simulate the accepted group model [in-progress] :active, S-22, 2025-01-03, 1d
-    S-23 See pending versus accepted before acting [planned] :S-23, 2025-01-06, 1d
-    S-24 Use the shared economic core in a browser [planned] :S-24, 2025-01-09, 1d
-    S-25 Define client transition authority [planned] :S-25, 2025-01-05, 1d
-    S-26 Operate through a released CLI [planned] :S-26, 2025-01-09, 1d
-    S-34 Keep crowded purchase views usable [in-progress] :active, S-34, 2025-01-01, 1d
+    S-22 Simulate the accepted group model [in-progress] :active, S-22, 2025-01-06, 1d
+    S-23 See pending versus accepted before acting [planned] :S-23, 2025-01-09, 1d
+    S-24 Use the shared economic core in a browser [planned] :S-24, 2025-01-12, 1d
+    S-25 Define client transition authority [planned] :S-25, 2025-01-08, 1d
+    S-26 Operate through a released CLI [planned] :S-26, 2025-01-12, 1d
+    S-34 Keep crowded purchase views usable [in-progress] :active, S-34, 2025-01-05, 1d
     section F. Design truth and product scope
-    S-28 Read the current model truthfully [review] :S-28, 2025-01-06, 1d
+    S-28 Read the current model truthfully [review] :S-28, 2025-01-09, 1d
     S-29 Decide legacy feature inclusion explicitly [delivered] :done, S-29, 2025-01-01, 1d
     section G. Supervision and recoverable delivery
     S-30 Receive reports without pressing Enter [standing] :milestone, S-30, 2025-01-01, 0d
@@ -326,13 +327,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. First D2 implementation slice, ticket #90 under #67. It does not close integrated D2/D3 or the wider escrow story. [Reactivegas #90](https://github.com/paolino/reactivegas/issues/90), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67).
 
-**Now — in-progress:** Issue #90 is commissioned. Ticket owner592 started at08:54:29Z under Haskell epic504, with the four-arm mandate, real build/CI wiring, partial replay and direct refusal/effect tests, one shared execution budget and independent inspectors. No accepted implementation candidate yet.
+**Now — in-progress:** The budget preflight exposed an impossible nested-stage counting rule. That rule is now corrected prospectively without weakening CI or raising the ten-attempt ceiling. Baseline full CI passed and the four-arm implementation mandate and gate are frozen. No accepted implementation candidate yet.
 
 **Acceptance:** One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Owner dispatches the issue-backed implementation and two blind inspectors under one shared ten-execution budget; at most one repair batch.
+**Next:** Execute the four-arm implementation, direct and partial-replay checks, then two blind inspections and at most one adjudicated repair within the shared budget.
 
 **Evidence:** No completion evidence claimed.
 
@@ -348,6 +349,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
 | [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [S-36 Keep mandatory checks working when project roots grow](#s-36) | enabler | Ticketed — [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
 
 ### S-14
 
@@ -467,13 +469,29 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** S3 instrument recovery has executed its first real compiler run at the accepted S4 base, exit 0. Repaired patches apply 8/8 where the originals fail 8/8. Remaining instruments and semantic measurements still require completion and independent inspection.
+**Now — in-progress:** S3 has a real compiler pilot: the definition mutation makes the expected dependent theorem fail, and restoration builds. Frozen recovery instruments are under two blind inspections. A runtime producer attempt failed outside the required Nix shell; it is a recorded setup failure, not a semantic kill. Original model-wide measurement obligations remain open.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Run the real compiler pilot, then blind inspection; original semantic measurements remain required.
+**Next:** Adjudicate the blind findings once, then perform the single allowed repair including proper-shell runtime production and replay. Preserve the original semantic measurement obligations.
+
+**Evidence:** No completion evidence claimed.
+
+### S-36
+
+**As a maintainer integrating the simulator, I want legitimate registered Lean drivers to be checked through mandatory CI, so that adding an owned module neither breaks CI spuriously nor escapes assurance.**
+
+**Tracking:** Ticketed. Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery. [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
+
+**Now — in-progress:** The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. #92 is commissioned under a separate ten-attempt campaign; implementation dispatch is pending confirmation.
+
+**Acceptance:** Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.
+
+**Dependencies:** [S-20: Align executable checks and propositions](#s-20)
+
+**Next:** Execute the bounded repair, independently inspect it, and establish both quality-only and exact combined-candidate evidence before merge authorization.
 
 **Evidence:** No completion evidence claimed.
 
@@ -494,13 +512,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — in-progress:** The partial independent audit returned three blocking findings despite cold CI and the full frozen gate passing: imported arguments can override the recorded actor during simulator replay/adoption; reachable purchase counts exceed the tested layout capacity; and handler discovery misses bracket-notation reads. Four rows are blocked and thirteen remain unjudged. The actor finding does not establish a cryptographic or deployed-service failure; the handler finding is a demonstrated instrument weakness. No acceptance or landing. C2/C3/C4 remain required.
+**Now — in-progress:** Full C1 gate-v17 passed on 48f76d9 after the earlier audit findings. Final CI fails on the mirror checker import-reach contract, while isolated accepted-base CI passes. The quality-owned repair is #92. Earlier findings stay open to the required fresh full-candidate audit; no C1 acceptance or landing, and C2/C3/C4 remain required.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18); [S-34: Keep crowded purchase views usable](#s-34)
 
-**Next:** Complete geometry-control setup repair and gate preparation, retaining all 17 original audit rows. Perform final validation and independent full-candidate audit on the actual accepted integration base. C2/C3/C4 remain required and uncommissioned work stays uncommissioned.
+**Next:** Integrate accepted #92 repair, revalidate the actual final candidate, then perform the authorized full independent C1 audit before landing.
 
 **Evidence:** No completion evidence claimed.
 
@@ -574,13 +592,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The operator chose expanding rings on 2026-09-06 within existing simulator ticket #70. Implementation and verification remain required; no semantic purchase cap is authorized. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — in-progress:** Full simulator gate-v17 passed on candidate48f76d9. Final CI failed at the newly landed mirror reconciliation step. A same-command base CI control is running to identify the responsible integration boundary; no candidate acceptance.
+**Now — in-progress:** Full gate-v17 passed on 48f76d9, including the repaired layout checks. Final CI is blocked on #92: the mirror checker omits legitimate registered driver roots from its generated imports. This is not yet independently accepted layout delivery.
 
 **Acceptance:** Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.
 
-**Dependencies:** No prerequisite story recorded; this is not dispatch authority.
+**Dependencies:** [S-36: Keep mandatory checks working when project roots grow](#s-36)
 
-**Next:** Resolve the measured CI failure, then perform the authorized full independent candidate audit. No attribution from invalid setup controls.
+**Next:** Resolve #92 and validate the actual combined candidate before full independent inspection.
 
 **Evidence:** No completion evidence claimed.
 
@@ -638,7 +656,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers. A replacement epic owner also missed a child handback while idle with unsent text; the desk preserved that text and delivered the actual artifact pointer, acknowledged at 06:26:48Z. Staffing changes do not substitute for an armed supervision loop.
+**Now — standing:** Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers. A replacement epic owner also missed a child handback while idle with unsent text; the desk preserved that text and delivered the actual artifact pointer, acknowledged at 06:26:48Z. Staffing changes do not substitute for an armed supervision loop. A later alleged unsent prompt was actually a dim task-specific suggestion. The scanner now preserves styling and recognizes dim suggestions, including combined attributes, while retaining typed-prefix, busy-pane and human-exclusion controls. Ten isolated scenarios pass; this does not prove all delivery stalls fixed.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -646,7 +664,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Next:** Verify the current prompt and resulting session state; consume completed handbacks before waiting, and distinguish a live command from useful progress. Never inject worker reports into the operator composer.
 
-**Evidence:** No completion evidence claimed.
+**Evidence:** [Dim-suggestion scanner repair and isolated tests](https://github.com/paolino/llm-settings/commit/e5017ee)
 
 ### S-31
 
@@ -654,7 +672,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established.
+**Now — standing:** Factory skills now require earlier authorized checks, consolidated parent corrections, failure attribution and cumulative spend across re-cuts. They prefer Claude/Codex for new ticket ownership and retain economical implementation seats. The operator separately ordered the current Muse ticket/epic owners replaced by Opus; existing worker evidence and budgets are preserved. Skill validation and a selector regression passed, but no throughput or model-cost improvement has yet been established. Frozen repository CI invocations now have an explicit counting unit: one aggregate attempt includes all mandatory internal checks, while retries and separate experiments still count separately. This fixes an impossible commissioning budget without erasing historical spend or asserting equal costs.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -662,7 +680,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Next:** Measure accepted outcomes and total reported author/owner/auditor cost, including rejected attempts, repair cycles and supervision interventions. Keep unknown telemetry unknown and unchanged parked tickets parked.
 
-**Evidence:** No completion evidence claimed.
+**Evidence:** [Frozen CI execution-unit rule](https://github.com/paolino/llm-settings/commit/e5017ee)
 
 ### S-32
 
@@ -670,7 +688,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The 05:12 UTC selected recovery checkpoint verified 4238 files through a fresh remote archive, including the separate final static submission and current audit receipts. Later writes remain time-scoped until captured. This is not a full-host backup.
+**Now — standing:** Selected recovery publication at 09:05 UTC captured 10182 files, including the first core commission and Voci M3 ruling. Later events are pending the next selected checkpoint. The last full remote-archive verification remains the earlier 07:54 UTC checkpoint; this is not a full-host backup.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
@@ -686,13 +704,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The full outcome and dependency map are retained. Scheduling now allows an accepted S4 correspondence slice before C1 under the existing reservation; C1 geometry repair has resumed with no active audit; C1 still precedes proposer and pledge changes. Conditional PR preparation is distinct from merge authorization. Every current open milestone issue remains mapped.
+**Now — standing:** The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The first four Haskell money-custody arms proceed on already accepted substrate primitives. Voci is excluded from M2 and tracked in M3.
 
-**Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
+**Acceptance:** Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Publish and read back the reconciled story register and dependency-stage Gantt, then capture the selected recovery evidence. Retain all unimplemented product requirements.
+**Next:** Publish this reconciled story register and dependency-stage Gantt and capture selected recovery evidence. Retain all unimplemented product requirements.
 
 **Evidence:** No completion evidence claimed.
 
@@ -700,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `b4538472da77d7704a593010cfeb21617c3c64f908061f2f6b890224bd684f5d`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `01fdcb3edd2e6d5deb86ad724760d03462d2f6787b0b4e4b6be4472ada923fe2`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
