@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T02:26:40.036Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T02:38:25.188Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Both active validation lanes found defects in their test instruments. Bounded repairs retain the complete acceptance sequence and spent attempts. Lean membership and permission mutation checks reached their intended proof failures, with a missing dependency-verification receipt explicitly limiting the latter. The statement assessment still contains unsupported mutation assignments. Simulator geometry awaits the operator choice.
+Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. Both active validation lanes now have executed controls reaching their intended failure: kelgroups rejects its encode-before-refusal mutant, and Lean passes the repaired clean checker then detects added uncovered predicates and omitted classification. Full validation and fresh audits are still required. An overwritten failure receipt was recovered byte-for-byte from the verified remote snapshot. Simulator geometry remains an operator decision.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -134,13 +134,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — in-progress:** At candidate ab25cd1 the full gate returned failure because its encode-before-refusal mutation referenced payloadText outside its scope. The unchanged candidate tests and separate full CI leg passed; the mutation did not reach its intended refusal property, so it is inconclusive. The ticket owner is repairing the gate and must demonstrate that mutation before repeating full validation. No candidate acceptance or landing.
+**Now — in-progress:** The corrected isolated encode-before-refusal mutation now compiles and breaks both faulting-codec refusal tests at candidate ab25cd1, with exact mutation bytes retained and the candidate restored. Earlier scope and wrong-candidate preflight failures remain distinct. This result permits the already-authorized complete gate and final validation to proceed; it does not replace them or the fresh full independent audit.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Complete the corrected isolated mutation, then the entire re-frozen gate and final validation, followed by a fresh full independent audit over the entire unaccepted candidate. Preserve exact mutant source and all failed attempts.
+**Next:** Consume the isolated result through the ticket owner, complete the whole gate and final validation, then freeze and obtain fresh full independent audit over every original row and reliance. No candidate acceptance or landing yet.
 
 **Evidence:** No completion evidence claimed.
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** Membership and permission mutation controls reached the intended proof failures. The permission dependency-verification receipt is missing, so its single-variable isolation remains unestablished. After fixing generated-source substitution, the full checker now rejects two tracked modules outside its import scope: CorpusGate and TraceTests. This is a reached coverage assertion, not complete discovery. A bounded repair must bring those modules into the checker without weakening scope or importing tests into production; full validation and independent audit remain outstanding.
+**Now — in-progress:** The checker-owned import repair at 94bb7bb passed the clean mandatory Lean command, reaching all 29 tracked modules and discovering 24 predicates. The added-predicate/orphan control and omitted-classifier control then failed with the intended named diagnostics. Membership and permission proof-sensitivity controls also reached their targets; the missing permission dependency-verification receipt remains an explicit isolation limitation. The remaining definition controls, disabled-checker control, full final CI and independent audit are still required.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete the checker-owned import/build repair, then the complete original validation and mutation sequence on the final candidate. Preserve the real reach-gap failure, source/test separation, current budgets and fresh full audit requirements.
+**Next:** Complete the remaining original controls and final clean CI, preserve exact final input and receipt identities, then obtain a fresh full independent audit. Do not convert partial executed controls into final acceptance.
 
 **Evidence:** No completion evidence claimed.
 
@@ -620,13 +620,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Worker reporting remains local artifacts and own journals. The quality replacement wait returned on two actual handbacks; subsequent unjustified stops still needed owner intervention. The kelgroups epic has acknowledged the completed failed gate and resumed its ticket through the full bounded sequence. Waits must consume existing returns before selecting a new cursor.
+**Now — standing:** Worker reports remain local artifacts and journals. The kelgroups ticket stopped after an isolated-control handback without a live wait, so the complete already-authorized sequence was routed again through its epic. A completed read is not a waiting process. The quality owner consumed the recovery and accounting correction without interrupting the active build.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Supervise through actual terminal, blocked and capacity handbacks; require owner acknowledgements and live returning waits. Never send worker reports to the operator composer.
+**Next:** Maintain actual returning waits through full validation and audit handback, consume existing results before taking new cursors, and require explicit resumed and terminal states. No operator Enter presses or composer reports.
 
 **Evidence:** No completion evidence claimed.
 
@@ -652,13 +652,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing recovery obligation. The wiki is a product projection; the separate recovery branch carries selected control evidence and is public because the repository is public.
 
-**Now — standing:** The refreshed selected recovery snapshot was published and its remote archive verified across 2541 files. Actual aggregate resume destinations now contain owner-authored current fragments, replacing stale aliases; old records remain historical. Subsequent validation and assessment changes are being included in the next selected snapshot. This is not a full-host backup.
+**Now — standing:** A Lean worker reused a receipt path and overwrote a failed run. The complete original was recovered byte-for-byte from the verified published snapshot, restored under a distinct candidate-specific filename, and checked by its hash. The successful run now also has a distinct filename and an authoritative run table. This demonstrates recovery of that evidence, not a full-host backup or immunity to future reporting errors.
 
 **Acceptance:** The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Reconcile in-flight candidate, authority and journal changes before resurrection. Never resume a terminal audit context or treat an old fragment as a new execution grant.
+**Next:** Capture the recovered original, current run table and final candidate evidence in the next verified selected snapshot. Preserve owner-authored resume fragments and never restart terminal audit contexts.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `b659c22299e6707bc85fbf2eabd5fa1f195aec219f0cde6c6f199b1a2371e585`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `4ae28a355f224536d7cf7e5b78c797f62ad57c50491406b96bc5f0fae5752d18`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
