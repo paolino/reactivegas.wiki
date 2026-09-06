@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T05:04:05.173Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T05:07:53.438Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Quality work continues after a source-parser hang was recovered. The correspondence audit is held for revalidation after an owner-caused model switch was restored. The fifth kelgroups vote-contract revision has concrete script defects; bounded synthetic preparation checks are authorized, not product implementation. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey is unfinished.
+The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The correspondence auditor has completed incident revalidation and started its full audit; the first mandatory-path run passed, with no final verdict yet. Static mutation planning needs a final substantive repair. The kelgroups vote-contract checker is undergoing bounded synthetic preflight. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** Candidate passed owner cold CI. The successful independent inventory remains planning metadata only. A supervisor accidentally switched the active auditor model; the original model has been restored in the same session. Launch arguments did not reveal the switch. No audit verdict is accepted, and full execution remains held until the auditor independently revalidates its late preparation, actual operations and complete budget fit.
+**Now — review:** The original auditor model was restored in the same session and full revalidation completed. The 94-file versioned instrument manifest was independently verified. The auditor started the full original mandate and its first mandatory-path run passed, with both captured output hashes checked. This establishes baseline execution, not completion of the mutation campaign or acceptance of the candidate.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** The restored auditor has produced a versioned plan whose 94-file hash manifest is verified. Its stated operations fit the existing ceiling; own admission and execution are still pending. Execute and independently judge the original full mandate, with no acceptance from this preflight alone.
+**Next:** Continue the commissioned full audit and return its exact-candidate verdict with all required controls and limitations; no acceptance from baseline success.
 
 **Evidence:** No completion evidence claimed.
 
@@ -455,7 +455,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Quality owner completes its full parent assessment and uses the existing remaining static repair submission if needed, then commissions the fresh full static audit. Exact measurement inputs and operation counts must precede any new execution authority.
+**Next:** The second static submission had already been spent on notation alone when the full substantive correction arrived. An explicit final third static submission is authorized to repair the known defects, with both earlier submissions retained. Fresh full independent static review remains required; no project build or measurement authority is granted.
 
 **Evidence:** No completion evidence claimed.
 
@@ -636,7 +636,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing reporting obligation, not a product delivery ticket.
 
-**Now — standing:** Historical execution spend is retained. The correspondence audit’s last verified planning spend is one substantive and two targeted operations, pending its incident reconciliation. Static quality preparation grants no project execution. Kelgroups has a separate two-invocation maximum for synthetic script-plumbing preflight; product build ceilings remain proposals and require correction for a hidden extra scratch build.
+**Now — standing:** Execution and submission counts remain separate. The correspondence audit has now spent two substantive and two targeted operations. Static preparation has an explicit final third-submission exception because the second was consumed prematurely on notation; two remain spent, one remains available, and project execution is still forbidden. Kelgroups synthetic preflight has its own maximum of two harness calls; product ceilings remain ungranted.
 
 **Acceptance:** Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `12657839979e7106e92393f7c7e004c5cc3ee7cf2dd2c0c4016d2d560ea8c4c5`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `cb0055120a9271f569be083ef81a7b5421a12fbf3642b7734d39e6829c4d773b`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

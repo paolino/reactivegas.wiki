@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T05:04:05.173Z",
+  "updatedAt": "2026-09-06T05:07:53.438Z",
   "operationalState": "running",
-  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. Quality work continues after a source-parser hang was recovered. The correspondence audit is held for revalidation after an owner-caused model switch was restored. The fifth kelgroups vote-contract revision has concrete script defects; bounded synthetic preparation checks are authorized, not product implementation. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey is unfinished.",
+  "summary": "The kelgroups rejecting application API and three Reactivegas assurance/export slices are landed. The correspondence auditor has completed incident revalidation and started its full audit; the first mandatory-path run passed, with no final verdict yet. Static mutation planning needs a final substantive repair. The kelgroups vote-contract checker is undergoing bounded synthetic preflight. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -740,9 +740,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "Candidate passed owner cold CI. The successful independent inventory remains planning metadata only. A supervisor accidentally switched the active auditor model; the original model has been restored in the same session. Launch arguments did not reveal the switch. No audit verdict is accepted, and full execution remains held until the auditor independently revalidates its late preparation, actual operations and complete budget fit.",
+      "summary": "The original auditor model was restored in the same session and full revalidation completed. The 94-file versioned instrument manifest was independently verified. The auditor started the full original mandate and its first mandatory-path run passed, with both captured output hashes checked. This establishes baseline execution, not completion of the mutation campaign or acceptance of the candidate.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "The restored auditor has produced a versioned plan whose 94-file hash manifest is verified. Its stated operations fit the existing ceiling; own admission and execution are still pending. Execute and independently judge the original full mandate, with no acceptance from this preflight alone.",
+      "next": "Continue the commissioned full audit and return its exact-candidate verdict with all required controls and limitations; no acceptance from baseline success.",
       "dependencies": [
         "S-18"
       ],
@@ -770,7 +770,7 @@
       "state": "review",
       "summary": "The fresh static repair returned its first six-file submission after recovering a hung source parser. It remains unaccepted. Desk review found an undercounted and not-yet-frozen measurement request, predictions still rendered as bare RED results, and an incorrect claim that the canonical-economy check has no identified production mutant. Source inspection shows the proposed distribution-removal mutation changes the balances this check demands; that is a static argument, not an executed kill.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Quality owner completes its full parent assessment and uses the existing remaining static repair submission if needed, then commissions the fresh full static audit. Exact measurement inputs and operation counts must precede any new execution authority.",
+      "next": "The second static submission had already been spent on notation alone when the full substantive correction arrived. An explicit final third static submission is authorized to repair the known defects, with both earlier submissions retained. Fresh full independent static review remains required; no project build or measurement authority is granted.",
       "dependencies": [
         "S-18"
       ],
@@ -1035,7 +1035,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Historical execution spend is retained. The correspondence audit’s last verified planning spend is one substantive and two targeted operations, pending its incident reconciliation. Static quality preparation grants no project execution. Kelgroups has a separate two-invocation maximum for synthetic script-plumbing preflight; product build ceilings remain proposals and require correction for a hidden extra scratch build.",
+      "summary": "Execution and submission counts remain separate. The correspondence audit has now spent two substantive and two targeted operations. Static preparation has an explicit final third-submission exception because the second was consumed prematurely on notation; two remain spent, one remains available, and project execution is still forbidden. Kelgroups synthetic preflight has its own maximum of two harness calls; product ceilings remain ungranted.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
       "next": "Preserve separate operation classes and historical attempts. Reconcile actual full command counts before execution; synthetic fixture results cannot establish real compiler compatibility or semantic completeness.",
       "dependencies": [],
