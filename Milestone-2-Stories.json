@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T06:58:42.915Z",
+  "updatedAt": "2026-09-06T07:03:34.051Z",
   "operationalState": "running",
   "summary": "Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -768,9 +768,9 @@
       },
       "owner": "Lean quality owner",
       "state": "blocked",
-      "summary": "The full static audit left five partly resolved blocking findings. A bounded real compiler experiment was authorized, but its first operation failed before Lean because Nix was invoked outside the scratch flake. That setup failure remains charged and preserved. One versioned retry is authorized after correcting the command boundary; no theorem result or full S3 completion follows from this preparation.",
+      "summary": "The bounded real compiler experiment completed in 42 seconds after one preserved setup failure: cold baseline passed, the production mutation compiled and triggered an error inside the grant inversion proof, restoration passed, and the isolated check passed. Later same-module diagnostics are present, but there is no affirmative marker for the selected unchanged theorem. The full S3 audit still has five partly resolved blocking findings; this measurement does not close them.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Run the single authorized cold-build, mutation, restoration and isolated-check experiment after owner preflight. Preserve the full S3 requirements and distinguish expected semantic rejection from setup failure. Use measured results to make the remaining campaign executable.",
+      "next": "Quality owner assesses the exact source-bound failure and measurement limits, then proposes the remaining executable S3 slice with full semantic-ownership and evidence obligations retained. The experiment allowance is spent; no further retry or automatic campaign grant.",
       "dependencies": [
         "S-18"
       ],
