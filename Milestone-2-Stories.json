@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T07:48:10.836Z",
+  "updatedAt": "2026-09-06T07:52:14.155Z",
   "operationalState": "running",
-  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 final evidence review is running after a clean final CI. S3 has delivered a new static packet, currently under assessment with instrument gaps identified. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
+  "summary": "The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 final review credits mandatory execution but leaves two administrative evidence gaps under bounded repair. S3 has delivered a new static packet, currently under assessment with instrument gaps identified. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
     {
       "id": "outcome",
@@ -740,9 +740,9 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "The full static final-candidate review returned two evidence findings. Later clean committed CI passed, and a fresh static supplement is now reviewing that receipt, the repaired closure map and the documentation boundary. Candidate acceptance remains pending.",
+      "summary": "The final evidence supplement credits the mandatory mirror, source-range, census and axiom checks. Two administrative gaps remain: the post-run commit/tree record and inaccurate preservation links in the closure map. No semantic defect or stale compiled artifact is alleged; candidate acceptance remains pending.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Finish the independent evidence supplement and parent assessment. A satisfactory packet then permits a draft PR and remote CI before exact-SHA landing authorization.",
+      "next": "Recover the original execution record and correct the map. Only if the record is absent, run one unchanged final CI with a complete identity/exit envelope. Parent and desk verify these repairs; no further code audit is commissioned. Remote CI and exact-SHA merge authorization remain required.",
       "dependencies": [
         "S-18"
       ],
