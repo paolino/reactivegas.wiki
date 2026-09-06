@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T14:24:00.000Z",
+  "updatedAt": "2026-09-06T14:50:00.000Z",
   "operationalState": "running",
-  "summary": "#90 exact candidate e2ea8b8 is accepted and published as draft PR95; artifact packaging passed and mandatory remote CI remains in progress before the authorized guarded squash landing. #92 candidate 580e3d5 is rejected for landing after I1R exposed a missing commissioning receipt/ledger inventory and I2 found combined-candidate packaging plus two control-provenance defects. No fourth launch is authorized; a quality-only successor is being costed while the shared packet format gains machine-checked required artifact roles. PR94 remains the live simulator gym and still waits on accepted/landed #92, combined CI and a fresh full simulator audit. Kelgroups S30-2C has started after target-pane verification resolved 19 mandatory tools; it is the final evidence successor on byte-identical bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.",
+  "summary": "#90 is landed through PR95 as merge 890a74f with the exact accepted tree after exact-head CI and packaging passed. #92 submission 1 remains rejected; its corrected quality-only successor is released on the new master with a three-family owner/auditor chain, exact two-artifact fence, and packet V2, but no successor candidate is accepted yet. PR94 remains the live simulator gym and waits on accepted/landed #92, combined mandatory CI and a fresh full simulator audit. Kelgroups S30-2C terminated at zero executions because its valid V1 seal was overtaken by a live V2 skill change and an over-broad optional-helper stop rule; a single V2 S30-2D evidence-only re-cut is authorized on unchanged bdeba37a. #76 remains parked on #92, S3 semantic completeness remains open, and no coordinator/browser/CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. Final evidence successor S30-2C started after its target pane verified the sealed packet and resolved all 19 declared mandatory tools. It has one launch, four ordered executions, zero submissions and zero repairs.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. S30-2C passed target-pane packet and tool preflight, then terminated at 0/4 before candidate inspection: the shared verifier changed from V1 to V2 after the valid seal, and an optional helper help probe hit an over-broad terminal rule. A fresh evidence-only S30-2D campaign is authorized with one V2 packet, one Codex/Astra auditor, four executions, zero product submissions and zero repairs.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Run the full gate, ORDER, stored-snapshot CURRENT-FRANCHISE, and combined PERM/CTRL-1 plus SHARED-ADMIN in order. Any commissioning block, command failure or candidate finding is terminal; a complete PASS goes to one ticket-owner adjudication.",
+      "next": "Launch the fresh ticket-owner successor, freeze the complete V2 role-bound packet at exact clean factory revision 6aa0ad7c, then run the four ordered evidence commands once. A complete PASS goes to one adjudication; any candidate finding or real command failure returns with no repair authority.",
       "dependencies": [],
       "evidence": [
         {
@@ -1058,9 +1058,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory repairs 3bd353c1 and b26bd749 are published. They bind packet bytes/counters and resolve declared tools from the target pane before START, with bounded convenience-tool adaptation. S30-2C is the first final campaign launched after both mechanisms and passed preflight for 19 tools. #92 I1R then exposed the remaining completeness gap: required commissioning artifacts can still be omitted from an internally consistent declared inventory.",
+      "summary": "Factory revisions 3bd353c1, b26bd749 and 6aa0ad7c are published. Audit packets now bind bytes, strict counters, target-pane tools and exactly one dispatch receipt, current campaign ledger and current row ledger. S30-2C exposed why clean working-tree verification and immutable tool bytes also matter: a valid V1 packet became unreadable when the live verifier changed to uncommitted V2 after sealing. Required packet roles establish presence, uniqueness and immutability; auditors still judge content completeness and truth.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Add machine-checked required artifact roles for the dispatch receipt, campaign ledger and row ledger without a universal filename allowlist, with missing and duplicate controls. Re-run all packet regressions and publish the exact skill revision before the #92 successor launches.",
+      "next": "Apply packet V2 prospectively from a clean exact skill revision, bind executed tool bytes and role profiles, keep launch receipts separate from sealed pre-launch receipts, and preserve every failed attempt and zero-execution block in campaign accounting.",
       "dependencies": [],
       "evidence": [
         {
@@ -1109,9 +1109,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The public PR94 gym remains current while its mandatory CI is truthfully red. This map records PR95 in remote CI, #92 submission 1 terminal and rejected, #76 parked on #92, terminal S3 semantic gaps, live Kelgroups S30-2C, and the active factory required-role repair. C1 precedes #68/#69; Voci remains M3.",
+      "summary": "The public PR94 gym remains current while its mandatory CI is truthfully red. This map records #90 landed through PR95, the corrected #92 successor release, #76 parked on #92, terminal S3 semantic gaps, the authorized Kelgroups S30-2D evidence re-cut, and factory revision 6aa0ad7c. C1 precedes #68/#69; Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Land PR95 after exact remote checks. Freeze the #92 quality-only successor only after the required-role skill revision lands, then restore the #92 to C1 to PR94 sequence. Republish after each material transition.",
+      "next": "Run the #92 successor to acceptance and landing, then rebase C1, run combined mandatory CI and the fresh full simulator audit, and land PR94. Republish this register after each material transition.",
       "dependencies": [],
       "evidence": []
     },
@@ -1166,10 +1166,10 @@
         "note": "First D2 implementation slice, ticket #90 under #67. It does not close integrated D2/D3 or the wider escrow story."
       },
       "owner": "Haskell delivery owner",
-      "state": "review",
-      "summary": "#90 exact candidate e2ea8b8, tree 0f40463d, is accepted and published as draft PR95. Fresh Astra/high D1 closed all 11 blocking rows, final A4 passed all eight CI stages with 49 examples and zero failures, and local spend closed at 14/14. Remote artifact packaging passed on the accepted head; mandatory remote CI is in progress.",
+      "state": "landed",
+      "summary": "#90 landed through PR95 as merge 890a74f with tree 0f40463d byte-identical to the accepted e2ea8b8 candidate and sole parent efef604d. Exact-head remote CI and artifact packaging passed; GitHub reports a valid verified signature. The four-arm implementation, 49 local examples and 9/32 replay limit remain the established scope.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Require successful remote CI on PR95, verify accepted head/tree, unchanged base, mergeability and only #90 in closing references, then execute the authorized guarded up-to-date squash merge. Verify the landed tree is byte-identical and preserve the four-arm and 9/32 replay limits.",
+      "next": "Preserve the landed four-arm guarantees while completing the vote-derived composition and coordinator integration; #90 does not by itself establish all fourteen core actions, wasm or the released product journey.",
       "dependencies": [],
       "evidence": [
         {
@@ -1201,10 +1201,10 @@
         "note": "Quality checker integration repair, separate from accepted S4 correspondence and S3 recovery."
       },
       "owner": "Lean quality owner",
-      "state": "blocked",
-      "summary": "#92 submission 1 at 580e3d5 is rejected for landing. I1R stopped before candidate inspection because the sealed inventory omitted the completed dispatch receipt and current campaign/row-ledger bindings. I2 examined all seven scenarios and found the submitted subject incorrectly bundled unaccepted C1 simulator bytes, A8 used a separate always-refusing driver instead of the shipped checker, and native qualification omitted reconstructible fixture bytes and its exact command. Launch attempts are exhausted; candidate code was not accepted.",
+      "state": "in-progress",
+      "summary": "#92 submission 1 at 580e3d5 remains rejected. Its inspectors exposed a missing commissioning receipt/ledger inventory, a combined C1-plus-quality landing subject, a surrogate A8 checker control and unreconstructible native qualification. Factory revision 6aa0ad7c now machine-binds the required packet roles. A corrected successor is released on current master 890a74f: exact four-path quality-only landing candidate, separately reconstructed C1 integration tree, Grok author, two blind Codex/Astra inspectors, 26 total execution ceiling and five launch attempts.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Do not grant a fourth launch. Prepare a fresh quality-only successor directly on efef604d plus a separately bound combined C1 integration tree; repair A8 and qualification provenance. Launch only after the shared packet revision machine-checks required artifact roles and the complete successor schedule fits its declared ceiling.",
+      "next": "Compile exact commands and the V2 role-bound mandate, dispatch the fresh Grok owner, produce and inspect the quality-only candidate, and land it before rebasing C1. No hypothetical future model change blocks this sequence.",
       "dependencies": [
         "S-20"
       ],
