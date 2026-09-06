@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T09:51:09.400Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T10:05:51.575Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 Implementation is now active for the first four Haskell money-custody arms and the checker repair blocking final simulator CI. The missing vote-to-economic-effect Lean wire is separately commissioned as #76; its landing remains sequenced after the simulator and pledge changes. S3 instruments remain under blind inspection and kelgroups voting is in repair. No production coordinator, browser or CLI release is accepted.
 
@@ -231,7 +231,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. #76 explicitly carries unfinished runtime work beyond closed #54; it is not a duplicate or an open product ruling about unilateral grants. [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76).
 
-**Now — in-progress:** The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The standalone owner has STARTed; no implementation candidate or acceptance exists. The historical classifier does not provide this runtime connection.
+**Now — in-progress:** The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The standalone owner and its implementer have STARTed; draft PR93 currently contains planning only, with no implementation acceptance. The historical classifier does not provide this runtime connection.
 
 **Acceptance:** Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.
 
@@ -239,7 +239,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Next:** Implement and independently inspect the two-consumer contract; land after #92/C1/#68/#69 with final-base revalidation. Do not feed unaccepted semantics into the running simulator or Haskell lanes.
 
-**Evidence:** [Reactivegas #54](https://github.com/paolino/reactivegas/issues/54)
+**Evidence:** [Planning draft PR93; implementation not yet accepted](https://github.com/paolino/reactivegas/pull/93)
 
 ### S-09
 
@@ -317,7 +317,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Recommend settling the supported policy before the final vote corpus and coordinator release, without treating an exhibit as a default.
+**Next:** Operator choice is pending: require explicit setup policy without a default (recommended), ship legacyThreshold, or ship strict majority. Keep current model work parameterized; no choice is inferred from silence.
 
 **Evidence:** No completion evidence claimed.
 
@@ -469,7 +469,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** S3 has a real compiler pilot: the definition mutation makes the expected dependent theorem fail, and restoration builds. Frozen recovery instruments are under two blind inspections. A runtime producer attempt failed outside the required Nix shell; it is a recorded setup failure, not a semantic kill. Original model-wide measurement obligations remain open.
+**Now — in-progress:** S3 has a real compiler pilot: the definition mutation makes the expected dependent theorem fail and restoration builds. Both blind inspectors were found stopped at approval dialogs and have now resumed, producing static evidence. Their incomplete inspections do not establish acceptance. The proper-shell runtime producer repair and original model-wide measurement obligations remain open.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
@@ -656,7 +656,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing supervision obligation. Acknowledgement and terminal-restoration defects are retained as owned tooling gaps; no separate implementation ticket has been filed.
 
-**Now — standing:** Durable local reporting remains the protocol, but supervision is not generally repaired. The quality owner reported two approval-keystroke incidents that changed an auditor’s active model; restoration and the audit’s interpretation of that interval must remain explicit. New owners were verified through both launch identity and the active session. Transport timeouts were reconciled against real acknowledgements rather than treated as missing workers. A replacement epic owner also missed a child handback while idle with unsent text; the desk preserved that text and delivered the actual artifact pointer, acknowledged at 06:26:48Z. Staffing changes do not substitute for an armed supervision loop. A later alleged unsent prompt was actually a dim task-specific suggestion. The scanner now preserves styling and recognizes dim suggestions, including combined attributes, while retaining typed-prefix, busy-pane and human-exclusion controls. Ten isolated scenarios pass; this does not prove all delivery stalls fixed.
+**Now — standing:** Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Separately, two S3 inspectors were found at real approval prompts while their supervisor called them active. Recovery is verified by resumed commands and new evidence. The missing canonical launch flag was a dispatcher defect; exact stall duration is unknown. Current audits remain intact and future launch configuration is corrected. These specific repairs do not establish that all supervision failures are solved.
 
 **Acceptance:** Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.
 
@@ -718,6 +718,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `fdf5ea9c52bee8581b30b8f6ca23c01cb57cf857efcb2fba64cc98ebac8a9e06`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6c7b2d6b5d8d27c623b72f6044f58ebf07f2877c5c2189a255e15615b2278e22`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
