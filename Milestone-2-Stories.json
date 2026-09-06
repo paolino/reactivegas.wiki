@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T13:44:00.000Z",
+  "updatedAt": "2026-09-06T13:58:00.000Z",
   "operationalState": "running",
-  "summary": "The public simulator gym is current at PR94 head. Landing waits on accepted #92, exact combined mandatory CI and a fresh full simulator audit; future model evolution is not a blocker. #92 has product GREEN and six attributed controls through A7, with A8 preparing. #76 is parked on accepted #92. #90 submission 2 is committed and its sole D1 audit is running. Kelgroups rejected a stale authority packet at zero builds and has one clean evidence-successor authorized before any new launch. S3 semantic completeness remains open. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The public simulator gym is current at PR94 head. Future model evolution is not a blocker: landing waits on accepted and landed #92, exact combined mandatory CI and a fresh full simulator audit. #92 submission 1 is frozen at 580e3d5 after eight attributed controls and its sealed two-inspector sequence is starting. #90 D1 passed all 11 rows; final A4 is the only remaining unit. Kelgroups S30-2B stopped before candidate inspection on another commissioning gap, so the byte-identical candidate remains unjudged; the shared packet sealer is landed and its runtime-tool follow-up is in progress. #76 remains parked on #92 and S3 semantic completeness remains open. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and undefeated. Its second delta launch correctly contract-blocked at 0/4 because the ledger hash, reservation and attempt counter were stale; the old campaign is closed at 8/12 and 2/2 launches. A new evidence-successor is authorized at 0/4 and one launch, with zero candidate submissions or repairs and a receipt-written-last complete preflight.",
+      "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no code defect has been demonstrated. S30-2B stopped at 0/4 and launch 1/1 because its bespoke READY packet had no generated iterable manifest and the auditor chose unavailable python3. Six rows and CTRL-1 remain unverified; three successive campaigns ended on commissioning artifacts before semantic inspection.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Freeze the immutable authorization snapshot, write its receipt last, recompute every hash and canonical counter, reject the historical broken packet and prove one-byte invalidation before launching. Then execute the unchanged four-row schedule once; any block or failure is terminal.",
+      "next": "Do not repeat the same launch. Re-cut any successor only after the shared audit-packet sealer and explicit packet-runtime command policy are both landed and exercised on the retained failed packet. Then run the four exact attributable controls once, or carry the six rows as explicit debt.",
       "dependencies": [],
       "evidence": [
         {
@@ -1032,9 +1032,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Canonical bypass flags prevent command approvals but still leave an interactive startup trust gate, which affected the current inspectors and required explicit recovery. One #92 inspector correctly stopped after proving a read-only symlink was not a fence. The kelgroups owner also found the next-slice instruction sitting unsent after PR35 landed, repeating the earlier transport defect; it is being redispatched durably. These incidents remain evidence that prompt delivery and filesystem fences must be verified, not inferred.",
+      "summary": "Durable pointer delivery is the protocol. This sweep used send-pointer handshakes to deliver the factory reload and #92 continuation; supervisors acknowledged in their own STATUS journals and no human Enter was required. The dim-suggestion scanner correctly classified the visible launch-I1 suggestion as placeholder text and did not press it. Worker reports remain outside the operator composer.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Make startup trust handling explicit in every launch, verify read-only packet fences empirically, consume completed handbacks before waiting, and never inject worker reports into the operator composer.",
+      "next": "Keep actionable instructions in durable inbox files and use send-pointer with post-cursor acknowledgement. Treat dim suggestions as placeholders, and use the nudger only for stable non-placeholder text in idle non-human panes.",
       "dependencies": [],
       "evidence": [
         {
@@ -1058,9 +1058,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Factory repair 4981cd8 is published: every new audit launch now requires one hash-bound complete-environment preflight, a finite per-submission CLI-attempt topology and aggregate correction rather than serial missing-input seats. Zero-execution contract blocks remain charged as launches while execution allocations return separately. #90 and S3 runs already in flight were preserved with prospective amendments. Product outcomes remain reported separately from green owner gates.",
+      "summary": "Factory repair 3bd353c1 is published and reloaded by all three immediate supervisors. New audit packets freeze declared inputs first, derive hashes mechanically, use one strict canonical counter snapshot, seal READY last, and become NOT-READY after any bound content or filesystem-identity change. It caught incorrect #92 dispatch arithmetic before I1. Its declared-inventory limit remains real: Kelgroups S30-2B still exposed an undeclared discretionary python3 dependency, and a follow-up repair is in progress to distinguish packet-required tools from auditor convenience tools.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Apply the new preflight at the next #90, #92, #76 and Kelgroups audit boundary. Measure accepted candidates per total historical spend and stop a chain on its second commissioning block.",
+      "next": "Land and test the runtime-command policy follow-up. Mandatory commands and tools must be declared and preflighted before START; absent discretionary helpers must be replaced inside the same seat when a bounded available alternative exists, without charging a candidate execution or inventing a commissioning block.",
       "dependencies": [],
       "evidence": [
         {
@@ -1125,9 +1125,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The public PR94 gym remains current while mandatory CI remains red. The map records #92 product GREEN and controls through A7, #76 parked on #92, terminal S3 findings, #90 submission-2 D1, Kelgroups packet rejection plus bounded successor, and factory skill 4981cd8 with another packet-closure repair in progress. C1 precedes #68/#69; Voci remains M3.",
+      "summary": "The public PR94 gym remains current while mandatory CI truthfully remains red. The map records #92 submission 1 and sealed audits, #90 D1 PASS with final A4 next, #76 parked on #92, terminal S3 semantic gaps, Kelgroups commissioning debt, and factory repair 3bd353c1 plus its runtime-tool follow-up. C1 precedes #68/#69; Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Clear #92 and exact C1 audit/landing first while isolated lanes continue. Publish this dependency-stage Gantt after every material transition and accepted landing.",
+      "next": "Finish #92 acceptance and exact landing, then rerun PR94 mandatory CI on the combined head and perform its fresh full audit. Publish this Gantt after each material audit, acceptance or landing transition.",
       "dependencies": [],
       "evidence": []
     },
@@ -1183,9 +1183,9 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "#90 submission 2 is committed at e2ea8b8 after corrected R1 GREEN with 45 conformance cases, four controls and zero failures. A 54-input complete preflight passed before the fresh Astra/high D1 seat launched. D1 is running the sole exact full gate at spend 13/14; O90-RAW-I2 and all 11 rows remain bound. Final A4 is the only reserved unit.",
+      "summary": "#90 submission 2 is frozen at e2ea8b8. The sole fresh Astra/high D1 audit passed all 11 rows: R90-01/02/03 and O90-RAW-I2 are closed, the full gate passed in 207.654 seconds, 45 conformance cases and four mutation controls passed, and both raw logs were reviewed through lossless reconstruction. Shared spend is 13/14; final author-side A4 is the only remaining unit.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Read D1 terminal evidence and adjudicate once. If accepted, run final A4 on exactly e2ea8b8, then prepare the draft PR and remote CI without another repair or auditor launch.",
+      "next": "Verify the D1 handback once, execute final A4 on exactly e2ea8b8, then prepare the draft PR and remote CI under the existing authority. No new audit launch or repair is funded.",
       "dependencies": [],
       "evidence": []
     },
@@ -1213,9 +1213,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The #92 Sol successor qualified the native Lake evaluator and reached product GREEN. A1, A3, A4, A5 and A7 each produced their sole intended omission, missing-receipt, invalid-import or theorem-inventory failure; A6 also passed the accepted base unchanged at 29/29. Spend is 13/24 total and 13/20 author. A8 B-minus-S/toolchain provenance control is being prepared.",
+      "summary": "#92 submission 1 is frozen at commit 580e3d5, tree 3c40cdd7. A qualified native Lake evaluator replaces the failed interpreter route. Eight author controls completed with the required polarity: product GREEN covers dotted default, explicit inline and next-line root declarations; omission, missing-receipt, invalid-import, theorem-inventory and B-minus-S controls all produced their exact named failures. Spend is 14/24 total and 14/20 author. I1 is sealed under the shared audit-packet mechanism and the two-inspector sequence is starting.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Run A8, then freeze the candidate and construct the complete two-inspector preflight. All prior control receipts remain distinct; no semantics change, acceptance or merge follows from owner controls.",
+      "next": "Run I1 and I2 from separately sealed canonical ordinals, collect both reports mechanically, adjudicate once, then use only the already-bound conditional repair/delta or final path. Land only an accepted exact candidate.",
       "dependencies": [
         "S-20"
       ],
