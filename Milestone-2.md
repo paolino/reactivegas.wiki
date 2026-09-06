@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T08:43:45.754Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T08:52:27.851Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-S4 correspondence work landed in PR89, alongside the trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API. Vote-substrate implementation has audit findings awaiting one repair decision. Simulator implementation is entering final validation on the landed S4 base. S3 instrument recovery is commissioned; S5 remains open. The production Reactivegas Haskell core and coordinator have not started; browser and CLI remain planned.
+S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -37,6 +37,7 @@ gantt
     S-11 Recompute other questions on departure [planned] :S-11, 2025-01-03, 1d
     S-12 Use explicitly ruled refusal semantics [decision] :crit, S-12, 2025-01-01, 1d
     S-13 Know the deployed vote threshold [decision] :crit, S-13, 2025-01-01, 1d
+    S-35 Record and return money through one economic core [in-progress] :active, S-35, 2025-01-01, 1d
     section D. Executable evidence and proof assurance
     S-14 Export portable model examples [landed] :done, S-14, 2025-01-01, 1d
     S-15 Exercise signed votes through production [planned] :S-15, 2025-01-06, 1d
@@ -173,6 +174,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-11 Recompute other questions on departure](#s-11) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81) | planned | Future lifecycle ticket owner |
 | [S-12 Use explicitly ruled refusal semantics](#s-12) | product | Decision — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81), [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | decision | Operator |
 | [S-13 Know the deployed vote threshold](#s-13) | product | Decision — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67) | decision | Operator |
+| [S-35 Record and return money through one economic core](#s-35) | product | Ticketed — [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67) | in-progress | Haskell delivery owner |
 
 ### S-05
 
@@ -318,6 +320,22 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Evidence:** No completion evidence claimed.
 
+### S-35
+
+**As a member or cashier, I want deposits, withdrawals, cashier transfers and donations to update the right balances together, so that cash custody and account balances stay consistent and invalid actions are refused.**
+
+**Tracking:** Ticketed. First D2 implementation slice commissioned under #67; owner is to reuse or create its child ticket. It does not close integrated D2/D3 or the wider escrow story. [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67).
+
+**Now — in-progress:** Implementation authorized against the accepted Lean money-custody arms. The whole-vote-substrate wait was unnecessary for this bounded slice. No implementation candidate or accepted behavior yet.
+
+**Acceptance:** One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.
+
+**Dependencies:** No prerequisite story recorded; this is not dispatch authority.
+
+**Next:** Owner dispatches the issue-backed implementation and two blind inspectors under one shared ten-execution budget; at most one repair batch.
+
+**Evidence:** No completion evidence claimed.
+
 ## D. Executable evidence and proof assurance
 
 | Story | Kind | Tracking | State | Owner |
@@ -449,7 +467,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The previous S3 instrument packet was rejected. A successor recovery owner is preparing repaired instruments under one shared ten-execution campaign; actual S4 landing has been routed as its compiler-pilot wake.
+**Now — in-progress:** S3 instrument recovery has executed its first real compiler run at the accepted S4 base, exit 0. Repaired patches apply 8/8 where the originals fail 8/8. Remaining instruments and semantic measurements still require completion and independent inspection.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
@@ -556,13 +574,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The operator chose expanding rings on 2026-09-06 within existing simulator ticket #70. Implementation and verification remain required; no semantic purchase cap is authorized. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — in-progress:** Expanding rings are implemented through candidate 996fe8f8. Retained geometry measurements cover the 103 boundary; the complete suite failed on a setup scope error subsequently repaired but not yet runtime-verified.
+**Now — in-progress:** Expanding-ring code and geometry observations exist. Final validation caught missing pins for newly landed Lean sources; repaired candidate 48f76d9 is unaccepted. One full gate rerun and CI are authorized, followed conditionally by the full independent audit.
 
 **Acceptance:** Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Integrate accepted S4 base and run the final v17 gate plus CI within the existing owner allocation, then full independent candidate audit.
+**Next:** Complete actual-base gate and CI, then execute the commissioned full 17-row audit. Preserve failed attempts and coverage limits.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +700,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7096f099d13ba973cd8ef31deee041974cf8211021dbc581e0e136ace72bea0f`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `d80dc8abb3924f7365eea3b41e7e2b60c17f89a15a75bb38ee480d34c1eb25bc`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T08:43:45.754Z",
+  "updatedAt": "2026-09-06T08:52:27.851Z",
   "operationalState": "running",
-  "summary": "S4 correspondence work landed in PR89, alongside the trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API. Vote-substrate implementation has audit findings awaiting one repair decision. Simulator implementation is entering final validation on the landed S4 base. S3 instrument recovery is commissioned; S5 remains open. The production Reactivegas Haskell core and coordinator have not started; browser and CLI remain planned.",
+  "summary": "S4 correspondence work is landed. The first production Haskell core slice is now commissioned: deposits, withdrawals, cashier transfers and donations can proceed without the unaccepted vote substrate. Kelgroups voting repairs, simulator final validation and S3 instrument recovery continue. No production coordinator, browser or CLI release is accepted yet.",
   "groups": [
     {
       "id": "outcome",
@@ -777,7 +777,7 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The previous S3 instrument packet was rejected. A successor recovery owner is preparing repaired instruments under one shared ten-execution campaign; actual S4 landing has been routed as its compiler-pilot wake.",
+      "summary": "S3 instrument recovery has executed its first real compiler run at the accepted S4 base, exit 0. Repaired patches apply 8/8 where the originals fail 8/8. Remaining instruments and semantic measurements still require completion and independent inspection.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Run the real compiler pilot, then blind inspection; original semantic measurements remain required.",
       "dependencies": [
@@ -1112,9 +1112,35 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Expanding rings are implemented through candidate 996fe8f8. Retained geometry measurements cover the 103 boundary; the complete suite failed on a setup scope error subsequently repaired but not yet runtime-verified.",
+      "summary": "Expanding-ring code and geometry observations exist. Final validation caught missing pins for newly landed Lean sources; repaired candidate 48f76d9 is unaccepted. One full gate rerun and CI are authorized, followed conditionally by the full independent audit.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Integrate accepted S4 base and run the final v17 gate plus CI within the existing owner allocation, then full independent candidate audit.",
+      "next": "Complete actual-base gate and CI, then execute the commissioned full 17-row audit. Preserve failed attempts and coverage limits.",
+      "dependencies": [],
+      "evidence": []
+    },
+    {
+      "id": "S-35",
+      "group": "economy",
+      "title": "Record and return money through one economic core",
+      "persona": "a member or cashier",
+      "want": "deposits, withdrawals, cashier transfers and donations to update the right balances together",
+      "benefit": "cash custody and account balances stay consistent and invalid actions are refused",
+      "kind": "product",
+      "tracking": {
+        "kind": "ticketed",
+        "tickets": [
+          {
+            "label": "Reactivegas #67",
+            "url": "https://github.com/paolino/reactivegas/issues/67"
+          }
+        ],
+        "note": "First D2 implementation slice commissioned under #67; owner is to reuse or create its child ticket. It does not close integrated D2/D3 or the wider escrow story."
+      },
+      "owner": "Haskell delivery owner",
+      "state": "in-progress",
+      "summary": "Implementation authorized against the accepted Lean money-custody arms. The whole-vote-substrate wait was unnecessary for this bounded slice. No implementation candidate or accepted behavior yet.",
+      "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
+      "next": "Owner dispatches the issue-backed implementation and two blind inspectors under one shared ten-execution budget; at most one repair batch.",
       "dependencies": [],
       "evidence": []
     }
