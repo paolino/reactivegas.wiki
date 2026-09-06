@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T10:05:51.575Z",
+  "updatedAt": "2026-09-06T10:40:00.000Z",
   "operationalState": "running",
-  "summary": "Implementation is now active for the first four Haskell money-custody arms and the checker repair blocking final simulator CI. The missing vote-to-economic-effect Lean wire is separately commissioned as #76; its landing remains sequenced after the simulator and pledge changes. S3 instruments remain under blind inspection and kelgroups voting is in repair. No production coordinator, browser or CLI release is accepted.",
+  "summary": "The latest simulator candidate is available as an exact-byte temporary preview and its full simulator gate is green, while final CI and independent acceptance remain blocked on the #92 quality repair. The first kelgroups vote-vocabulary slice is accepted into draft PR35 with remote CI running; it is an internal enabler, not the completed vote substrate. Runtime vote-to-economic composition has reached its first executable RED evidence. S3 instruments and the first Haskell money-custody slice remain under active repair or implementation. No production coordinator, browser or CLI release is accepted.",
   "groups": [
     {
       "id": "outcome",
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "in-progress",
-      "summary": "Kelgroups #28 is landed. The #30 voting candidate has one adjudicated repair batch from three blind inspections. A stalled unsent repair prompt was recovered through its supervisor; original audit spend and findings remain.",
+      "summary": "Kelgroups #28 is landed. The bounded S30-1 vote-vocabulary and state-types slice has been accepted after repair and delta inspection, then squashed without changing its audited production blobs. Draft PR35 points at that accepted tree, remote CI is successful and the desk has authorized an exact-SHA guarded merge; execution remains with the owning lane. This is an internal slice of #30; vote behaviour, closure/replay evidence and the remaining #30/#29/#73 work are unfinished.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Complete the one repair batch and delta inspection before substrate acceptance.",
+      "next": "Execute the authorized exact-SHA guarded merge, verify the landed tree and open parent tickets, then continue the remaining #30 behavioural slices without treating S30-1 as whole-substrate acceptance.",
       "dependencies": [],
       "evidence": [
         {
@@ -171,6 +171,10 @@
         {
           "label": "Landed kelgroups integrated API — PR32",
           "url": "https://github.com/paolino/kelgroups/pull/32"
+        },
+        {
+          "label": "Accepted S30-1 candidate — draft PR35",
+          "url": "https://github.com/paolino/kelgroups/pull/35"
         }
       ]
     },
@@ -364,9 +368,9 @@
       },
       "owner": "Milestone owner until commissioning",
       "state": "in-progress",
-      "summary": "The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The standalone owner and its implementer have STARTed; draft PR93 currently contains planning only, with no implementation acceptance. The historical classifier does not provide this runtime connection.",
+      "summary": "The complete #76 Lean implementation is commissioned on an isolated accepted base: grant, deny and backdonate must consume production vote closures with target, polarity, provenance and single-use binding. The initial GLM owner produced no semantic candidate and was retired without resetting campaign spend. A fresh Grok owner has reached executable RED failures for the unbacked-refusal and distinguishing guards; target-interface rows still require implementation. Draft PR93 remains planning-only, with no accepted implementation.",
       "acceptance": "Reachable unbacked and fabricated grants are refused; legitimate vote-derived grant/deny and the second economic consumer work through the production transition.",
-      "next": "Implement and independently inspect the two-consumer contract; land after #92/C1/#68/#69 with final-base revalidation. Do not feed unaccepted semantics into the running simulator or Haskell lanes.",
+      "next": "Continue from the established RED evidence, implement and independently inspect the two-consumer contract, then land after #92/C1/#68/#69 with final-base revalidation. Do not feed unaccepted semantics into the running simulator or Haskell lanes.",
       "dependencies": [],
       "evidence": [
         {
@@ -777,9 +781,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "S3 has a real compiler pilot: the definition mutation makes the expected dependent theorem fail and restoration builds. Both blind inspectors were found stopped at approval dialogs and have now resumed, producing static evidence. Their incomplete inspections do not establish acceptance. The proper-shell runtime producer repair and original model-wide measurement obligations remain open.",
+      "summary": "S3 submission 1 received two findings reports and one consolidated ten-item repair batch. Submission 2 is frozen after those repairs; a fresh delta inspector is active against the prior and current packets. The real compiler pilot remains credited, while proper-shell runtime production, exact mutation classification and the original model-wide measurement obligations still require the terminal delta verdict.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Adjudicate the blind findings once, then perform the single allowed repair including proper-shell runtime production and replay. Preserve the original semantic measurement obligations.",
+      "next": "Consume the delta inspector's terminal verdict, accept only the rows its evidence establishes, and carry any remaining model-wide measurement gaps into the final S3 disposition.",
       "dependencies": [
         "S-18"
       ],
@@ -805,9 +809,9 @@
       },
       "owner": "Simulator ticket owner",
       "state": "in-progress",
-      "summary": "Full C1 gate-v17 passed on 48f76d9 after the earlier audit findings. Final CI fails on the mirror checker import-reach contract, while isolated accepted-base CI passes. The quality-owned repair is #92. Earlier findings stay open to the required fresh full-candidate audit; no C1 acceptance or landing, and C2/C3/C4 remain required.",
+      "summary": "Full C1 gate-v17 passed on 48f76d9 after the earlier audit findings. The exact candidate is now testable through a temporary loopback preview: the served self-contained HTML hash equals the git blob, with no rebuild. Final CI still fails on the mirror checker import-reach contract and #92 is under inspection. Earlier findings stay open to the required fresh full-candidate audit; no C1 acceptance or landing, and C2/C3/C4 remain required. The older public preview serves different, stale bytes.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Integrate accepted #92 repair, revalidate the actual final candidate, then perform the authorized full independent C1 audit before landing.",
+      "next": "Use the temporary preview for operator feedback without treating it as acceptance. Integrate an accepted #92 repair, revalidate the actual final candidate, then perform the authorized full independent C1 audit before landing.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -1028,9 +1032,9 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Separately, two S3 inspectors were found at real approval prompts while their supervisor called them active. Recovery is verified by resumed commands and new evidence. The missing canonical launch flag was a dispatcher defect; exact stall duration is unknown. Current audits remain intact and future launch configuration is corrected. These specific repairs do not establish that all supervision failures are solved.",
+      "summary": "Durable local reporting is the protocol. The dim-suggestion scanner repair passes ten isolated cases. Canonical bypass flags prevent command approvals but still leave an interactive startup trust gate, which affected the current inspectors and required explicit recovery. One #92 inspector then correctly stopped with SCOPE-FAIL after writing through a supposedly read-only symlink; its replacement uses an empirically read-only packet copy. These incidents remain evidence that transport and filesystem fences must be verified, not inferred.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
-      "next": "Verify the current prompt and resulting session state; consume completed handbacks before waiting, and distinguish a live command from useful progress. Never inject worker reports into the operator composer.",
+      "next": "Make startup trust handling explicit in every launch, verify read-only packet fences empirically, consume completed handbacks before waiting, and never inject worker reports into the operator composer.",
       "dependencies": [],
       "evidence": [
         {
@@ -1101,7 +1105,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The first four Haskell money-custody arms proceed on already accepted substrate primitives. Voci is excluded from M2 and tracked in M3.",
+      "summary": "The full outcome remains. #92 must repair the measured quality-checker integration before C1 final CI and audit; C1 still precedes #68 and #69. The simulator preview exposes current behaviour without changing acceptance. Kelgroups PR35 carries only the first accepted vote-vocabulary slice. Runtime composition and the first four Haskell money-custody arms continue on isolated accepted bases. Voci is excluded from M2 and tracked in M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
       "next": "Publish this reconciled story register and dependency-stage Gantt and capture selected recovery evidence. Retain all unimplemented product requirements.",
       "dependencies": [],
@@ -1159,9 +1163,9 @@
       },
       "owner": "Haskell delivery owner",
       "state": "in-progress",
-      "summary": "The four-arm core implementer has STARTed after baseline full CI passed and its mandate/gate were frozen. The impossible nested-stage budget rule was corrected prospectively without weakening CI or raising the ten-attempt ceiling. No implementation candidate has been accepted.",
+      "summary": "Baseline full CI passed, but two unplanned readiness invocations consumed author allocation without establishing semantic RED or GREEN. The ticket owner stopped and preserved that accounting. Its parent has now expanded the author sub-allocation from four to five inside the unchanged ten-unit campaign, with an exact remaining schedule and zero slack. No resumed author start, semantic candidate or acceptance has yet been reported.",
       "acceptance": "One production pure core implements all four arms; step-addressed partial corpus replay and direct applied/refused/frame-condition tests pass under actual CI, with distinguishing negative controls and independent inspection. Shared native/wasm architecture retained; actual wasm acceptance remains #82.",
-      "next": "Execute the four-arm implementation, direct and partial-replay checks, then two blind inspections and at most one adjudicated repair within the shared budget.",
+      "next": "Resume under the delivered allocation ruling, establish the required RED and candidate CI, then run the two blind inspections, any single adjudicated repair and final CI within the unchanged shared budget.",
       "dependencies": [],
       "evidence": []
     },
@@ -1189,9 +1193,9 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "The checker discovers project modules dynamically but generates a fixed import set. C1 reaches named import-reach failures for TraceDriverV1 and KelTraceDriverV1. Accepted-base CI passes with the same predicate census. The #92 implementer has STARTed against the exact quality and C1 bases; S3 inspections continue independently.",
+      "summary": "The #92 repair candidate derives top-level root imports from tracked modules and passed its author's six controls. One inspector found a blocking gap: filtering names containing a dot excludes a legitimate namespaced Lake root and can repeat the original import-reach failure. The second inspector self-reported a packet-fence escape and returned SCOPE-FAIL without a verdict; its replacement is active against an empirically read-only packet copy. The ticket owner is correctly holding one adjudication until that replacement terminates.",
       "acceptance": "Actual C1 integration passes mandatory CI; newly registered roots are supported; independently omitted imports and a disabled checker are detected without removing required checks or misclassifying project ownership.",
-      "next": "Execute the bounded repair, independently inspect it, and establish both quality-only and exact combined-candidate evidence before merge authorization.",
+      "next": "Finish the replacement inspection, adjudicate the union once, repair the namespaced-root defect without a quota or fixed allowlist, then establish quality-only and exact combined-candidate evidence before merge authorization.",
       "dependencies": [
         "S-20"
       ],
