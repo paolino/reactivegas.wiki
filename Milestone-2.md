@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T07:16:26.878Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T07:48:10.836Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. The complete kelgroups vote-interface implementation is now commissioned, with real compiler checks first. S4 final review identified two evidence gaps; a later clean final CI passed and a static supplement is authorized. S3 has one measured mutation experiment and a finite artifact successor commissioned; broader assurance remains incomplete. Simulator layout is still an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
+The trace resolver, axiom gate, corpus exporter and kelgroups rejecting base API are landed. Two real compiler preflights for the commissioned vote interface passed and exposed a gate-design mismatch; its repair is underway before Vote implementation. S4 final evidence review is running after a clean final CI. S3 has delivered a new static packet, currently under assessment with instrument gaps identified. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -45,7 +45,7 @@ gantt
     S-18 Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
     S-20 Align executable checks and propositions [review] :S-20, 2025-01-03, 1d
-    S-21 Make checks fail for their own reason [in-progress] :active, S-21, 2025-01-03, 1d
+    S-21 Make checks fail for their own reason [review] :S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
     S-22 Simulate the accepted group model [blocked] :crit, S-22, 2025-01-03, 1d
     S-23 See pending versus accepted before acting [planned] :S-23, 2025-01-06, 1d
@@ -118,13 +118,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — in-progress:** The complete kelgroups vote-interface implementation is commissioned. Two counted real compiler checks on existing modules come first, followed by the actual Vote modules, all required integrated behavior, client adaptation and independent audit. Synthetic drift checks passed but establish no product conformance.
+**Now — in-progress:** The two existing-module compiler preflights passed in separate trees with matching interface dumps. Actual export syntax exposed a gate-design defect that synthetic fixtures missed. The owner is repairing that gate before dispatching the Vote implementation; the full commissioned scope remains required.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Owner freezes the reconciled mandate and gate, admits the implementation worker, and proceeds through real compiler checks into the complete implementation without another planning checkpoint. Candidate-specific validation remains required.
+**Next:** Complete the gate repair against real compiler output, then dispatch and supervise the complete vote substrate implementation within the existing mandate and budget.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -329,7 +329,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
 | [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
-| [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
 
 ### S-14
 
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — review:** The full static final-candidate review returned two evidence findings: clean-final CI provenance and the required closure-map entry. A later clean committed CI run passed. Documentation metadata and range changes are now explicitly distinguished from unchanged program logic; a fresh static evidence supplement is authorized after the map repair.
+**Now — review:** The full static final-candidate review returned two evidence findings. Later clean committed CI passed, and a fresh static supplement is now reviewing that receipt, the repaired closure map and the documentation boundary. Candidate acceptance remains pending.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Resolve the two evidence findings through the fresh supplement and parent assessment, then prepare the draft PR and real remote CI for exact-SHA landing authorization. No new source change or mutation campaign is granted.
+**Next:** Finish the independent evidence supplement and parent assessment. A satisfactory packet then permits a draft PR and remote CI before exact-SHA landing authorization.
 
 **Evidence:** No completion evidence claimed.
 
@@ -449,13 +449,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The bounded real compiler experiment completed in 42 seconds after one preserved setup failure: cold baseline passed, the production mutation compiled and triggered an error inside the grant inversion proof, restoration passed, and the isolated check passed. Later same-module diagnostics are present, but there is no affirmative marker for the selected unchanged theorem. The full S3 audit still has five partly resolved blocking findings; this measurement does not close them.
+**Now — review:** The new operation registry and consistency packet is delivered; its 102-entry manifest was verified. Parent assessment and desk source inspection identified unresolved claims, including a batch script that prints a plan and comparator assertions without corresponding checks. The packet is not accepted; the previous measured experiment remains bounded evidence.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** One fresh author is commissioned to deliver the finite operation registry, evidence reconstruction and static consistency instrument, retaining all original rows. One fresh static review follows. Later runtime and shared-build measurements require separately enumerated execution authority; five original findings remain open.
+**Next:** Complete the already-authorized full static review of the frozen packet, including instrument and accounting findings. No new author submission or project execution has been granted.
 
 **Evidence:** No completion evidence claimed.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `8c929cc8a2bef35f48c8cc4b0f702718877bdaacd35117d7f7052cd351374625`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a5f1ef63b55a887dfd900d9ecf62d298c598d3d110ff5eb556898b8179a7f223`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
