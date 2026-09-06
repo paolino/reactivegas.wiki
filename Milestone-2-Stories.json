@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T00:43:54.062Z",
+  "updatedAt": "2026-09-06T00:51:21.576Z",
   "operationalState": "running",
-  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. The fresh kelgroups audit closed the tested concurrency and effect-test defects but left one blocking refusal-ordering regression. Lean Phase1 static audit returned eight assessment findings, with static correction authorized. Correspondence repair remains in instrument preparation, and simulator geometry awaits the operator choice.",
+  "summary": "Three enabling slices have landed; the released coordinator, browser and CLI journey remains unfinished. A bounded kelgroups repair and fresh full audit are now authorized for the remaining refusal-ordering regression. Lean Phase1 correction is still unaccepted after review of its new packet; correspondence preparation required idle-seat recovery. Simulator geometry awaits the operator choice.",
   "groups": [
     {
       "id": "outcome",
@@ -185,10 +185,10 @@
         "note": "Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic."
       },
       "owner": "Kelgroups ticket owner",
-      "state": "blocked",
+      "state": "in-progress",
       "summary": "Fresh full audit of 3af3d06 is terminal with one blocking finding: eagerly evaluating a faulting application codec can replace a required nonmember refusal with an exception. No unauthorized append or state change was observed in that control. The green full gate and seven mutation kills are credited; the candidate is not accepted.",
       "acceptance": "Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.",
-      "next": "Complete the assessed repair and full-validation cost proposal. Preserve serialized authoritative validation and caller-visible refusals together; no new implementation submission or execution grant yet.",
+      "next": "Complete the authorized bounded repair, full owner validation and fresh full independent audit. Keep the authoritative validation and resulting commit serialized together, preserve refusal ordering, and prove the changed concurrency instrument can fail. No merge is authorized.",
       "dependencies": [],
       "evidence": []
     },
@@ -716,7 +716,7 @@
       "state": "blocked",
       "summary": "Two blocking findings from the full correspondence audit remain open. The discarded-hypothesis checker defect is repaired in source at 0f3ad01, without executed validation. Source review found that a proposed production mutation fails in an earlier dependency before reaching the selected proof, and that registered CorpusExport is outside the checker import closure. No existing omitted predicate is claimed. Faithful isolation, future discovery and complete command costs still need binding.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Review the consolidated instrument and cost plan, then execute only within the existing explicit allowance and complete the fresh full audit. Historical costs and corrected arithmetic remain visible.",
+      "next": "Recover the owner that stopped during preparation, complete one consolidated faithful instrument/cost plan, then execute only within the existing explicit allowance and perform the fresh full audit. Historical costs and corrected arithmetic remain visible.",
       "dependencies": [
         "S-18"
       ],
@@ -742,7 +742,7 @@
       },
       "owner": "Lean quality owner",
       "state": "review",
-      "summary": "Fresh full static assessment audit returned eight findings across 36 assessment rows: 16 closed, 11 partly established and 9 open. It reproduced the 239 source-to-1213 retained-name mapping and bounded classification, but challenged historical receipt transcription, recoverable provenance, semantic ownership, helper witnesses, theorem scope and complete operation costing. These are assessment findings, not theorem refutations or fresh mutation results.",
+      "summary": "Fresh full static assessment audit returned eight findings across 36 assessment rows: 16 closed, 11 partly established and 9 open. It reproduced the 239 source-to-1213 retained-name mapping and bounded classification, but challenged historical receipt transcription, recoverable provenance, semantic ownership, helper witnesses, theorem scope and complete operation costing. These are assessment findings, not theorem refutations or fresh mutation results. The first correction packet remains unaccepted: it repeats disproved historical receipt states and still lacks the required finite ownership/operation relation. Further correction and parent review are required.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
       "next": "Correct the Phase1 assessment and index against all findings through its owner, preserving historical versions and genuine unknowns. Static work only: no new Lean commands, probes, Phase2 campaign or automatic second audit.",
       "dependencies": [
@@ -988,7 +988,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "Local inbox and own-journal reporting remain mandatory. Both parent owners were found idle without live completion waits; recovery was routed through those owners. Kelgroups has acknowledged the gap and demonstrated a wait firing; quality reports a tested persistent monitor. Delivery timeouts are checked against actual process state and own receipts, not treated as permission to restart. Supervision remains a standing obligation.",
+      "summary": "Local inbox and own-journal reporting remain mandatory. Recovery uncovered a further idle correspondence owner and a handback inserted before stale journal text instead of appended at the end. Parent supervision must detect stopped work without a terminal event, as well as normal completion. A fired wait is not evidence that a new wait remains active.",
       "acceptance": "Reports arrive without user keystrokes; pause/recovery detection is exercised against actual delivery, and existing acknowledgements are read before waiting for new ones.",
       "next": "Require completion waits to match real own-journal events and consume handbacks through immediate owners; retain local-only upward reporting.",
       "dependencies": [],
@@ -1051,7 +1051,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "All 16 open milestone issues remain mapped to 34 stories. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. Kelgroups is preparing a refusal-preserving repair proposal; Lean Phase1 static correction is authorized and correspondence preparation continues. No new candidate has been accepted or landed.",
+      "summary": "All 16 open milestone issues remain mapped to 34 stories. Simulator C1 retains next-landing priority, followed by proposer assent and pledge sovereignty. The kelgroups repair/full-audit sequence is authorized and acknowledged through its owners. Lean assessment correction and correspondence preparation continue; no new candidate is accepted or landed.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Maintain this register and its generated wiki page in the same state sweep as each material transition, including resumed work and retained dependency holds.",
       "dependencies": [],
