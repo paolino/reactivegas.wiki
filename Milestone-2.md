@@ -1,6 +1,6 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-09-06T06:27:16.010Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-09-06T06:47:09.934Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
 Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.
 
@@ -44,7 +44,7 @@ gantt
     S-17 Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     S-18 Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     S-19 Distinguish binding from completeness [planned] :S-19, 2025-01-05, 1d
-    S-20 Align executable checks and propositions [in-progress] :active, S-20, 2025-01-03, 1d
+    S-20 Align executable checks and propositions [review] :S-20, 2025-01-03, 1d
     S-21 Make checks fail for their own reason [blocked] :crit, S-21, 2025-01-03, 1d
     section E. Simulation, browser and CLI
     S-22 Simulate the accepted group model [blocked] :crit, S-22, 2025-01-03, 1d
@@ -118,13 +118,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
 
-**Now — blocked:** The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.
+**Now — blocked:** The rejecting base API is landed, but the app-proposal substrate remains incomplete. The final synthetic preflight repair failed because copying discarded fixture timestamps and broke the clean baseline. One explicit additional fixture-only invocation is authorized to fix that copied-input boundary and require baseline success before remaining cases. Real compiler and product evidence remain unestablished; implementation is not dispatched.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** The repaired synthetic preflight packet has returned to the epic owner. Decide its proposed refusal precedence against the unchanged contract, bind the exact command and run the one remaining authorized synthetic invocation, or report why it cannot establish the contract. Product/compiler execution remains ungranted.
+**Next:** Finish the one bound copied-fixture recovery, preserve all five invocation charges and then decide the complete #30 commissioning request against its real compiler prerequisites. No product acceptance follows from synthetic controls.
 
 **Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
 
@@ -328,7 +328,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [S-17 Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-18 Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [S-19 Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
-| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [S-20 Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | review | Lean quality owner |
 | [S-21 Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Lean quality owner |
 
 ### S-14
@@ -433,13 +433,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** The full audit completed its executed controls and cold final CI but returned an unresolved Reach consumer classification. A new dated ruling requires validation of supplied finite histories rather than arbitrary-state reachability decision. A comments-only warrant repair, one final CI operation and a fresh full static audit are authorized. The candidate remains unaccepted; correspondence for the finite-history consumer remains an owned statement-completeness obligation, with genesis, fixed-view/auth and refusal premises preserved.
+**Now — review:** The comment-only Reach-warrant repair is committed, with final local CI reported green and output reaching the corpus check. A fresh independent full static audit has STARTed on that exact candidate, retaining the original full contract and historical execution identities. Current classification is independently adjudicable; finite-history correspondence and three historical limitations remain open. The slice may land before parked C1 after full acceptance and remote CI.
 
 **Acceptance:** Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.
 
 **Dependencies:** [S-18: Check every owned compiled module](#s-18)
 
-**Next:** Complete the bounded comments-only repair and independent final-candidate review; retain all prior evidence at its actual SHA. Assess and discharge the finite-history correspondence obligation under S5 without treating a ruling as its proof.
+**Next:** Complete the fresh final-candidate review. If qualified PASS and final local CI are verified, prepare the draft PR and real remote CI, then obtain exact-SHA merge authorization. C1 follows and still precedes #68/#69.
 
 **Evidence:** No completion evidence claimed.
 
@@ -668,7 +668,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Standing obligation. Standing workflow obligation. This row is not a ticket, a new delivery grant or a substitute for the milestone outcome audit.
 
-**Now — standing:** The 34 grouped stories retain all 16 open Reactivegas milestone issues and now explicitly map kelgroups vote #30, demo #33 and release/notes #34. The ruled proposer lifecycle is again separated from unruled refusal policy. C1 retains the next Reactivegas-main landing, followed by proposer assent and pledge sovereignty. The full coordinator/browser/CLI outcome remains required.
+**Now — standing:** The full outcome and dependency map are retained. Scheduling now allows an accepted S4 correspondence slice before C1 because C1 is parked with no active audit; C1 still precedes proposer and pledge changes. Conditional PR preparation is distinct from merge authorization. Every current open milestone issue remains mapped.
 
 **Acceptance:** Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.
 
@@ -682,6 +682,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `36dd316bf558ecb13a749c146bd06ecb189be47b842df6e50c622cf1fbf9418d`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7837ecb86b037119ebd73c385352e0c54635a7ceb679eee68602578e9a18e9d1`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

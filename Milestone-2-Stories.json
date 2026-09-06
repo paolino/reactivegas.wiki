@@ -3,7 +3,7 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-09-06T06:27:16.010Z",
+  "updatedAt": "2026-09-06T06:47:09.934Z",
   "operationalState": "running",
   "summary": "Three Reactivegas assurance/export PRs and the kelgroups rejecting application API have landed. Both full correspondence and static mutation-planning audits remain unaccepted and are running. Kelgroups has executed its first synthetic checker experiment and has one authorized repair run left. The operator ordered Opus ticket/epic owners while retaining Muse implementation workers. Simulator layout remains an operator decision. The released coordinator, browser and CLI stranger journey remains unfinished.",
   "groups": [
@@ -159,9 +159,9 @@
       },
       "owner": "Kelgroups epic owner",
       "state": "blocked",
-      "summary": "The single-membership Lean model and kelgroups integrated rejecting API have landed. The renewed historical interface inventory finds nineteen names present and seven voting names absent; this is an interface observation, not a completion percentage. The original absence of a refusal channel is resolved. Full vote/substrate obligations and Haskell economic integration remain unfinished.",
+      "summary": "The rejecting base API is landed, but the app-proposal substrate remains incomplete. The final synthetic preflight repair failed because copying discarded fixture timestamps and broke the clean baseline. One explicit additional fixture-only invocation is authorized to fix that copied-input boundary and require baseline success before remaining cases. Real compiler and product evidence remain unestablished; implementation is not dispatched.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "The repaired synthetic preflight packet has returned to the epic owner. Decide its proposed refusal precedence against the unchanged contract, bind the exact command and run the one remaining authorized synthetic invocation, or report why it cannot establish the contract. Product/compiler execution remains ungranted.",
+      "next": "Finish the one bound copied-fixture recovery, preserve all five invocation charges and then decide the complete #30 commissioning request against its real compiler prerequisites. No product acceptance follows from synthetic controls.",
       "dependencies": [],
       "evidence": [
         {
@@ -739,10 +739,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "in-progress",
-      "summary": "The full audit completed its executed controls and cold final CI but returned an unresolved Reach consumer classification. A new dated ruling requires validation of supplied finite histories rather than arbitrary-state reachability decision. A comments-only warrant repair, one final CI operation and a fresh full static audit are authorized. The candidate remains unaccepted; correspondence for the finite-history consumer remains an owned statement-completeness obligation, with genesis, fixed-view/auth and refusal premises preserved.",
+      "state": "review",
+      "summary": "The comment-only Reach-warrant repair is committed, with final local CI reported green and output reaching the corpus check. A fresh independent full static audit has STARTed on that exact candidate, retaining the original full contract and historical execution identities. Current classification is independently adjudicable; finite-history correspondence and three historical limitations remain open. The slice may land before parked C1 after full acceptance and remote CI.",
       "acceptance": "Discover and justify the required finite correspondence relations; validate them through the mandatory path and independently test meaningful definition changes.",
-      "next": "Complete the bounded comments-only repair and independent final-candidate review; retain all prior evidence at its actual SHA. Assess and discharge the finite-history correspondence obligation under S5 without treating a ruling as its proof.",
+      "next": "Complete the fresh final-candidate review. If qualified PASS and final local CI are verified, prepare the draft PR and real remote CI, then obtain exact-SHA merge authorization. C1 follows and still precedes #68/#69.",
       "dependencies": [
         "S-18"
       ],
@@ -1077,7 +1077,7 @@
       },
       "owner": "Milestone owner",
       "state": "standing",
-      "summary": "The 34 grouped stories retain all 16 open Reactivegas milestone issues and now explicitly map kelgroups vote #30, demo #33 and release/notes #34. The ruled proposer lifecycle is again separated from unruled refusal policy. C1 retains the next Reactivegas-main landing, followed by proposer assent and pledge sovereignty. The full coordinator/browser/CLI outcome remains required.",
+      "summary": "The full outcome and dependency map are retained. Scheduling now allows an accepted S4 correspondence slice before C1 because C1 is parked with no active audit; C1 still precedes proposer and pledge changes. Conditional PR preparation is distinct from merge authorization. Every current open milestone issue remains mapped.",
       "acceptance": "Reconcile the story register and wiki Gantt on each material transition; publish and read back the update, or explicitly record wiki-sync blocked. Preserve all unticketed work and open decisions.",
       "next": "Publish and read back the reconciled story register and dependency-stage Gantt, then capture the selected recovery evidence. Retain all unimplemented product requirements.",
       "dependencies": [],
