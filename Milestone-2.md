@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-08T11:29:56Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-08T17:50:20Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Running: #66 S3 mutant-ledger re-derivation on the new model, then #81 L-7 refund. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.
+Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Running: #81 L-7 refund; #66 S5 planning. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -46,7 +46,7 @@ gantt
     Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     Distinguish binding from completeness [planned] :S-19, 2025-01-08, 1d
     Align executable checks and propositions [landed] :done, S-20, 2025-01-03, 1d
-    Make checks fail for their own reason [in-progress] :active, S-21, 2025-01-03, 1d
+    Make checks fail for their own reason [landed] :done, S-21, 2025-01-03, 1d
     Keep mandatory checks working when project roots grow [landed] :done, S-36, 2025-01-04, 1d
     section E. Simulation, browser and CLI
     Simulate the accepted group model [landed] :done, S-22, 2025-01-06, 1d
@@ -291,9 +291,9 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Make assenso an actual group decision](#s-08)
 
-**Next:** #81 L-7 lands after #66 S3.
+**Next:** #81 L-7 (draft PR102) merges master 67438a8, adds its ledger rows, then lands.
 
-**Evidence:** [PR96 merged 2026-10-01 (L-1..L-6b)](https://github.com/paolino/reactivegas/pull/96)
+**Evidence:** [PR96 merged 2026-10-01 (L-1..L-6b)](https://github.com/paolino/reactivegas/pull/96), [PR102 L-7 draft](https://github.com/paolino/reactivegas/pull/102)
 
 <a id="s-11"></a>
 
@@ -378,7 +378,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
 | [Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
-| [Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Keep mandatory checks working when project roots grow](#s-36) | enabler | Ticketed — [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Codex Sol Lean quality owner |
 
 <a id="s-14"></a>
@@ -515,15 +515,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** S3 theorem-keyed mutant ledger accepted after four audit passes (PR98, all CI green at 20f50f3); #76 changed the model, so one re-derivation on master 17d6a7a is running.
+**Now — landed:** The theorem-keyed mutant ledger landed through PR98 and runs as the CI job "Lean mutant ledger": required 406, killed 216, open 190, survived 6, published by identity in lean/*-MUTANTS.md.
 
 **Acceptance:** Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.
 
 **Dependencies:** [Check every owned compiled module](#s-18)
 
-**Next:** Re-derive, audit, CI, merge; then S5.
+**Next:** #66 S5 takes the open and survived rows; #81 L-7 adds rows for its own theorems.
 
-**Evidence:** [PR98 S3 candidate, re-derivation on 17d6a7a](https://github.com/paolino/reactivegas/pull/98)
+**Evidence:** [PR98 merged 2026-11-08 as 67438a8](https://github.com/paolino/reactivegas/pull/98)
 
 <a id="s-36"></a>
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `cd830efac8a5ce7986b3cd793aa90e910778f5f18a08621a0e8ef29076ccd22a`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6aa7eebfb9c95d869044e73d7f4cfb2cf0d643040ee0c863d548abac3beb4148`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

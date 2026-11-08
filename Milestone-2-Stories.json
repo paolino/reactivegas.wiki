@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-08T11:29:56Z",
+  "updatedAt": "2026-11-08T17:50:20Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Running: #66 S3 mutant-ledger re-derivation on the new model, then #81 L-7 refund. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
+  "summary": "Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Running: #81 L-7 refund; #66 S5 planning. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
   "groups": [
     {
       "id": "outcome",
@@ -436,7 +436,7 @@
       "state": "in-progress",
       "summary": "Renounce and departure close the question negatively (PR96, L-1..L-6b). L-7 in progress: the held escrow is always refundable through the same negative continuation every closure uses (desk ruling 2026-11-08: a responsabile signs denyPermission; no separate automatic refund).",
       "acceptance": "Renounce and departure produce retained negative closures; the linked economic continuation refunds correctly and atomically.",
-      "next": "#81 L-7 lands after #66 S3.",
+      "next": "#81 L-7 (draft PR102) merges master 67438a8, adds its ledger rows, then lands.",
       "dependencies": [
         "S-08"
       ],
@@ -444,6 +444,10 @@
         {
           "label": "PR96 merged 2026-10-01 (L-1..L-6b)",
           "url": "https://github.com/paolino/reactivegas/pull/96"
+        },
+        {
+          "label": "PR102 L-7 draft",
+          "url": "https://github.com/paolino/reactivegas/pull/102"
         }
       ]
     },
@@ -795,16 +799,16 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "in-progress",
-      "summary": "S3 theorem-keyed mutant ledger accepted after four audit passes (PR98, all CI green at 20f50f3); #76 changed the model, so one re-derivation on master 17d6a7a is running.",
+      "state": "landed",
+      "summary": "The theorem-keyed mutant ledger landed through PR98 and runs as the CI job \"Lean mutant ledger\": required 406, killed 216, open 190, survived 6, published by identity in lean/*-MUTANTS.md.",
       "acceptance": "Every claimed mutant kill identifies the changed production definition, affected obligation, actual command and intended failure. A nonempty blocked set is allowed and named.",
-      "next": "Re-derive, audit, CI, merge; then S5.",
+      "next": "#66 S5 takes the open and survived rows; #81 L-7 adds rows for its own theorems.",
       "dependencies": [
         "S-18"
       ],
       "evidence": [
         {
-          "label": "PR98 S3 candidate, re-derivation on 17d6a7a",
+          "label": "PR98 merged 2026-11-08 as 67438a8",
           "url": "https://github.com/paolino/reactivegas/pull/98"
         }
       ]
