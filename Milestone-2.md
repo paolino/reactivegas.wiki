@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-08T17:50:20Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-09T01:09:04Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Running: #81 L-7 refund; #66 S5 planning. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.
+Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Also landed: #81 L-7 refund (PR102, master d9a479c); #81 closed. Running: #66 S5 statement completeness. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -33,8 +33,8 @@ gantt
     Keep every pledged amount solvent [blocked] :crit, S-07, 2025-01-11, 1d
     Make assenso an actual group decision [landed] :done, S-08, 2025-01-01, 1d
     Bind assent to its exact economic effect [landed] :done, S-09, 2025-01-01, 1d
-    Close cancellation and return held funds [in-progress] :active, S-10, 2025-01-02, 1d
-    Recompute other questions on departure [planned] :S-11, 2025-01-03, 1d
+    Close cancellation and return held funds [landed] :done, S-10, 2025-01-02, 1d
+    Recompute other questions on departure [landed] :done, S-11, 2025-01-03, 1d
     Use explicitly ruled refusal semantics [delivered] :done, S-12, 2025-01-01, 1d
     Know the deployed vote threshold [decision] :crit, S-13, 2025-01-01, 1d
     Record and return money through one economic core [landed] :done, S-35, 2025-01-01, 1d
@@ -44,7 +44,7 @@ gantt
     Replay without resolving Lean symbols [planned] :S-16, 2025-01-10, 1d
     Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
-    Distinguish binding from completeness [planned] :S-19, 2025-01-08, 1d
+    Distinguish binding from completeness [in-progress] :active, S-19, 2025-01-08, 1d
     Align executable checks and propositions [landed] :done, S-20, 2025-01-03, 1d
     Make checks fail for their own reason [landed] :done, S-21, 2025-01-03, 1d
     Keep mandatory checks working when project roots grow [landed] :done, S-36, 2025-01-04, 1d
@@ -181,8 +181,8 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [Keep every pledged amount solvent](#s-07) | product | Ticketed — [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | blocked | Haskell delivery owner |
 | [Make assenso an actual group decision](#s-08) | product | Ticketed — [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | landed | Milestone owner until commissioning |
 | [Bind assent to its exact economic effect](#s-09) | product | Ticketed — [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | landed | Future composition ticket owner |
-| [Close cancellation and return held funds](#s-10) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81), [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | in-progress | Milestone owner until commissioning |
-| [Recompute other questions on departure](#s-11) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81) | planned | Future lifecycle ticket owner |
+| [Close cancellation and return held funds](#s-10) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81), [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | landed | Milestone owner until commissioning |
+| [Recompute other questions on departure](#s-11) | product | Ticketed — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81) | landed | Future lifecycle ticket owner |
 | [Use explicitly ruled refusal semantics](#s-12) | product | Decision — [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81), [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76) | delivered | Operator |
 | [Know the deployed vote threshold](#s-13) | product | Decision — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67) | decision | Operator |
 | [Record and return money through one economic core](#s-35) | product | Ticketed — [Reactivegas #90](https://github.com/paolino/reactivegas/issues/90), [Reactivegas #67](https://github.com/paolino/reactivegas/issues/67) | landed | Haskell delivery owner |
@@ -285,15 +285,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81), [Reactivegas #76](https://github.com/paolino/reactivegas/issues/76).
 
-**Now — in-progress:** Renounce and departure close the question negatively (PR96, L-1..L-6b). L-7 in progress: the held escrow is always refundable through the same negative continuation every closure uses (desk ruling 2026-11-08: a responsabile signs denyPermission; no separate automatic refund).
+**Now — landed:** Renounce and departure close the question negatively (PR96) and the held escrow can never be stranded: a no-stranding theorem over production histories shows a responsabile denyPermission always refunds it (PR102).
 
 **Acceptance:** Renounce and departure produce retained negative closures; the linked economic continuation refunds correctly and atomically.
 
 **Dependencies:** [Make assenso an actual group decision](#s-08)
 
-**Next:** #81 L-7 (draft PR102) merges master 67438a8, adds its ledger rows, then lands.
+**Next:** Exercise through #75 and the coordinator (#67).
 
-**Evidence:** [PR96 merged 2026-10-01 (L-1..L-6b)](https://github.com/paolino/reactivegas/pull/96), [PR102 L-7 draft](https://github.com/paolino/reactivegas/pull/102)
+**Evidence:** [PR96 merged 2026-10-01](https://github.com/paolino/reactivegas/pull/96), [PR102 merged 2026-11-09 as d9a479c](https://github.com/paolino/reactivegas/pull/102)
 
 <a id="s-11"></a>
 
@@ -303,15 +303,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #81](https://github.com/paolino/reactivegas/issues/81).
 
-**Now — planned:** The corrected acceptance requires coexistence: the departing proposer’s question closes negatively, while an unrelated threshold-crossing question may close through franchise change. The causes remain distinct.
+**Now — landed:** Departure recomputes the other open questions (#81 lifecycle rows, PR96).
 
 **Acceptance:** A single departure demonstrates both closures where applicable; suppressing either closure or collapsing their causes must fail the witness.
 
 **Dependencies:** [Close cancellation and return held funds](#s-10)
 
-**Next:** Keep this coexistence row in the lifecycle implementation and integrated corpus.
+**Next:** Keep in the integrated corpus (#75).
 
-**Evidence:** No completion evidence claimed.
+**Evidence:** [PR96 merged 2026-10-01](https://github.com/paolino/reactivegas/pull/96)
 
 <a id="s-12"></a>
 
@@ -376,7 +376,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [Replay without resolving Lean symbols](#s-16) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | planned | Future vote-corpus ticket owner |
 | [Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
-| [Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | planned | Lean quality owner |
+| [Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
 | [Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Keep mandatory checks working when project roots grow](#s-36) | enabler | Ticketed — [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Codex Sol Lean quality owner |
@@ -479,13 +479,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — planned:** The record separates fourteen bindings, six machine-checked converses and assessed exactness. Three measured omissions in inversions are carried into statement-completeness work. Forward implications may remain true while their characterisation is incomplete.
+**Now — in-progress:** #66 S5 released 2026-11-09: exact inversions for every event, retention outside V-5, the 6 surviving guard mutants and the 190 open ledger rows. Finite-history correspondence (S5-C) stays blocked on #75/#71.
 
 **Acceptance:** Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Check every owned compiled module](#s-18)
 
-**Next:** Complete the S5 assessment against the accepted model and retain owned gaps explicitly.
+**Next:** Land S5 slices A, B, D, E, F.
 
 **Evidence:** No completion evidence claimed.
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `6aa7eebfb9c95d869044e73d7f4cfb2cf0d643040ee0c863d548abac3beb4148`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `2d98212d5b13827eee66d4834301520e9d04ef07685b028838381377eb3064ac`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-08T17:50:20Z",
+  "updatedAt": "2026-11-09T01:09:04Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Running: #81 L-7 refund; #66 S5 planning. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
+  "summary": "Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Also landed: #81 L-7 refund (PR102, master d9a479c); #81 closed. Running: #66 S5 statement completeness. Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
   "groups": [
     {
       "id": "outcome",
@@ -433,20 +433,20 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Milestone owner until commissioning",
-      "state": "in-progress",
-      "summary": "Renounce and departure close the question negatively (PR96, L-1..L-6b). L-7 in progress: the held escrow is always refundable through the same negative continuation every closure uses (desk ruling 2026-11-08: a responsabile signs denyPermission; no separate automatic refund).",
+      "state": "landed",
+      "summary": "Renounce and departure close the question negatively (PR96) and the held escrow can never be stranded: a no-stranding theorem over production histories shows a responsabile denyPermission always refunds it (PR102).",
       "acceptance": "Renounce and departure produce retained negative closures; the linked economic continuation refunds correctly and atomically.",
-      "next": "#81 L-7 (draft PR102) merges master 67438a8, adds its ledger rows, then lands.",
+      "next": "Exercise through #75 and the coordinator (#67).",
       "dependencies": [
         "S-08"
       ],
       "evidence": [
         {
-          "label": "PR96 merged 2026-10-01 (L-1..L-6b)",
+          "label": "PR96 merged 2026-10-01",
           "url": "https://github.com/paolino/reactivegas/pull/96"
         },
         {
-          "label": "PR102 L-7 draft",
+          "label": "PR102 merged 2026-11-09 as d9a479c",
           "url": "https://github.com/paolino/reactivegas/pull/102"
         }
       ]
@@ -470,14 +470,19 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Future lifecycle ticket owner",
-      "state": "planned",
-      "summary": "The corrected acceptance requires coexistence: the departing proposer’s question closes negatively, while an unrelated threshold-crossing question may close through franchise change. The causes remain distinct.",
+      "state": "landed",
+      "summary": "Departure recomputes the other open questions (#81 lifecycle rows, PR96).",
       "acceptance": "A single departure demonstrates both closures where applicable; suppressing either closure or collapsing their causes must fail the witness.",
-      "next": "Keep this coexistence row in the lifecycle implementation and integrated corpus.",
+      "next": "Keep in the integrated corpus (#75).",
       "dependencies": [
         "S-10"
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "label": "PR96 merged 2026-10-01",
+          "url": "https://github.com/paolino/reactivegas/pull/96"
+        }
+      ]
     },
     {
       "id": "S-12",
@@ -733,10 +738,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Lean quality owner",
-      "state": "planned",
-      "summary": "The record separates fourteen bindings, six machine-checked converses and assessed exactness. Three measured omissions in inversions are carried into statement-completeness work. Forward implications may remain true while their characterisation is incomplete.",
+      "state": "in-progress",
+      "summary": "#66 S5 released 2026-11-09: exact inversions for every event, retention outside V-5, the 6 surviving guard mutants and the 190 open ledger rows. Finite-history correspondence (S5-C) stays blocked on #75/#71.",
       "acceptance": "Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.",
-      "next": "Complete the S5 assessment against the accepted model and retain owned gaps explicitly.",
+      "next": "Land S5 slices A, B, D, E, F.",
       "dependencies": [
         "S-05",
         "S-18"
