@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-09T05:12:01Z",
+  "updatedAt": "2026-11-09T11:05:48Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Also landed: #81 L-7 refund (PR102, master d9a479c); #81 closed. Also landed: simulator claim gate derives its Lean pin (PR104) and the page shows bound questions, #68 assent and the L-7 refund (PR105, master 5418ca2). Running: #66 S5 statement completeness; #70 random scenario generator (plan approved, three slices). Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
+  "summary": "Resumed 2026-11-08 by a fresh desk. Landed since: CI runner fix (PR100), #76 vote closures bind economic effects (PR93), #66 S3 mutant ledger as a CI gate (PR98), #81 L-7 refund (PR102, #81 closed), #66 S5 exact inversions (PR103), and the #70 simulator work: derived Lean pin (PR104), bound questions and refunds on the page (PR105), random scenario generator with shrinking and page checks (PR106, PR107, PR109). Master a6285cc. Running: #66 S5 slice on refusal guards (draft PR108). Parked: #70 (Lean-replay oracle waits #75; legibility waits #69). Not staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
   "groups": [
     {
       "id": "outcome",
@@ -739,14 +739,23 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "#66 S5 released 2026-11-09: exact inversions for every event, retention outside V-5, the 6 surviving guard mutants and the 190 open ledger rows. Finite-history correspondence (S5-C) stays blocked on #75/#71.",
+      "summary": "#66 S5: every event inversion exact, with stalled-state guards stated (PR103, landed). Refusal guards observed so no guard mutant survives (draft PR108, in progress). Finite-history correspondence (S5-C) stays blocked on #75/#71.",
       "acceptance": "Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.",
       "next": "Land S5 slices A, B, D, E, F.",
       "dependencies": [
         "S-05",
         "S-18"
       ],
-      "evidence": []
+      "evidence": [
+        {
+          "label": "PR103 merged 2026-11-09",
+          "url": "https://github.com/paolino/reactivegas/pull/103"
+        },
+        {
+          "label": "PR108 draft",
+          "url": "https://github.com/paolino/reactivegas/pull/108"
+        }
+      ]
     },
     {
       "id": "S-20",
@@ -838,9 +847,9 @@
       },
       "owner": "Codex Sol simulator ticket owner",
       "state": "landed",
-      "summary": "Simulator re-bound to the merged Lean model (C1) and to #76 (combined landing).",
+      "summary": "The simulator replays the merged model, and a random scenario generator now draws events from the Lean surface, checks proved laws after every step, shrinks any counterexample to a replayable scenario and checks the page on generated states. No divergence found.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Random scenario generator: slices G1 generator and per-step invariants, G2 shrinker, G3 page checks on generated states.",
+      "next": "Lean-replay oracle when #75 is staffed.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -857,6 +866,18 @@
         {
           "label": "PR105 merged 2026-11-09 (bound questions, assent, refund on the page)",
           "url": "https://github.com/paolino/reactivegas/pull/105"
+        },
+        {
+          "label": "PR106 generator",
+          "url": "https://github.com/paolino/reactivegas/pull/106"
+        },
+        {
+          "label": "PR107 shrinker",
+          "url": "https://github.com/paolino/reactivegas/pull/107"
+        },
+        {
+          "label": "PR109 page checks",
+          "url": "https://github.com/paolino/reactivegas/pull/109"
         }
       ]
     },
@@ -1184,7 +1205,7 @@
       "state": "in-progress",
       "summary": "The full gate-v17 layout repair remains part of the exact PR94 candidate and is publicly testable through the live PR preview. Mandatory Build and check is red on #92, and the complete simulator candidate has not yet passed fresh independent inspection, so the layout is visible but unaccepted.",
       "acceptance": "Record the explicit layout ruling, then verify geometry and rendered interaction under that contract without adding a semantic purchase cap.",
-      "next": "Exercise the live expanding-rings gym, keep the preview bound to every PR head, then resolve #92 and include layout rows in the fresh full-candidate audit.",
+      "next": "Generated-state page checks (PR109) now guard the display; keep them green.",
       "dependencies": [
         "S-36"
       ],

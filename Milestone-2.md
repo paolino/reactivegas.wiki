@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-09T05:12:01Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-09T11:05:48Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08 after the 2026-10-02 pause by a fresh desk. Landed since the September snapshot: #92 (PR97), #81 L-1..L-6b (PR96), simulator C1 rebind (PR94), claim-gate fix (PR99), #68 (PR80), CI runner fix #101 (PR100) and #76 (PR93, master 17d6a7a). Also landed: #66 S3 theorem-keyed mutant ledger (PR98, master 67438a8), now a CI gate. Also landed: #81 L-7 refund (PR102, master d9a479c); #81 closed. Also landed: simulator claim gate derives its Lean pin (PR104) and the page shows bound questions, #68 assent and the L-7 refund (PR105, master 5418ca2). Running: #66 S5 statement completeness; #70 random scenario generator (plan approved, three slices). Team per ticket: Opus ticket owner, Sonnet commit owner and auditor. Not yet staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.
+Resumed 2026-11-08 by a fresh desk. Landed since: CI runner fix (PR100), #76 vote closures bind economic effects (PR93), #66 S3 mutant ledger as a CI gate (PR98), #81 L-7 refund (PR102, #81 closed), #66 S5 exact inversions (PR103), and the #70 simulator work: derived Lean pin (PR104), bound questions and refunds on the page (PR105), random scenario generator with shrinking and page checks (PR106, PR107, PR109). Master a6285cc. Running: #66 S5 slice on refusal guards (draft PR108). Parked: #70 (Lean-replay oracle waits #75; legibility waits #69). Not staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -479,7 +479,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #66 S5 released 2026-11-09: exact inversions for every event, retention outside V-5, the 6 surviving guard mutants and the 190 open ledger rows. Finite-history correspondence (S5-C) stays blocked on #75/#71.
+**Now — in-progress:** #66 S5: every event inversion exact, with stalled-state guards stated (PR103, landed). Refusal guards observed so no guard mutant survives (draft PR108, in progress). Finite-history correspondence (S5-C) stays blocked on #75/#71.
 
 **Acceptance:** Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.
 
@@ -487,7 +487,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Next:** Land S5 slices A, B, D, E, F.
 
-**Evidence:** No completion evidence claimed.
+**Evidence:** [PR103 merged 2026-11-09](https://github.com/paolino/reactivegas/pull/103), [PR108 draft](https://github.com/paolino/reactivegas/pull/108)
 
 <a id="s-20"></a>
 
@@ -562,15 +562,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Current C1 rebind slice of #70. C2 reachable random scenarios, C3 later semantic updates and C4 interface distinction remain separately required within the same ticket; its closure cannot be inferred from this slice. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — landed:** Simulator re-bound to the merged Lean model (C1) and to #76 (combined landing).
+**Now — landed:** The simulator replays the merged model, and a random scenario generator now draws events from the Lean surface, checks proved laws after every step, shrinks any counterexample to a replayable scenario and checks the page on generated states. No divergence found.
 
 **Acceptance:** Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.
 
 **Dependencies:** [Check every owned compiled module](#s-18); [Keep crowded purchase views usable](#s-34)
 
-**Next:** Random scenario generator: slices G1 generator and per-step invariants, G2 shrinker, G3 page checks on generated states.
+**Next:** Lean-replay oracle when #75 is staffed.
 
-**Evidence:** [PR94 merged 2026-10-02 (C1 rebind)](https://github.com/paolino/reactivegas/pull/94), [PR104 merged 2026-11-09 (derived Lean pin)](https://github.com/paolino/reactivegas/pull/104), [PR105 merged 2026-11-09 (bound questions, assent, refund on the page)](https://github.com/paolino/reactivegas/pull/105)
+**Evidence:** [PR94 merged 2026-10-02 (C1 rebind)](https://github.com/paolino/reactivegas/pull/94), [PR104 merged 2026-11-09 (derived Lean pin)](https://github.com/paolino/reactivegas/pull/104), [PR105 merged 2026-11-09 (bound questions, assent, refund on the page)](https://github.com/paolino/reactivegas/pull/105), [PR106 generator](https://github.com/paolino/reactivegas/pull/106), [PR107 shrinker](https://github.com/paolino/reactivegas/pull/107), [PR109 page checks](https://github.com/paolino/reactivegas/pull/109)
 
 <a id="s-23"></a>
 
@@ -658,7 +658,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Keep mandatory checks working when project roots grow](#s-36)
 
-**Next:** Exercise the live expanding-rings gym, keep the preview bound to every PR head, then resolve #92 and include layout rows in the fresh full-candidate audit.
+**Next:** Generated-state page checks (PR109) now guard the display; keep them green.
 
 **Evidence:** No completion evidence claimed.
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a13d51b04909307aa2b75eac033557de63964935f5b178268f59390ec779aa93`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `7fc1cbd1c142f3eadf740cf0fa899bf321cd7c1bd26eb870603f58a017cd0cba`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
