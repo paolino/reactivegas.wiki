@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-10T02:39:03Z",
+  "updatedAt": "2026-11-10T05:15:00Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08; every staffed lane is landed or parked as of 2026-11-10. Landed: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102, #81 closed), #66 S5 (PR103, PR108, PR110, PR111, PR112: exact inversions, no surviving refusal mutant, question retention, statement triage, mirror auxiliaries), #70 simulator (PR104, PR105, PR106, PR107, PR109: derived pin, page, random scenario generator). Master 222ad9a. Parked: #66 (finite-history correspondence, waits #75/#71), #70 (Lean-replay oracle waits #75; legibility waits #69). Not staffed, waiting on an operator staffing decision: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
+  "summary": "Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102, #81 closed), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104, PR105, PR106, PR107, PR109). Master 222ad9a. Running since 2026-11-10: #69 member pledge control and #75 integrated vote corpus, in parallel; #69 merges first. Parked: #66 (finite-history correspondence, waits #75), #70 (Lean-replay oracle waits #75; pending versus accepted display waits #69). Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).",
   "groups": [
     {
       "id": "outcome",
@@ -161,7 +161,7 @@
       "state": "in-progress",
       "summary": "Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. Evidence-only S30-2D has one sole Codex/Astra launch: execution 1/4 ran the complete gate and passed; executions 2-4 remain unspent. The same live auditor is provider-capacity stalled and is preserved without input, retry, model switch or replacement under the fresh Codex Sol epic %641 and ticket owner %642; the predecessor Opus panes are retired.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "Let the same S30-2D auditor resume or terminalize. Run only its original remaining three executions, adjudicate once against the unchanged candidate, and land only if every required row passes. Start no other Kelgroups ticket.",
+      "next": "Held on the kelgroups side; not staffed from this milestone session.",
       "dependencies": [],
       "evidence": [
         {
@@ -303,11 +303,11 @@
         ],
         "note": "#69 is the current delivery ticket. Historical #48 work is superseded; its closure does not fulfil this remaining story."
       },
-      "owner": "Milestone owner until commissioning",
-      "state": "planned",
+      "owner": "#69 ticket owner",
+      "state": "in-progress",
       "summary": "Intake is prepared; implementation has not been commissioned. Zero must refund escrow and remove the pending entry. Accepted pledges have a different referente authority boundary. Closed historical #48 is not authority to revive its retired departure design.",
       "acceptance": "Prove and exercise own-pledge changes, zero/refund/removal, and the post-acceptance boundary with current traces and independent audit.",
-      "next": "Commission on the accepted proposer-assent base.",
+      "next": "Running since 2026-11-10: self-service create, correct and withdraw while pending; referente-only after acceptance; merges before #75.",
       "dependencies": [
         "S-05"
       ],
@@ -602,11 +602,11 @@
         ],
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
-      "owner": "Milestone owner until commissioning",
-      "state": "planned",
+      "owner": "#75 ticket owner",
+      "state": "in-progress",
       "summary": "The two landed corpora have no signed vote events. Integrated franchise-change closure is covered. Separate simulator signed-vote examples are real coverage, but not a substitute for the production Reactivegas.apply route and final manifest.",
       "acceptance": "An additive corpus drives signed votes through production, covers discovered observable constructors/refusals and incorporates accepted composition/lifecycle behaviour.",
-      "next": "Reuse existing vote journeys where applicable, then freeze only against accepted semantics and an explicit policy.",
+      "next": "Running since 2026-11-10: signed vote events through the production root in a third frozen corpus; re-freezes after #69 lands.",
       "dependencies": [
         "S-05",
         "S-06",
@@ -640,11 +640,11 @@
         ],
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
-      "owner": "Future vote-corpus ticket owner",
-      "state": "planned",
+      "owner": "#75 ticket owner",
+      "state": "in-progress",
       "summary": "The prepared contract carries a finite per-corpus threshold table and explicit authentication context. It distinguishes pre-replay refusal, runtime out-of-domain abort and behavioural mismatch. Source metadata is provenance, not authority.",
       "acceptance": "Lean independently evaluates the live policy against emitted bytes; malformed context and missing queried entries refuse/abort correctly; a witnessed wrong collective policy mismatches.",
-      "next": "Implement the frozen contract, including actual generator-input discovery and a precise source-input digest encoding.",
+      "next": "Running since 2026-11-10 inside #75: frozen replay contract, generator-input discovery and the source-input digest encoding.",
       "dependencies": [
         "S-15"
       ],
@@ -915,7 +915,7 @@
       "state": "planned",
       "summary": "The page now shows bound questions, live authorizations, zero-approval creation and refused proposer self-approval (#68), and the refund after renounce or departure (#81 L-7), through PR105. Pending-versus-accepted pledge legibility waits on #69.",
       "acceptance": "Inspect the rendered state before action and exercise the permitted and refused paths under each status.",
-      "next": "#69 is not staffed.",
+      "next": "Waits for #69 (running since 2026-11-10); #70 resumes for the display after #69 lands.",
       "dependencies": [
         "S-05",
         "S-06",
@@ -1135,7 +1135,7 @@
       "state": "standing",
       "summary": "Factory head cb154732 remains active. #92 R1 is preserved as a charged, uncredited control-materialization failure. R1R V2 corrected the staging state and reproduced the authoritative diff bytes, then stopped before product execution because freeze-handoff sorted manifest rows under the caller locale. The V2 terminal evidence is retained and uncharged. Desk authority 96bd6fd0 selects a fresh V3 owner with LC_ALL=C around freeze-handoff and direct byte equality, after a two-locale commissioning proof with no product command. The selected recovery branch 9dd42b2 remains a checked point-in-time checkpoint, not a full-host backup.",
       "acceptance": "Keep cumulative spend and failed evidence; distinguish implementation, owner green, independent acceptance, landing and release in each report.",
-      "next": "Supervise live owner %647 from R2 through R10 without retry or scope widening, then run sequential fresh full Astra D1 and I2 audits. Preserve every terminal report and finish only the in-flight tickets.",
+      "next": "Report accepted outcomes, staffing and elapsed time from the journals at each landing.",
       "dependencies": [],
       "evidence": [
         {
@@ -1165,7 +1165,7 @@
       "state": "standing",
       "summary": "Selected recovery da8cd177, tree 4b0ccbd7, is published with 10,336 internally verified checksummed files. It captures #90 landing, factory 6aa0ad7c and the corrected #92 and S30-2D starts. #92 appended after capture and is explicitly point-in-time. The last complete remote-archive verification remains 07:54 UTC; selected recovery is not a full-host backup.",
       "acceptance": "The successor can locate exact candidates, authority, paused process state and remaining work; remote recovery coverage is stated at its actual scope.",
-      "next": "Retain post-checkpoint #92, S30-2D and factory 9e970415 events for the next exact-lease sweep without claiming full-host coverage.",
+      "next": "Rewrite the recovery branch and this page at each landing and at the end of each desk turn.",
       "dependencies": [],
       "evidence": []
     },
@@ -1186,7 +1186,7 @@
       "state": "standing",
       "summary": "The public PR94 gym remains current at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/ while mandatory CI is red on its unlanded #92 dependency. #92 candidate 8df63cf remains unaccepted and unchanged. R1 is charged and uncredited; R1R V2 is an uncharged pre-product commissioning block caused solely by locale-dependent manifest row order. Q-001 is answered with deterministic LC_ALL=C and direct byte equality. V3 is sealed at packet 12296ced and gate ef5f6a6d. Fresh owner %647 passed corrected R1R through the real just ci command with all three required Lake root observables; spend is now total 14/26, author 13/22 and launches 2/5, and R2 is running. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "Order now: #66 S3, then #81 L-7. CI runner fix landed first (PR100) because the runner image change broke every PR.",
+      "next": "Order now: #69 and #75 in parallel; #69 merges first, then #75 re-freezes its corpus on master.",
       "dependencies": [],
       "evidence": [
         {
