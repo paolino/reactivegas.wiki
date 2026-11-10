@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-10T12:10:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-10T15:25:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109), #69 member pledge control (PR114, #69 closed), #75 integrated vote corpus (PR113, #75 closed). Master 72bde8a. No lane running. Unblocked and waiting for staffing: #66 finite-history correspondence (S5-C), #70 Lean-replay oracle and pending versus accepted display. Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).
+Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109), #69 member pledge control (PR114, #69 closed), #75 integrated vote corpus (PR113, #75 closed). Master 72bde8a. Running since 2026-11-10T15:21Z: #66 finite-history correspondence (S5-C), #70 Lean-replay oracle and pending versus accepted display. Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -50,7 +50,7 @@ gantt
     Keep mandatory checks working when project roots grow [landed] :done, S-36, 2025-01-04, 1d
     section E. Simulation, browser and CLI
     Simulate the accepted group model [landed] :done, S-22, 2025-01-06, 1d
-    See pending versus accepted before acting [planned] :S-23, 2025-01-09, 1d
+    See pending versus accepted before acting [in-progress] :active, S-23, 2025-01-09, 1d
     Use the shared economic core in a browser [planned] :S-24, 2025-01-12, 1d
     Define client transition authority [planned] :S-25, 2025-01-08, 1d
     Operate through a released CLI [planned] :S-26, 2025-01-12, 1d
@@ -485,7 +485,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Check every owned compiled module](#s-18)
 
-**Next:** Unblocked by #75 (PR113): #66 S5-C finite-history correspondence waits for staffing.
+**Next:** Running since 2026-11-10: #66 S5-C on the #75 corpus.
 
 **Evidence:** [PR103](https://github.com/paolino/reactivegas/pull/103), [PR108](https://github.com/paolino/reactivegas/pull/108), [PR110](https://github.com/paolino/reactivegas/pull/110), [PR111](https://github.com/paolino/reactivegas/pull/111), [PR112](https://github.com/paolino/reactivegas/pull/112)
 
@@ -548,7 +548,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
 | [Simulate the accepted group model](#s-22) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | landed | Codex Sol simulator ticket owner |
-| [See pending versus accepted before acting](#s-23) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | planned | Simulator ticket owner |
+| [See pending versus accepted before acting](#s-23) | product | Ticketed — [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70) | in-progress | Simulator ticket owner |
 | [Use the shared economic core in a browser](#s-24) | product | Ticketed — [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82), [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84) | planned | Milestone owner until commissioning |
 | [Define client transition authority](#s-25) | enabler | Ticketed — [Reactivegas #84](https://github.com/paolino/reactivegas/issues/84), [Reactivegas #82](https://github.com/paolino/reactivegas/issues/82) | planned | Future browser ticket owner |
 | [Operate through a released CLI](#s-26) | product | Ticketed — [Reactivegas #83](https://github.com/paolino/reactivegas/issues/83) | planned | Milestone owner until commissioning |
@@ -568,7 +568,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Check every owned compiled module](#s-18); [Keep crowded purchase views usable](#s-34)
 
-**Next:** Unblocked by #75 (PR113): the Lean-replay oracle waits for staffing.
+**Next:** Running since 2026-11-10: #70 Lean-replay oracle on the #75 corpus.
 
 **Evidence:** [PR94 merged 2026-10-02 (C1 rebind)](https://github.com/paolino/reactivegas/pull/94), [PR104 merged 2026-11-09 (derived Lean pin)](https://github.com/paolino/reactivegas/pull/104), [PR105 merged 2026-11-09 (bound questions, assent, refund on the page)](https://github.com/paolino/reactivegas/pull/105), [PR106 generator](https://github.com/paolino/reactivegas/pull/106), [PR107 shrinker](https://github.com/paolino/reactivegas/pull/107), [PR109 page checks](https://github.com/paolino/reactivegas/pull/109)
 
@@ -580,13 +580,13 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #70](https://github.com/paolino/reactivegas/issues/70).
 
-**Now — planned:** The page now shows bound questions, live authorizations, zero-approval creation and refused proposer self-approval (#68), and the refund after renounce or departure (#81 L-7), through PR105. Pending-versus-accepted pledge legibility waits on #69.
+**Now — in-progress:** The page now shows bound questions, live authorizations, zero-approval creation and refused proposer self-approval (#68), and the refund after renounce or departure (#81 L-7), through PR105. Pending-versus-accepted pledge legibility waits on #69.
 
 **Acceptance:** Inspect the rendered state before action and exercise the permitted and refused paths under each status.
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Control a pending pledge](#s-06); [Simulate the accepted group model](#s-22)
 
-**Next:** Unblocked by #69 (PR114): the simulator lane (#70) builds the display from the #69 handoff when staffed.
+**Next:** Running since 2026-11-10: #70 display and pending-correction controls from the #69 handoff.
 
 **Evidence:** No completion evidence claimed.
 
@@ -782,7 +782,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** #69 (PR114) then #75 (PR113) landed 2026-11-10. Next order is a staffing decision.
+**Next:** #66 and #70 in parallel; the later lander takes master in.
 
 **Evidence:** [PR100 merged 2026-11-08 as 7cfdd59 (closes #101)](https://github.com/paolino/reactivegas/pull/100)
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `1cb0e9200809554264ff94dd4c556f185d7f8c984b0f7c57a933d1143441fd66`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `029b926a8b76f2f5bccbc093592c69425be2b96abcb97e6ad408f61a9434e29e`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->

@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-10T12:10:00Z",
+  "updatedAt": "2026-11-10T15:25:00Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109), #69 member pledge control (PR114, #69 closed), #75 integrated vote corpus (PR113, #75 closed). Master 72bde8a. No lane running. Unblocked and waiting for staffing: #66 finite-history correspondence (S5-C), #70 Lean-replay oracle and pending versus accepted display. Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).",
+  "summary": "Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109), #69 member pledge control (PR114, #69 closed), #75 integrated vote corpus (PR113, #75 closed). Master 72bde8a. Running since 2026-11-10T15:21Z: #66 finite-history correspondence (S5-C), #70 Lean-replay oracle and pending versus accepted display. Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).",
   "groups": [
     {
       "id": "outcome",
@@ -755,7 +755,7 @@
       "state": "in-progress",
       "summary": "#66 S5 landed in five PRs (103, 108, 110, 111, 112): exact inversions, refusal guards observed (survived 0), open questions retained on every route, every unconstrained ledger row dispositioned, compiler auxiliaries excluded by declaration property. Ledger 463 required, 310 killed, 153 open. Remaining: finite-history correspondence (S5-C), blocked on #75/#71.",
       "acceptance": "Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.",
-      "next": "Unblocked by #75 (PR113): #66 S5-C finite-history correspondence waits for staffing.",
+      "next": "Running since 2026-11-10: #66 S5-C on the #75 corpus.",
       "dependencies": [
         "S-05",
         "S-18"
@@ -875,7 +875,7 @@
       "state": "landed",
       "summary": "The simulator replays the merged model, and a random scenario generator now draws events from the Lean surface, checks proved laws after every step, shrinks any counterexample to a replayable scenario and checks the page on generated states. No divergence found.",
       "acceptance": "Validate the complete unaccepted C1 candidate against the accepted model, retain per-suite evidence, then independently audit and land it. This is the prerequisite for the reserved proposer-assent landing; later #70 work does not block that sequence.",
-      "next": "Unblocked by #75 (PR113): the Lean-replay oracle waits for staffing.",
+      "next": "Running since 2026-11-10: #70 Lean-replay oracle on the #75 corpus.",
       "dependencies": [
         "S-18",
         "S-34"
@@ -926,10 +926,10 @@
         "note": "This story is a slice of the linked delivery work; the issue may cover other stories too."
       },
       "owner": "Simulator ticket owner",
-      "state": "planned",
+      "state": "in-progress",
       "summary": "The page now shows bound questions, live authorizations, zero-approval creation and refused proposer self-approval (#68), and the refund after renounce or departure (#81 L-7), through PR105. Pending-versus-accepted pledge legibility waits on #69.",
       "acceptance": "Inspect the rendered state before action and exercise the permitted and refused paths under each status.",
-      "next": "Unblocked by #69 (PR114): the simulator lane (#70) builds the display from the #69 handoff when staffed.",
+      "next": "Running since 2026-11-10: #70 display and pending-correction controls from the #69 handoff.",
       "dependencies": [
         "S-05",
         "S-06",
@@ -1200,7 +1200,7 @@
       "state": "standing",
       "summary": "The public PR94 gym remains current at https://preview.dev.plutimus.com/paolino/reactivegas/pr-94/simulator/ while mandatory CI is red on its unlanded #92 dependency. #92 candidate 8df63cf remains unaccepted and unchanged. R1 is charged and uncredited; R1R V2 is an uncharged pre-product commissioning block caused solely by locale-dependent manifest row order. Q-001 is answered with deterministic LC_ALL=C and direct byte equality. V3 is sealed at packet 12296ced and gate ef5f6a6d. Fresh owner %647 passed corrected R1R through the real just ci command with all three required Lake root observables; spend is now total 14/26, author 13/22 and launches 2/5, and R2 is running. #76, #68 and #71 retain their dependency waits. Kelgroups S30-2D remains execution 1/4 PASS and provider-capacity stalled. No new ticket will start. Voci remains M3.",
       "acceptance": "Reconcile the story register and wiki Gantt at each accepted landing and the end of the desk turn; publish the checked projection or explicitly record wiki-sync blocked. Preserve unticketed work and open decisions.",
-      "next": "#69 (PR114) then #75 (PR113) landed 2026-11-10. Next order is a staffing decision.",
+      "next": "#66 and #70 in parallel; the later lander takes master in.",
       "dependencies": [],
       "evidence": [
         {
