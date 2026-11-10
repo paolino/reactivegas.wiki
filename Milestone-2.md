@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-10T10:00:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-10T12:10:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109), #69 member pledge control (PR114, 2026-11-10, #69 closed). Master fe5ee0f. Running: #75 integrated vote corpus (PR113, green and audited at 9d0728f; re-freezing on master after #69). Parked: #66 (finite-history correspondence, waits #75), #70 (Lean-replay oracle waits #75; pending versus accepted display now unblocked by #69). Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).
+Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109), #69 member pledge control (PR114, #69 closed), #75 integrated vote corpus (PR113, #75 closed). Master 72bde8a. No lane running. Unblocked and waiting for staffing: #66 finite-history correspondence (S5-C), #70 Lean-replay oracle and pending versus accepted display. Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -40,8 +40,8 @@ gantt
     Record and return money through one economic core [landed] :done, S-35, 2025-01-01, 1d
     section D. Executable evidence and proof assurance
     Export portable model examples [landed] :done, S-14, 2025-01-01, 1d
-    Exercise signed votes through production [in-progress] :active, S-15, 2025-01-09, 1d
-    Replay without resolving Lean symbols [in-progress] :active, S-16, 2025-01-10, 1d
+    Exercise signed votes through production [landed] :done, S-15, 2025-01-09, 1d
+    Replay without resolving Lean symbols [landed] :done, S-16, 2025-01-10, 1d
     Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
     Distinguish binding from completeness [in-progress] :active, S-19, 2025-01-08, 1d
@@ -372,8 +372,8 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
 | [Export portable model examples](#s-14) | enabler | Ticketed — [Reactivegas #86](https://github.com/paolino/reactivegas/issues/86), [Reactivegas #74](https://github.com/paolino/reactivegas/issues/74) | landed | Haskell delivery owner |
-| [Exercise signed votes through production](#s-15) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | in-progress | #75 ticket owner |
-| [Replay without resolving Lean symbols](#s-16) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | in-progress | #75 ticket owner |
+| [Exercise signed votes through production](#s-15) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | landed | Milestone owner |
+| [Replay without resolving Lean symbols](#s-16) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | landed | Milestone owner |
 | [Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
@@ -407,15 +407,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75).
 
-**Now — in-progress:** The two landed corpora have no signed vote events. Integrated franchise-change closure is covered. Separate simulator signed-vote examples are real coverage, but not a substitute for the production Reactivegas.apply route and final manifest.
+**Now — landed:** The two landed corpora have no signed vote events. Integrated franchise-change closure is covered. Separate simulator signed-vote examples are real coverage, but not a substitute for the production Reactivegas.apply route and final manifest.
 
 **Acceptance:** An additive corpus drives signed votes through production, covers discovered observable constructors/refusals and incorporates accepted composition/lifecycle behaviour.
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Control a pending pledge](#s-06); [Make assenso an actual group decision](#s-08); [Close cancellation and return held funds](#s-10); [Know the deployed vote threshold](#s-13); [Export portable model examples](#s-14)
 
-**Next:** Re-freeze on master after #69, then merge.
+**Next:** Landed. Consumed by #66 S5-C, the #70 Lean-replay oracle and later the Haskell replay (#67).
 
-**Evidence:** [Reactivegas #57](https://github.com/paolino/reactivegas/issues/57), [PR113 (draft; green and audited at 9d0728f)](https://github.com/paolino/reactivegas/pull/113)
+**Evidence:** [Reactivegas #57](https://github.com/paolino/reactivegas/issues/57), [PR113 merged 2026-11-10 (signed votes through the production root, third frozen corpus)](https://github.com/paolino/reactivegas/pull/113)
 
 <a id="s-16"></a>
 
@@ -425,15 +425,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75).
 
-**Now — in-progress:** The prepared contract carries a finite per-corpus threshold table and explicit authentication context. It distinguishes pre-replay refusal, runtime out-of-domain abort and behavioural mismatch. Source metadata is provenance, not authority.
+**Now — landed:** The prepared contract carries a finite per-corpus threshold table and explicit authentication context. It distinguishes pre-replay refusal, runtime out-of-domain abort and behavioural mismatch. Source metadata is provenance, not authority.
 
 **Acceptance:** Lean independently evaluates the live policy against emitted bytes; malformed context and missing queried entries refuse/abort correctly; a witnessed wrong collective policy mismatches.
 
 **Dependencies:** [Exercise signed votes through production](#s-15)
 
-**Next:** Running since 2026-11-10 inside #75: frozen replay contract, generator-input discovery and the source-input digest encoding.
+**Next:** Landed in #75. Preserve; the Haskell replay implements the same frozen contract.
 
-**Evidence:** No completion evidence claimed.
+**Evidence:** [PR113 (replay context sidecar, policy re-derivation, source-input digest)](https://github.com/paolino/reactivegas/pull/113)
 
 <a id="s-17"></a>
 
@@ -485,7 +485,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Check every owned compiled module](#s-18)
 
-**Next:** Parked until #75 or #71 is staffed.
+**Next:** Unblocked by #75 (PR113): #66 S5-C finite-history correspondence waits for staffing.
 
 **Evidence:** [PR103](https://github.com/paolino/reactivegas/pull/103), [PR108](https://github.com/paolino/reactivegas/pull/108), [PR110](https://github.com/paolino/reactivegas/pull/110), [PR111](https://github.com/paolino/reactivegas/pull/111), [PR112](https://github.com/paolino/reactivegas/pull/112)
 
@@ -568,7 +568,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Check every owned compiled module](#s-18); [Keep crowded purchase views usable](#s-34)
 
-**Next:** Lean-replay oracle when #75 is staffed.
+**Next:** Unblocked by #75 (PR113): the Lean-replay oracle waits for staffing.
 
 **Evidence:** [PR94 merged 2026-10-02 (C1 rebind)](https://github.com/paolino/reactivegas/pull/94), [PR104 merged 2026-11-09 (derived Lean pin)](https://github.com/paolino/reactivegas/pull/104), [PR105 merged 2026-11-09 (bound questions, assent, refund on the page)](https://github.com/paolino/reactivegas/pull/105), [PR106 generator](https://github.com/paolino/reactivegas/pull/106), [PR107 shrinker](https://github.com/paolino/reactivegas/pull/107), [PR109 page checks](https://github.com/paolino/reactivegas/pull/109)
 
@@ -782,7 +782,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** #69 landed first (PR114); #75 re-freezes on master fe5ee0f, then merges.
+**Next:** #69 (PR114) then #75 (PR113) landed 2026-11-10. Next order is a staffing decision.
 
 **Evidence:** [PR100 merged 2026-11-08 as 7cfdd59 (closes #101)](https://github.com/paolino/reactivegas/pull/100)
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `79ba037c41c1091fd1d9a97f4098ad8fb2b95f480e67c50f89a02e7553957270`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `1cb0e9200809554264ff94dd4c556f185d7f8c984b0f7c57a933d1143441fd66`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
