@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-10T19:58:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-10T23:30:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #66 S3 mutant ledger (PR98), #81 L-7 (PR102), #66 S5 (PR103, PR108, PR110, PR111, PR112), #70 simulator (PR104-PR107, PR109, PR115 Lean-replay oracle, PR117 pending versus accepted display; #70 closed), #69 member pledge control (PR114, #69 closed), #75 integrated vote corpus (PR113, #75 closed). Master b73b8c4. Running: #66 finite-history correspondence (S5-C, PR116). Not staffed: #71, #82-#84, #67 remainder, #51, #73 (kelgroups side).
+Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #81 L-7 (PR102), #66 Lean quality complete (S3 PR98; S5 PR103, PR108, PR110, PR111, PR112, PR116; #66 closed), #70 simulator complete (PR104-PR107, PR109, PR115, PR117; #70 closed), #69 member pledge control (PR114, closed), #75 integrated vote corpus (PR113, closed). Master ddb1703. No lane running. Not staffed: #71 design record, #82-#84 clients, #67 Haskell remainder, #51 release, #73 substrate (kelgroups side). Hosted Lean mutant ledger at 93 of 120 minutes; the next ledger-growing slice likely crosses the 110-minute stop line.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -44,7 +44,7 @@ gantt
     Replay without resolving Lean symbols [landed] :done, S-16, 2025-01-10, 1d
     Make trace proof labels truthful [landed] :done, S-17, 2025-01-01, 1d
     Check every owned compiled module [landed] :done, S-18, 2025-01-02, 1d
-    Distinguish binding from completeness [in-progress] :active, S-19, 2025-01-08, 1d
+    Distinguish binding from completeness [landed] :done, S-19, 2025-01-08, 1d
     Align executable checks and propositions [landed] :done, S-20, 2025-01-03, 1d
     Make checks fail for their own reason [landed] :done, S-21, 2025-01-03, 1d
     Keep mandatory checks working when project roots grow [landed] :done, S-36, 2025-01-04, 1d
@@ -376,7 +376,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 | [Replay without resolving Lean symbols](#s-16) | enabler | Ticketed — [Reactivegas #75](https://github.com/paolino/reactivegas/issues/75) | landed | Milestone owner |
 | [Make trace proof labels truthful](#s-17) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Check every owned compiled module](#s-18) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
-| [Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | in-progress | Lean quality owner |
+| [Distinguish binding from completeness](#s-19) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Milestone owner |
 | [Align executable checks and propositions](#s-20) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Make checks fail for their own reason](#s-21) | enabler | Ticketed — [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Lean quality owner |
 | [Keep mandatory checks working when project roots grow](#s-36) | enabler | Ticketed — [Reactivegas #92](https://github.com/paolino/reactivegas/issues/92), [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66) | landed | Codex Sol Lean quality owner |
@@ -479,15 +479,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [Reactivegas #66](https://github.com/paolino/reactivegas/issues/66).
 
-**Now — in-progress:** #66 S5 landed in five PRs (103, 108, 110, 111, 112): exact inversions, refusal guards observed (survived 0), open questions retained on every route, every unconstrained ledger row dispositioned, compiler auxiliaries excluded by declaration property. Ledger 463 required, 310 killed, 153 open. Remaining: finite-history correspondence (S5-C), blocked on #75/#71.
+**Now — landed:** #66 S5 landed in five PRs (103, 108, 110, 111, 112): exact inversions, refusal guards observed (survived 0), open questions retained on every route, every unconstrained ledger row dispositioned, compiler auxiliaries excluded by declaration property. Ledger 463 required, 310 killed, 153 open. Remaining: finite-history correspondence (S5-C), blocked on #75/#71.
 
 **Acceptance:** Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Check every owned compiled module](#s-18)
 
-**Next:** Running since 2026-11-10: #66 S5-C on the #75 corpus.
+**Next:** Landed; #66 closed 2026-11-10. Known limit (unticketed, owner milestone owner): comuneReserved at the state builder. No integrated-to-Reach bridge (named non-goal).
 
-**Evidence:** [PR103](https://github.com/paolino/reactivegas/pull/103), [PR108](https://github.com/paolino/reactivegas/pull/108), [PR110](https://github.com/paolino/reactivegas/pull/110), [PR111](https://github.com/paolino/reactivegas/pull/111), [PR112](https://github.com/paolino/reactivegas/pull/112)
+**Evidence:** [PR103](https://github.com/paolino/reactivegas/pull/103), [PR108](https://github.com/paolino/reactivegas/pull/108), [PR110](https://github.com/paolino/reactivegas/pull/110), [PR111](https://github.com/paolino/reactivegas/pull/111), [PR112](https://github.com/paolino/reactivegas/pull/112), [PR116 merged 2026-11-10 (finite-history correspondence over the #75 corpus)](https://github.com/paolino/reactivegas/pull/116)
 
 <a id="s-20"></a>
 
@@ -521,7 +521,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** [Check every owned compiled module](#s-18)
 
-**Next:** #66 S5 takes the open and survived rows; #81 L-7 adds rows for its own theorems.
+**Next:** Landed. Constraint: the hosted Lean mutant ledger takes 93 of 120 minutes; the next slice that adds ledger rows must split or shard the job first (stop line 110).
 
 **Evidence:** [PR98 merged 2026-11-08 as 67438a8](https://github.com/paolino/reactivegas/pull/98)
 
@@ -782,7 +782,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** #66 S5-C is the only running lane; next order is a staffing decision.
+**Next:** No lane running. Next order is a staffing decision: #71 design record, then #67 Haskell once #73 is accepted.
 
 **Evidence:** [PR100 merged 2026-11-08 as 7cfdd59 (closes #101)](https://github.com/paolino/reactivegas/pull/100)
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `9f3b0aafaba02fb88ed9a0dbe536eea92fe1bb73aa97c1c9e7b1474a5f6801b2`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `1dcd29a1a39e4e636095162052860d91215625d36c2578c37f9202c06ca68798`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
