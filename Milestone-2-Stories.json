@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-09T15:14:35Z",
+  "updatedAt": "2026-11-10T00:16:53Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08 by a fresh desk. Landed since: CI runner fix (PR100), #76 vote closures bind economic effects (PR93), #66 S3 mutant ledger as a CI gate (PR98), #81 L-7 refund (PR102, #81 closed), #66 S5 exact inversions (PR103), and the #70 simulator work: derived Lean pin (PR104), bound questions and refunds on the page (PR105), random scenario generator with shrinking and page checks (PR106, PR107, PR109). Also #66 S5 observed refusals (PR108): no refusal mutant survives. Master 9fd4dc9. Running: #66 S5 question retention. Parked: #70 (Lean-replay oracle waits #75; legibility waits #69). Not staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
+  "summary": "Resumed 2026-11-08 by a fresh desk. Landed since: CI runner fix (PR100), #76 vote closures bind economic effects (PR93), #66 S3 mutant ledger as a CI gate (PR98), #81 L-7 refund (PR102, #81 closed), #66 S5 exact inversions (PR103), and the #70 simulator work: derived Lean pin (PR104), bound questions and refunds on the page (PR105), random scenario generator with shrinking and page checks (PR106, PR107, PR109). Also #66 S5 observed refusals (PR108): no refusal mutant survives. Also #66 S5 question retention (PR110) and statement triage (PR111). Master 77ca1e3. Running: #66 S5 last slice (mirror checker auxiliaries). Parked: #70 (Lean-replay oracle waits #75; legibility waits #69). Not staffed: #69, #75, #71, #82-#84, #67 remainder, #51, #73.",
   "groups": [
     {
       "id": "outcome",
@@ -739,7 +739,7 @@
       },
       "owner": "Lean quality owner",
       "state": "in-progress",
-      "summary": "#66 S5: every event inversion exact with stalled-state guards (PR103); every refusal guard observed, surviving refusal mutants 6 -> 0 (PR108). Running: retention of open questions outside V-5. Finite-history correspondence (S5-C) stays blocked on #75/#71.",
+      "summary": "#66 S5: exact inversions (PR103); refusal guards observed, surviving refusal mutants 0 (PR108); open questions retained on every route (PR110); every unconstrained ledger row killed, reasoned or masked with its mutant named (PR111; ledger 463 required, 310 killed, 153 open). Running: mirror checker auxiliaries. Finite-history correspondence (S5-C) stays blocked on #75/#71.",
       "acceptance": "Assess exact premises versus necessary conditions per consumer, retention and other statement gaps, without claiming missing reachability evidence as a reachable violation.",
       "next": "Land S5 slices A, B, D, E, F.",
       "dependencies": [
@@ -748,12 +748,20 @@
       ],
       "evidence": [
         {
-          "label": "PR103 merged 2026-11-09",
+          "label": "PR103",
           "url": "https://github.com/paolino/reactivegas/pull/103"
         },
         {
-          "label": "PR108 merged 2026-11-09",
+          "label": "PR108",
           "url": "https://github.com/paolino/reactivegas/pull/108"
+        },
+        {
+          "label": "PR110",
+          "url": "https://github.com/paolino/reactivegas/pull/110"
+        },
+        {
+          "label": "PR111",
+          "url": "https://github.com/paolino/reactivegas/pull/111"
         }
       ]
     },
