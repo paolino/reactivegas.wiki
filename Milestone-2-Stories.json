@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-10T23:30:00Z",
+  "updatedAt": "2026-11-11T12:15:00Z",
   "operationalState": "running",
-  "summary": "Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #81 L-7 (PR102), #66 Lean quality complete (S3 PR98; S5 PR103, PR108, PR110, PR111, PR112, PR116; #66 closed), #70 simulator complete (PR104-PR107, PR109, PR115, PR117; #70 closed), #69 member pledge control (PR114, closed), #75 integrated vote corpus (PR113, closed). Master ddb1703. No lane running. Not staffed: #71 design record, #82-#84 clients, #67 Haskell remainder, #51 release, #73 substrate (kelgroups side). Hosted Lean mutant ledger at 93 of 120 minutes; the next ledger-growing slice likely crosses the 110-minute stop line.",
+  "summary": "Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #81 L-7 (PR102), #66 Lean quality complete (S3 PR98; S5 PR103, PR108, PR110, PR111, PR112, PR116; #66 closed), #70 simulator complete (PR104-PR107, PR109, PR115, PR117; #70 closed), #69 member pledge control (PR114, closed), #75 integrated vote corpus (PR113, closed), #71 design record with fail-closed citation checker (PR77, closed). Master 73e9440. No lane running. Not staffed: #82-#84 clients, #67 Haskell remainder, #51 release, #73 substrate (kelgroups side). Hosted Lean mutant ledger at 97 of 120 minutes (stop line 110); the next ledger-growing slice must first split or shard it.",
   "groups": [
     {
       "id": "outcome",
@@ -1062,11 +1062,11 @@
         ],
         "note": "#71 owns the current design record. Closed historical #47 is superseded; no old draft is accepted by this story."
       },
-      "owner": "Codex Sol design-record ticket owner",
-      "state": "review",
-      "summary": "PR77 remains draft at 77f8be6. Static repairs are committed and pushed; final validation and independent audit wait for the final accepted model/quality base. One extra full build was caused by a contradictory owner instruction and is recorded, not erased.",
+      "owner": "Design record ticket owner",
+      "state": "landed",
+      "summary": "PR77 merged 2026-11-11 (master 73e9440); #71 closed. The design record under docs/en/design describes the model on master (one membership store, proposer is not an assent, vote closures bind economic effects, V-5 lifecycle and L-7 refund, member pledge control, vote corpus) and drops the false group-closure claim. A citation checker in Build and check discovers every cited declaration and fails closed; its controls (cold tree with a real import failure, stale citation, uncited declaration, empty record) each turn it red. Two audit findings were repaired before acceptance, one a wrong sign for the common fund at wind-up.",
       "acceptance": "The design matches accepted source, with fail-closed discovered citation checking and laws, witnesses, authority and unfinished requirements distinguished.",
-      "next": "Refresh final pins and perform final full validation and audit only after the relevant accepted model and quality base.",
+      "next": "Landed. The checker keeps the record honest as the model moves; a model change that breaks a citation fails CI.",
       "dependencies": [
         "S-05",
         "S-06",
@@ -1081,6 +1081,10 @@
         {
           "label": "PR 77",
           "url": "https://github.com/paolino/reactivegas/pull/77"
+        },
+        {
+          "label": "CI run on ea799ba",
+          "url": "https://github.com/paolino/reactivegas/actions/runs/43003973223"
         }
       ]
     },
@@ -1110,12 +1114,16 @@
       "state": "delivered",
       "summary": "Operator ruling on 2026-09-06: Voci catalogue stays outside M2 and is retained for M3 as issue #91. This resolves the inclusion decision; it does not claim the Voci feature is implemented or remove any other M2 requirement.",
       "acceptance": "Record an explicit Voci inclusion/exclusion boundary and update the outcome, design and delivery mapping consistently without inventing implementation.",
-      "next": "Carry the dated M2 non-goal and M3 issue link into the final design record; implement Voci only under its later M3 mandate.",
+      "next": "Carried: the design record (PR77) states the Voci non-goal with the M3 link and keeps the catalogue question open. Implement Voci only under its M3 mandate.",
       "dependencies": [],
       "evidence": [
         {
           "label": "Voci filed in M3 as #91",
           "url": "https://github.com/paolino/reactivegas/issues/91"
+        },
+        {
+          "label": "Design record PR 77",
+          "url": "https://github.com/paolino/reactivegas/pull/77"
         }
       ]
     },

@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-10T23:30:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-11T12:15:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #81 L-7 (PR102), #66 Lean quality complete (S3 PR98; S5 PR103, PR108, PR110, PR111, PR112, PR116; #66 closed), #70 simulator complete (PR104-PR107, PR109, PR115, PR117; #70 closed), #69 member pledge control (PR114, closed), #75 integrated vote corpus (PR113, closed). Master ddb1703. No lane running. Not staffed: #71 design record, #82-#84 clients, #67 Haskell remainder, #51 release, #73 substrate (kelgroups side). Hosted Lean mutant ledger at 93 of 120 minutes; the next ledger-growing slice likely crosses the 110-minute stop line.
+Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #81 L-7 (PR102), #66 Lean quality complete (S3 PR98; S5 PR103, PR108, PR110, PR111, PR112, PR116; #66 closed), #70 simulator complete (PR104-PR107, PR109, PR115, PR117; #70 closed), #69 member pledge control (PR114, closed), #75 integrated vote corpus (PR113, closed), #71 design record with fail-closed citation checker (PR77, closed). Master 73e9440. No lane running. Not staffed: #82-#84 clients, #67 Haskell remainder, #51 release, #73 substrate (kelgroups side). Hosted Lean mutant ledger at 97 of 120 minutes (stop line 110); the next ledger-growing slice must first split or shard it.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -56,7 +56,7 @@ gantt
     Operate through a released CLI [planned] :S-26, 2025-01-12, 1d
     Keep crowded purchase views usable [in-progress] :active, S-34, 2025-01-05, 1d
     section F. Design truth and product scope
-    Read the current model truthfully [review] :S-28, 2025-01-09, 1d
+    Read the current model truthfully [landed] :done, S-28, 2025-01-09, 1d
     Decide legacy feature inclusion explicitly [delivered] :done, S-29, 2025-01-01, 1d
     section G. Supervision and recoverable delivery
     Receive reports without pressing Enter [standing] :milestone, S-30, 2025-01-01, 0d
@@ -666,7 +666,7 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [Read the current model truthfully](#s-28) | enabler | Ticketed — [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71) | review | Codex Sol design-record ticket owner |
+| [Read the current model truthfully](#s-28) | enabler | Ticketed — [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71) | landed | Design record ticket owner |
 | [Decide legacy feature inclusion explicitly](#s-29) | operation | Ticketed — [M3 follow-up #91](https://github.com/paolino/reactivegas/issues/91), [M2 design record #71](https://github.com/paolino/reactivegas/issues/71) | delivered | Milestone owner / design-record owner |
 
 <a id="s-28"></a>
@@ -677,15 +677,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. #71 owns the current design record. Closed historical #47 is superseded; no old draft is accepted by this story. [Reactivegas #71](https://github.com/paolino/reactivegas/issues/71).
 
-**Now — review:** PR77 remains draft at 77f8be6. Static repairs are committed and pushed; final validation and independent audit wait for the final accepted model/quality base. One extra full build was caused by a contradictory owner instruction and is recorded, not erased.
+**Now — landed:** PR77 merged 2026-11-11 (master 73e9440); #71 closed. The design record under docs/en/design describes the model on master (one membership store, proposer is not an assent, vote closures bind economic effects, V-5 lifecycle and L-7 refund, member pledge control, vote corpus) and drops the false group-closure claim. A citation checker in Build and check discovers every cited declaration and fails closed; its controls (cold tree with a real import failure, stale citation, uncited declaration, empty record) each turn it red. Two audit findings were repaired before acceptance, one a wrong sign for the common fund at wind-up.
 
 **Acceptance:** The design matches accepted source, with fail-closed discovered citation checking and laws, witnesses, authority and unfinished requirements distinguished.
 
 **Dependencies:** [Separate proposing from assent](#s-05); [Control a pending pledge](#s-06); [Make assenso an actual group decision](#s-08); [Close cancellation and return held funds](#s-10); [Check every owned compiled module](#s-18); [Distinguish binding from completeness](#s-19); [Align executable checks and propositions](#s-20); [Make checks fail for their own reason](#s-21)
 
-**Next:** Refresh final pins and perform final full validation and audit only after the relevant accepted model and quality base.
+**Next:** Landed. The checker keeps the record honest as the model moves; a model change that breaks a citation fails CI.
 
-**Evidence:** [PR 77](https://github.com/paolino/reactivegas/pull/77)
+**Evidence:** [PR 77](https://github.com/paolino/reactivegas/pull/77), [CI run on ea799ba](https://github.com/paolino/reactivegas/actions/runs/43003973223)
 
 <a id="s-29"></a>
 
@@ -701,9 +701,9 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Carry the dated M2 non-goal and M3 issue link into the final design record; implement Voci only under its later M3 mandate.
+**Next:** Carried: the design record (PR77) states the Voci non-goal with the M3 link and keeps the catalogue question open. Implement Voci only under its M3 mandate.
 
-**Evidence:** [Voci filed in M3 as #91](https://github.com/paolino/reactivegas/issues/91)
+**Evidence:** [Voci filed in M3 as #91](https://github.com/paolino/reactivegas/issues/91), [Design record PR 77](https://github.com/paolino/reactivegas/pull/77)
 
 ## G. Supervision and recoverable delivery
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `1dcd29a1a39e4e636095162052860d91215625d36c2578c37f9202c06ca68798`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `84ccaafa0fa9d10d8e6a0701578ea78b88e1b8b5762f170268162148a5b08c7f`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
