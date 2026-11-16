@@ -3,9 +3,9 @@
   "title": "Milestone 2 — Reactivegas on kelgroups",
   "milestoneUrl": "https://github.com/paolino/reactivegas/milestone/2",
   "wikiUrl": "https://github.com/paolino/reactivegas/wiki/Milestone-2",
-  "updatedAt": "2026-11-16T07:15:00Z",
+  "updatedAt": "2026-11-16T07:25:00Z",
   "operationalState": "running",
-  "summary": "No lane is running. Everything on the Lean and simulator side of the milestone is landed (master 73e9440, last landing #71 on 2026-11-11). The substrate ticket #73 was staffed on 2026-11-12 and stopped before any build, on a decision for the operator: kelgroups main removed, on 2026-10-02, the integration layer that #73 and the Lean integration file describe, so the ticket as written can no longer be satisfied there. Two substrate stories that had landed on that removed layer are now marked superseded. Not staffed: #82 to #84 clients, #67 Haskell remainder, #51 release. The hosted Lean mutant ledger job runs 97 of its 120 minutes (stop line 110); the next slice that grows it must first split or shard it.",
+  "summary": "One lane is running: the substrate ticket #73, in kelgroups. On 2026-11-16 the operator decided what it builds: the vote machine as a pure library over a read-only view of the kelgroups member roster, with no server or client wiring. kelgroups main removed, on 2026-10-02, the integration layer that #73 and the Lean integration file describe; two substrate stories that had landed on that layer are marked superseded, and re-specifying the Lean integration file for member-owned logs is still an open decision. Everything on the Lean and simulator side is landed (master 73e9440, last landing #71 on 2026-11-11). Not staffed: #82 to #84 clients, #67 Haskell remainder, #51 release. The hosted Lean mutant ledger job runs 97 of its 120 minutes (stop line 110); the next slice that grows it must first split or shard it.",
   "groups": [
     {
       "id": "outcome",
@@ -161,11 +161,11 @@
         ],
         "note": "#73 is the reactivegas side; kelgroups #29 and #30 are held by the kelgroups epic #45. The earlier landing under kelgroups #28 belonged to the architecture kelgroups later removed and is not a completion claim for this story."
       },
-      "owner": "Operator",
-      "state": "decision",
-      "summary": "Waiting on an operator decision. The substrate ticket #73 was staffed on 2026-11-12 and stopped before any build. It asks kelgroups for 26 named pieces. On kelgroups main, 19 of them are gone: the single group log, membership changes approved by vote, and the fold that joins group and application were removed on 2026-10-02 (kelgroups PR50), when kelgroups moved to member-owned logs with direct admin actions. The 5 vote types remain and nothing uses them; the vote machine itself (placing a ballot, sweeping closures, folding votes) is absent. The Lean integration file on reactivegas master still describes the removed shape. The kelgroups epic #45 holds #29 and #30 until its remaining children #42, #43 and #44 settle.",
+      "owner": "Substrate ticket owner",
+      "state": "in-progress",
+      "summary": "In planning since 2026-11-16; nothing built yet. The operator decided that #73 builds the vote machine now, in kelgroups, as a pure library over a read-only view of the member roster: questions, ballots, verdicts, closure records, an explicit threshold with no default, typed refusals, the closure sweep and the vote fold, following the Lean vote model on reactivegas master. No server, route or client wiring; binding votes to the group action line waits for kelgroups #45. Background: 19 of the 26 pieces #73 names were removed from kelgroups main on 2026-10-02 (kelgroups PR50), when kelgroups moved to member-owned logs; they are recorded as superseded, not rebuilt.",
       "acceptance": "The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.",
-      "next": "The operator chooses one of three. Build the vote machine now in kelgroups as a pure library over a read-only view of the member roster, with no server or client wiring (recommended). Or park #73 until kelgroups #45 closes and re-specify the Lean integration first. Or restore the removed layer beside the new core (not recommended: two membership models in one library). In every case the Lean integration file needs re-specifying for member-owned logs, as its own decision.",
+      "next": "Land the vote machine in kelgroups on one pull request with the recount of the 26 names in its body. Still to decide, separately: re-specifying the Lean integration file for member-owned logs, without which group membership and economics are not yet joined.",
       "dependencies": [],
       "evidence": [
         {
