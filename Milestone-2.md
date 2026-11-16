@@ -1,8 +1,8 @@
 # Milestone 2 — Reactivegas on kelgroups
 
-Last reconciled: **2026-11-11T12:15:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
+Last reconciled: **2026-11-16T07:15:00Z**. Team: **RUNNING**. [Milestone](https://github.com/paolino/reactivegas/milestone/2).
 
-Resumed 2026-11-08. Landed since: CI runner fix (PR100), #76 (PR93), #81 L-7 (PR102), #66 Lean quality complete (S3 PR98; S5 PR103, PR108, PR110, PR111, PR112, PR116; #66 closed), #70 simulator complete (PR104-PR107, PR109, PR115, PR117; #70 closed), #69 member pledge control (PR114, closed), #75 integrated vote corpus (PR113, closed), #71 design record with fail-closed citation checker (PR77, closed). Master 73e9440. No lane running. Not staffed: #82-#84 clients, #67 Haskell remainder, #51 release, #73 substrate (kelgroups side). Hosted Lean mutant ledger at 97 of 120 minutes (stop line 110); the next ledger-growing slice must first split or shard it.
+No lane is running. Everything on the Lean and simulator side of the milestone is landed (master 73e9440, last landing #71 on 2026-11-11). The substrate ticket #73 was staffed on 2026-11-12 and stopped before any build, on a decision for the operator: kelgroups main removed, on 2026-10-02, the integration layer that #73 and the Lean integration file describe, so the ticket as written can no longer be satisfied there. Two substrate stories that had landed on that removed layer are now marked superseded. Not staffed: #82 to #84 clients, #67 Haskell remainder, #51 release. The hosted Lean mutant ledger job runs 97 of its 120 minutes (stop line 110); the next slice that grows it must first split or shard it.
 
 > Stories describe outcomes; tickets are delivery containers. The mapping is many-to-many. Unticketed work, decisions and standing obligations are named explicitly. A landed enabler does not mean the product outcome is delivered.
 
@@ -24,9 +24,9 @@ gantt
     Run a buying group without source [blocked] :crit, S-01, 2025-01-13, 1d
     Install the new coordinator release [blocked] :crit, S-27, 2025-01-11, 1d
     section B. Identity and reliable group state
-    Share membership and roles [in-progress] :active, S-02, 2025-01-01, 1d
-    Reject atomically across group and app [landed] :done, S-03, 2025-01-01, 1d
-    Recover the same state after restart [landed] :done, S-04, 2025-01-01, 1d
+    Share membership and roles [decision] :crit, S-02, 2025-01-01, 1d
+    Reject atomically across group and app [superseded] :S-03, 2025-01-01, 1d
+    Recover the same state after restart [superseded] :S-04, 2025-01-01, 1d
     section C. Member sovereignty, money and collective decisions
     Separate proposing from assent [landed] :done, S-05, 2025-01-07, 1d
     Control a pending pledge [landed] :done, S-06, 2025-01-08, 1d
@@ -114,9 +114,9 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 | Story | Kind | Tracking | State | Owner |
 |---|---|---|---|---|
-| [Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34) | in-progress | Codex Sol Kelgroups epic owner |
-| [Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | landed | Kelgroups ticket owner |
-| [Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | landed | Kelgroups ticket owner |
+| [Share membership and roles](#s-02) | product | Ticketed — [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34), [kelgroups #45](https://github.com/paolino/kelgroups/issues/45) | decision | Operator |
+| [Reject atomically across group and app](#s-03) | enabler | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | superseded | Kelgroups ticket owner |
+| [Recover the same state after restart](#s-04) | product | Ticketed — [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73) | superseded | Kelgroups ticket owner |
 
 <a id="s-02"></a>
 
@@ -124,17 +124,17 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **As a group member, I want one identity and membership state across the system, so that permissions do not disagree between the group engine and economics.**
 
-**Tracking:** Ticketed. The model ticket is closed and #28 landed. The cross-repository story remains unfinished under #73 and kelgroups #29, including vote interface #30, runnable demonstration #33 and release/downstream notes #34. These are delivery containers, not extra completion claims. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34).
+**Tracking:** Ticketed. #73 is the reactivegas side; kelgroups #29 and #30 are held by the kelgroups epic #45. The earlier landing under kelgroups #28 belonged to the architecture kelgroups later removed and is not a completion claim for this story. [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [kelgroups #30](https://github.com/paolino/kelgroups/issues/30), [kelgroups #33](https://github.com/paolino/kelgroups/issues/33), [kelgroups #34](https://github.com/paolino/kelgroups/issues/34), [kelgroups #45](https://github.com/paolino/kelgroups/issues/45).
 
-**Now — in-progress:** Kelgroups #28 and S30-1 are landed. S30-2 candidate bdeba37a remains byte-identical and no product defect has been demonstrated. Evidence-only S30-2D has one sole Codex/Astra launch: execution 1/4 ran the complete gate and passed; executions 2-4 remain unspent. The same live auditor is provider-capacity stalled and is preserved without input, retry, model switch or replacement under the fresh Codex Sol epic %641 and ticket owner %642; the predecessor Opus panes are retired.
+**Now — decision:** Waiting on an operator decision. The substrate ticket #73 was staffed on 2026-11-12 and stopped before any build. It asks kelgroups for 26 named pieces. On kelgroups main, 19 of them are gone: the single group log, membership changes approved by vote, and the fold that joins group and application were removed on 2026-10-02 (kelgroups PR50), when kelgroups moved to member-owned logs with direct admin actions. The 5 vote types remain and nothing uses them; the vote machine itself (placing a ballot, sweeping closures, folding votes) is absent. The Lean integration file on reactivegas master still describes the removed shape. The kelgroups epic #45 holds #29 and #30 until its remaining children #42, #43 and #44 settle.
 
 **Acceptance:** The accepted group engine and economic application consume the same membership/role view, with integrated permission and refusal witnesses.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Held on the kelgroups side; not staffed from this milestone session.
+**Next:** The operator chooses one of three. Build the vote machine now in kelgroups as a pure library over a read-only view of the member roster, with no server or client wiring (recommended). Or park #73 until kelgroups #45 closes and re-specify the Lean integration first. Or restore the removed layer beside the new core (not recommended: two membership models in one library). In every case the Lean integration file needs re-specifying for member-owned logs, as its own decision.
 
-**Evidence:** [Reactivegas #62](https://github.com/paolino/reactivegas/issues/62), [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [Accepted S30-1 candidate — draft PR35](https://github.com/paolino/kelgroups/pull/35)
+**Evidence:** [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73), [kelgroups PR50, which removed the single-group path](https://github.com/paolino/kelgroups/pull/50), [kelgroups epic #45, which holds #29 and #30](https://github.com/paolino/kelgroups/issues/45)
 
 <a id="s-03"></a>
 
@@ -144,15 +144,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. Implementation slice of kelgroups #28. The broader substrate epic also includes #30; this candidate is not acceptance of the whole epic. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [kelgroups #29](https://github.com/paolino/kelgroups/issues/29), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — landed:** PR32 merged as933e385 on accepted368b596. The landed tree is byte-identical to the full independently audited ab25cd1 candidate; GitHub signature verification succeeds. Candidate remote CI passed; post-merge CI passed. All six required rows and five reliances were assessed within the stated finite scope, and the desk verified the135-file audit inventory. Broader #29/#73 completion remains separate.
+**Now — superseded:** Superseded on the kelgroups side. This guarantee landed in kelgroups PR32 on the single-group store. Every library file that pull request touched was removed from kelgroups main on 2026-10-02 (kelgroups PR50), when kelgroups moved to member-owned logs. The guarantee is therefore not present in the code a coordinator would link today and has to be established again on the new architecture.
 
 **Acceptance:** Exercise each integrated path and rejection; independently demonstrate that disabling the membership check, hook refusal or other guarded effect breaks its stated acceptance row.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Kelgroups #28 is closed after scope acceptance. Preserve its landed guarantees while preparing #30 and the remaining #73 contract before downstream Haskell integration.
+**Next:** Re-establish atomic refusal across group and application on the member-owned architecture, as part of whatever the operator decides for the membership story.
 
-**Evidence:** [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
+**Evidence:** [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [kelgroups PR50, which removed the code this landed on](https://github.com/paolino/kelgroups/pull/50)
 
 <a id="s-04"></a>
 
@@ -162,15 +162,15 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 **Tracking:** Ticketed. This story is a slice of the linked delivery work; the issue may cover other stories too. [kelgroups #28](https://github.com/paolino/kelgroups/issues/28), [Reactivegas #73](https://github.com/paolino/reactivegas/issues/73).
 
-**Now — landed:** Fresh independent evidence on the final candidate demonstrates conservation and actual database close/reopen across 160 tested concurrent schedules; the deliberately broken version loses updates in the paired experiment. The shipped concurrency checker independently fails on that defect and passes on the candidate. This is finite local assurance; crash/interruption between SQL and memory commits and separate-handle concurrency remain outside the established result. This bounded result landed in PR32 with an identical audited tree. Post-merge CI passed; no broader crash-safety claim follows.
+**Now — superseded:** Superseded on the kelgroups side. The restart and concurrency evidence was gathered on the single-group store landed by kelgroups PR32, which was removed from kelgroups main on 2026-10-02 (kelgroups PR50). The result does not carry over to the member-owned store and has to be measured again there.
 
 **Acceptance:** Reopen a persisted log and recover exactly the live state; reject changed founding inputs and detect a mutant that leaves live state stale.
 
 **Dependencies:** No prerequisite story recorded; this is not dispatch authority.
 
-**Next:** Preserve the landed replay/refusal guarantees and exercise them again at the later Haskell integration boundary.
+**Next:** Measure recovery after restart again on the member-owned store, at the Haskell integration boundary.
 
-**Evidence:** [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32)
+**Evidence:** [Landed kelgroups integrated API — PR32](https://github.com/paolino/kelgroups/pull/32), [kelgroups PR50, which removed the code this landed on](https://github.com/paolino/kelgroups/pull/50)
 
 ## C. Member sovereignty, money and collective decisions
 
@@ -790,6 +790,6 @@ State key: **landed/delivered** = evidence linked; **review/ready** = not landed
 
 This page and its Gantt are generated from the adjacent story register. The milestone owner must reconcile it on material state changes and before handoff. Updating the timestamp alone is not reconciliation. A normal debrief reads this page; an authorised state sweep updates and publishes it. If publication is blocked, the desk must name the stale publication and pending changes.
 
-Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `84ccaafa0fa9d10d8e6a0701578ea78b88e1b8b5762f170268162148a5b08c7f`.
+Register schema: `milestone-stories/v1`. Parsed-register SHA-256: `a628e84c02c6da3d5db823ac27aa367e4cbff90e169a501067dcbbea64cc8e0b`.
 
 <!-- Generated by debrief/scripts/render-milestone.mjs; edit the JSON register, then regenerate. -->
